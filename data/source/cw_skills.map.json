@@ -479,7 +479,7 @@
       "sourceNameJp": "状態耐性【赤牛】",
       "fingerprint": {
         "name_jp": "状態耐性【赤牛】",
-        "effectsHash": "dd7029cb4f97554e7a6bd339cce0b7863f7c9ad72a1391df7bd407da4ef781c1"
+        "effectsHash": "91b4fa45712549af1e01c30946bab3d96e000d7a8667f503f2b2dfd99f0bb9dc"
       }
     },
     "bikou#1": {
@@ -869,7 +869,7 @@
       "sourceNameJp": "重追撃【橙羊】",
       "fingerprint": {
         "name_jp": "重追撃【橙羊】",
-        "effectsHash": "78a2509ec46259a19842a7c50cc8207ade04f5a23833a2d290369532b0a812cc"
+        "effectsHash": "1c0202ddfcab8a28adee150b5d8e8e5ffa35eecc9305994043d0ba29ae292102"
       }
     },
     "denei#1": {
@@ -947,7 +947,7 @@
       "sourceNameJp": "重追撃【橙象】",
       "fingerprint": {
         "name_jp": "重追撃【橙象】",
-        "effectsHash": "8bee46f51b184d1a0da7dcf6a0f8849be8ef3c385afc5ff3a677348958146e88"
+        "effectsHash": "b0bf0cef3a058dd65ec78cdbc7a0416a32d5fa8e90aeee8472c22a8e5054ff31"
       }
     },
     "denyuu#1": {
@@ -1259,7 +1259,7 @@
       "sourceNameJp": "状態耐性【赤亀】",
       "fingerprint": {
         "name_jp": "状態耐性【赤亀】",
-        "effectsHash": "6f9ed257c9d56695e59f8a07650b83001a878487f5cbaf8f4d585d426d9f241f"
+        "effectsHash": "3a5275d87fa91efd6a50f8412cad1885199a5102f877384aa2bc115905e12eb0"
       }
     },
     "en#1": {
@@ -3510,7 +3510,7 @@
       "sourceNameJp": "状態耐性【赤羊】",
       "fingerprint": {
         "name_jp": "状態耐性【赤羊】",
-        "effectsHash": "ac452539788d0fcdb31b2cea760e1f538dabde8651c6e25759caae71d1453c06"
+        "effectsHash": "cad5639e30840d1ea9bc00134bfe2dc25fdc3a498fade9ad24fa67597ee09f85"
       }
     },
     "karyoten#1": {
@@ -4388,7 +4388,7 @@
       "sourceNameJp": "重追撃【橙亀】",
       "fingerprint": {
         "name_jp": "重追撃【橙亀】",
-        "effectsHash": "392abf2de6148682fd0936e2703af34de1ebb669e9700664a2d4b955000c825f"
+        "effectsHash": "02b3804f62062e57ba968d0d4d8121b16ecd8e232569673e807bcf5eb3be540e"
       }
     },
     "kyouen#1": {
@@ -4445,7 +4445,7 @@
       "sourceNameJp": "状態耐性【赤象】",
       "fingerprint": {
         "name_jp": "状態耐性【赤象】",
-        "effectsHash": "39bdd49782860f78a3a78bd9d3500199c79e9e2cf07abd88cdaee0b257ab0e32"
+        "effectsHash": "56188fe34a1cae61ea3c840839d7d5907ad5046b95aa600f6666ebecf248a7ad"
       }
     },
     "kyougai#1": {
@@ -5301,7 +5301,7 @@
       "sourceNameJp": "共にある☆6",
       "fingerprint": {
         "name_jp": "共にある☆6",
-        "effectsHash": "6d13a0da521f448e62be99f51566b38f5649a8d2647de459857752320c3e1595"
+        "effectsHash": "ac3f03df1025ccd19a933859c5dc9568a070519c41458b26835a5302393f96b8"
       },
       "sceneCard": {
         "cardId": 40196,
@@ -6397,7 +6397,7 @@
       "sourceNameJp": "急所一閃【赤虎】",
       "fingerprint": {
         "name_jp": "急所一閃【赤虎】",
-        "effectsHash": "2f07d14a202fc896a7ce4b9cc75a1b3a40cbb50c35a53533126a89560abdc462"
+        "effectsHash": "733336aef8b0685ed8001515269526e98b18b9a5dc0fdf38eed39403f98765d7"
       }
     },
     "roen#1": {
@@ -6961,7 +6961,7 @@
       "sourceNameJp": "急所一閃【赤象】",
       "fingerprint": {
         "name_jp": "急所一閃【赤象】",
-        "effectsHash": "768a2c358427de312d774161e2151d2f014a0139d7fd9b14fe6469261f88b9ff"
+        "effectsHash": "51e527dc4be45b6b2a7cc1cccfc47dfcb584e5fbcaf2183eacd4f8ae102db3e3"
       }
     },
     "seki#1": {
@@ -8012,7 +8012,7 @@
       "sourceNameJp": "攻防強化【赤象】",
       "fingerprint": {
         "name_jp": "攻防強化【赤象】",
-        "effectsHash": "422cc095ef72dec56546a65687880a1913c826a692c951bf1eedd4e447492a37"
+        "effectsHash": "8e64eeb29d87be810fc56c0c2eb4cc8987002b04879c1a7354e462f7d1ab5364"
       }
     },
     "taijifu#1": {
@@ -8108,7 +8108,7 @@
       "sourceNameJp": "状態耐性【赤虎】",
       "fingerprint": {
         "name_jp": "状態耐性【赤虎】",
-        "effectsHash": "6a67e5345272534d345fcd2e5afeee86d0391346e93094b4b585f573e7168689"
+        "effectsHash": "f660eb4ee8af05a2e44bc08e312ba657bcff968161837dc159fab85c19f2cd9a"
       }
     },
     "takukei#1": {
@@ -8747,7 +8747,7 @@
       "sourceNameJp": "重追撃【赤牛】",
       "fingerprint": {
         "name_jp": "重追撃【赤牛】",
-        "effectsHash": "7a6346866dcf21d40901d82b372bcbc29a80621579d29d48b9b4a1f888bff5b1"
+        "effectsHash": "0bcffb7b07a99b9592d2e5583e6cab822a5ca1d4e203474dde813789143a0428"
       }
     },
     "kou2#1": {

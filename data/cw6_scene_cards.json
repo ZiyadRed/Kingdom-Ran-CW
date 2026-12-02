@@ -514,9 +514,9 @@
             "duration": null
           },
           {
-            "condition": "Other ally [Gyokuhou] Unit alive",
-            "target": "Self",
-            "effect": "Enemy [General] ATK Down 40%",
+            "condition": "Other ally Gyokuhou Unit member alive",
+            "target": "All enemy [General]",
+            "effect": "ATK Down 40%",
             "duration": null
           }
         ]

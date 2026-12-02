@@ -138,6 +138,16 @@ function sourceEffectRow(skillId, row) {
   return row
 }
 
+// 味方山の民武将 -> 生存している味方山の民武将; 自身／味方… keeps 自身 unqualified,
+// as in the source (自身と生存している味方秦の六大将軍武将).
+function japaneseSurvivingTarget(text) {
+  const value = String(text || '')
+  if (!value || value.includes('生存している')) return value
+  if (value.includes('味方')) return value.replace(/味方/g, '生存している味方')
+  if (value === '自身') return value
+  return `生存している味方${value}${value.endsWith('武将') ? '' : '武将'}`
+}
+
 export function localizedSkill(skill, characterId, skillIndex, localeOrCode = 'en') {
   const code = typeof localeOrCode === 'string' ? localeOrCode : localeOrCode?.code || 'en'
   const source = japaneseSkillSource(characterId, skillIndex) || japaneseSkillSourceById(skill?.cwId, skill?.textId)
@@ -173,10 +183,15 @@ export function localizedSkill(skill, characterId, skillIndex, localeOrCode = 'e
     const [condition, target, effect, duration] = renderers
     next.displayEffects = (skill?.effects || []).map((row) => {
       const displayRow = sourceEffectRow(source?.skillId, row)
+      // A bare "Alive"/"Surviving" condition is the source's target filter
+      // 生存している味方…, not a "while alive" trigger. Japanese folds it back
+      // into the target the way the game writes it.
+      const survivingTarget = code === 'ja' && /^(?:while\s+)?(?:alive|surviving)$/i.test(String(displayRow?.condition || '').trim())
       return {
         ...row,
-        condition: condition(displayRow?.condition),
-        target: target(displayRow?.target),
+        condition: survivingTarget ? null : condition(displayRow?.condition),
+        ...(survivingTarget ? { conditionFoldedIntoTarget: true } : {}),
+        target: survivingTarget ? japaneseSurvivingTarget(target(displayRow?.target)) : target(displayRow?.target),
         effect: effect(displayRow?.effect),
         duration: duration(displayRow?.duration),
         // The canonical English effect stays available so the skill card can

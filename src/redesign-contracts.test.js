@@ -139,7 +139,7 @@ describe('redesign Team Buff calculation contract', () => {
     // Opponent composition is known here: Kanjou's Qin/cavalry/Gyokuhou
     // clauses stack, while survival-only clauses use the planning assumption.
     expect(result.attackEnemyDebuffs['Enemy generals'].down.DEF).toBe(40)
-    expect(result.attackEnemyDebuffs['Enemy General'].down.ATK).toBe(40)
+    expect(result.attackEnemyDebuffs['All enemies'].down.ATK).toBe(40)
     expect(result.defenseEnemyDebuffs['All enemies'].down.ATK).toBe(30)
   })
 })

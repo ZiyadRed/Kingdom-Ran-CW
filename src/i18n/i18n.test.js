@@ -98,7 +98,7 @@ describe('i18next initialization', () => {
         'Your alliance shares the lead on this board.',
       ],
       ja: [
-        '予測累計城獲得ポイントが同じ同盟は同率です。表示順では順位を決めません。',
+        '予測累計占領ポイントが同じ同盟は同率です。表示順では順位を決めません。',
         '予測同率1位',
         'このボードでは自同盟が同率首位です。',
       ],

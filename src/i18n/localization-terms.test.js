@@ -8,7 +8,7 @@ describe('official Japanese terminology glossary', () => {
     expect(terms.get('red_crystal').japanese).toBe('赤の結晶')
     expect(terms.get('conquest_unlock_stone').japanese).toBe('争覇解放石')
     expect(terms.get('blue_crystal').japanese).toBe('青の結晶')
-    expect(terms.get('hi_shin_unit_unlock_stone').japanese).toBe('専用争覇解放石(飛信隊)')
+    expect(terms.get('hi_shin_unit_unlock_stone').japanese).toBe('専用争覇解放石（飛信隊）')
     expect(terms.get('leader_unlock_stone').japanese).toBe('争覇総大将解放石')
     expect(terms.get('strategist_unlock_stone').japanese).toBe('争覇軍師解放石')
   })

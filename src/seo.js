@@ -119,7 +119,7 @@ const BASE_ROUTE_SEO = {
       pageType: 'WebPage',
     },
     '/castle-points': {
-      title: 'キングダム乱 城獲得ポイント計算 | RanHQ',
+      title: 'キングダム乱 占領ポイント計算 | RanHQ',
       description: '大城・中城・小城の数から同盟争覇戦の獲得ポイントと予測順位を計算できます。',
       pageType: 'WebPage',
     },

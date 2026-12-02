@@ -795,8 +795,8 @@
           },
           {
             "condition": null,
-            "target": "Ally [Infantry]",
-            "effect": "Ally [Cavalry] ATK Up 20%",
+            "target": "Ally [Infantry] and [Cavalry]",
+            "effect": "ATK Up 20%",
             "duration": null
           }
         ]

@@ -29,7 +29,9 @@ export function auditBuilderContent(roster=ALL,{locales=['en','ja','ar','fr'],re
       for(const [effectIndex,effect] of (skill.effects||[]).entries()){
         for(const code of locales){
           const shown=presentations[code]?.displayEffects?.[effectIndex]
-          if(!shown||['condition','target','effect','duration'].some(field=>effect[field]&&!shown[field])||/translation pending/i.test(String(shown.effect||'')))
+          // A Japanese 生存している filter is shown inside the target (as in the source), not lost.
+          const folded=field=>field==='condition'&&shown?.conditionFoldedIntoTarget&&/生存している/.test(String(shown.target||''))
+          if(!shown||['condition','target','effect','duration'].some(field=>effect[field]&&!shown[field]&&!folded(field))||/translation pending/i.test(String(shown.effect||'')))
             emit('localization-gap',character,skill,effect,skillIndex,effectIndex,code)
           else if(code!=='en'&&shown.effect===effect.effect&&shown.target===effect.target&&
             (!effect.condition||shown.condition===effect.condition)&&

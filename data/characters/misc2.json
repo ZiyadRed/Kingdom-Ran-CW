@@ -1137,8 +1137,8 @@
         "effects": [
           {
             "condition": null,
-            "target": "Ally [Infantry]",
-            "effect": "Ally [Archer] \"Illusion\" Resistance 50%",
+            "target": "Ally [Infantry] and [Archer]",
+            "effect": "\"Illusion\" Resistance 50%",
             "duration": null
           },
           {
@@ -1556,8 +1556,8 @@
           },
           {
             "condition": null,
-            "target": "Self",
-            "effect": "Ally [Cavalry] DEF Up 20%",
+            "target": "Self and ally [Cavalry]",
+            "effect": "DEF Up 20%",
             "duration": "3 turns"
           }
         ]
@@ -1640,14 +1640,14 @@
         "effects": [
           {
             "condition": null,
-            "target": "Ally [Infantry]",
-            "effect": "Ally [Shield] \"Confusion\" Resistance, \"Burn\" Resistance 50%",
+            "target": "Ally [Infantry] and [Shield]",
+            "effect": "\"Confusion\" Resistance, \"Burn\" Resistance 50%",
             "duration": null
           },
           {
             "condition": null,
-            "target": "Ally [Infantry]",
-            "effect": "Ally [Shield] DEF Up 10%",
+            "target": "Ally [Infantry] and [Shield]",
+            "effect": "DEF Up 10%",
             "duration": null
           }
         ]
@@ -2017,13 +2017,13 @@
         "effects": [
           {
             "condition": null,
-            "target": "Ally [Infantry] and [Cavalry]",
+            "target": "Self and ally [Infantry] and [Cavalry]",
             "effect": "\"Betrayal\" Resistance, \"Confusion\" Resistance 35%",
             "duration": null
           },
           {
             "condition": null,
-            "target": "Ally [Infantry] and [Cavalry]",
+            "target": "Self and ally [Infantry] and [Cavalry]",
             "effect": "ATK Up 10%",
             "duration": null
           }
@@ -2081,14 +2081,14 @@
         "effects": [
           {
             "condition": null,
-            "target": "Ally [Infantry]",
-            "effect": "Ally [Shield] \"Poison\" Resistance 60%",
+            "target": "Ally [Infantry] and [Shield]",
+            "effect": "\"Poison\" Resistance 60%",
             "duration": null
           },
           {
             "condition": null,
-            "target": "Ally [Infantry]",
-            "effect": "Ally [Shield] DEF Up 10%",
+            "target": "Ally [Infantry] and [Shield]",
+            "effect": "DEF Up 10%",
             "duration": null
           }
         ]
@@ -2146,13 +2146,13 @@
         "effects": [
           {
             "condition": null,
-            "target": "Ally [Infantry] and [Shield]",
+            "target": "Self and ally [Infantry] and [Shield]",
             "effect": "\"Paralysis\" Resistance 40%",
             "duration": null
           },
           {
             "condition": null,
-            "target": "Ally [Infantry] and [Shield]",
+            "target": "Self and ally [Infantry] and [Shield]",
             "effect": "DEF Up 10%",
             "duration": null
           }
@@ -2217,8 +2217,8 @@
           },
           {
             "condition": null,
-            "target": "Ally [Infantry]",
-            "effect": "Ally [Cavalry] \"Betrayal\" Resistance 50%",
+            "target": "Ally [Infantry] and [Cavalry]",
+            "effect": "\"Betrayal\" Resistance 50%",
             "duration": "3 turns"
           }
         ]
@@ -2281,8 +2281,8 @@
           },
           {
             "condition": null,
-            "target": "Ally [Infantry]",
-            "effect": "Ally [Shield] \"Poison\" Resistance 100%",
+            "target": "Ally [Infantry] and [Shield]",
+            "effect": "\"Poison\" Resistance 100%",
             "duration": "3 turns"
           }
         ]
@@ -2469,8 +2469,8 @@
           },
           {
             "condition": null,
-            "target": "Ally [Infantry]",
-            "effect": "Ally [Archer] \"Illusion\" Resistance 80%",
+            "target": "Ally [Infantry] and [Archer]",
+            "effect": "\"Illusion\" Resistance 80%",
             "duration": "3 turns"
           }
         ]
@@ -2856,8 +2856,8 @@
           },
           {
             "condition": null,
-            "target": "Ally [Infantry]",
-            "effect": "Ally [Shield] \"Confusion\" Resistance 70%",
+            "target": "Ally [Infantry] and [Shield]",
+            "effect": "\"Confusion\" Resistance 70%",
             "duration": "3 turns"
           }
         ]
@@ -2985,8 +2985,8 @@
           },
           {
             "condition": null,
-            "target": "Ally [Infantry]",
-            "effect": "Ally [Shield] \"Burn\" Resistance 100%",
+            "target": "Ally [Infantry] and [Shield]",
+            "effect": "\"Burn\" Resistance 100%",
             "duration": "3 turns"
           }
         ]

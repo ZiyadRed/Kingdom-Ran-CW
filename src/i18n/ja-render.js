@@ -68,6 +68,13 @@ const QUALIFIER_INDEX = buildIndex(QUALIFIERS)
 
 const clean = (value) => String(value == null ? '' : value).trim()
 
+// The game says 〜が生存している場合 for generals, armies and countries. Only a
+// status-state selector (「毒」状態の敵…) has no such clause in the source, so it
+// keeps the neutral いる場合.
+const presentEnding = (who, predicate) => (
+  /present/i.test(predicate) && /状態/.test(who) ? 'いる場合' : '生存している場合'
+)
+
 // Keep strict and inclusive HP thresholds distinct. The source uses both
 // 50%以下 and 90%未満, and swapping them changes when a skill activates.
 const thresholdEnding = (operator) => ({
@@ -189,7 +196,7 @@ function renderEffectBody(body) {
 
   let match
 
-  match = new RegExp(`^(Morale Cost|Morale Consumption|Squad Damage)\\s+Reduction\\s+(${VALUE})$`, 'i').exec(body)
+  match = new RegExp(`^(Morale Cost|Morale Consumption|Squad Damage)\\s+(?:Reduction|Down)\\s+(${VALUE})$`, 'i').exec(body)
   if (match) return `${lookupStat(match[1])}${match[2]}軽減`
 
   match = new RegExp(`^((?:Material|Coin|Currency|Ore) (?:Cost|Consumption))\\s+(Down|Decrease|Reduction)\\s+(${VALUE})$`, 'i').exec(body)
@@ -241,7 +248,8 @@ function renderEffectBody(body) {
     const stat = lookupStat(match[2])
     const dir = directionOf(match[3])
     // Source wording: 消費する…の量を減少 / 修理速度を上昇.
-    if (stat && dir) return `${renderTags(match[1])}修理時の${stat}${match[4]}${dir === 'down' && /消費量$/.test(stat) ? '減少' : DIRECTION[dir]}`
+    // The game names the weapon 争覇兵器 (争覇兵器修理時の修理速度).
+    if (stat && dir) return `${/^\[Siege Weapons?\]$/i.test(match[1]) ? '争覇' : ''}${renderTags(match[1])}修理時の${stat}${match[4]}${dir === 'down' && /消費量$/.test(stat) ? '減少' : DIRECTION[dir]}`
   }
 
   match = new RegExp(`^(.+?)\\s+(Up|Down)\\s+vs\\s+(.+?)(?:\\s+(${VALUE}))?$`, 'i').exec(body)
@@ -779,11 +787,12 @@ function renderConditionBody(body) {
   if (match) return `争覇${renderTags(clean(match[1]))}修理時`
 
   match = /^passing(?:\s+through)?\s+terrain\s*(\[[^\]]+\])?$/i.exec(body)
-  if (match) return `${match[1] ? `地形【${renderTags(match[1])}】` : '地形'}通過時`
+  // No 通過 in the source; the official FAQ says 森林を通って侵攻すると.
+  if (match) return `${match[1] ? `地形【${renderTags(match[1])}】` : '地形'}を通って侵攻する場合`
   match = /^passing(?:\s+through)?\s+(.+?)\s+terrain$/i.exec(body)
   if (match) {
     const terrain = TAG_INDEX.get(clean(match[1]).toLowerCase())
-    if (terrain) return `地形【${terrain}】通過時`
+    if (terrain) return `地形【${terrain}】を通って侵攻する場合`
   }
 
   // "ally Batei and Ryuuto are both alive" — Japanese needs no dual form, but
@@ -800,7 +809,7 @@ function renderConditionBody(body) {
     const rendered = names.map((n) => lookupGroup(n) || lookupCharacter(n))
     if (rendered.some(name => !name)) return null
     const joined = rendered.join(alternative ? 'または' : 'と')
-    return /alive/i.test(match[2]) ? `味方${joined}が生存している場合` : `味方${joined}がいる場合`
+    return `味方${joined}が生存している場合`
   }
 
   match = new RegExp(`^Own\\s+(?:remaining\\s+)?HP\\s*(<=|>=|[<≤>≥])\\s*(${VALUE})$`, 'i').exec(body)
@@ -890,7 +899,7 @@ function renderConditionBody(body) {
     const who = selector(match[1])
     const qualifier = renderQualifier(match[2])
     if (who && qualifier) {
-      return `${who}（${qualifier}）が${/present/i.test(match[3]) ? 'いる場合' : '生存している場合'}`
+      return `${who}（${qualifier}）が${presentEnding(who, match[3])}`
     }
   }
 
@@ -898,7 +907,7 @@ function renderConditionBody(body) {
   if (match) {
     const head = match[1].replace(/\benemies\b/i, 'enemy').replace(/\ballies\b/i, 'ally')
     const who = selector(head)
-    if (who) return `${who}が${/present/i.test(match[2]) ? 'いる場合' : '生存している場合'}`
+    if (who) return `${who}が${presentEnding(who, match[2])}`
   }
 
   match = /^Other\s+(\[[^\]]+\].*|[A-Z].*)$/.exec(body)
@@ -975,7 +984,10 @@ function renderConditionExpression(raw) {
 export function renderJapaneseCondition(value) {
   const raw = clean(value)
   if (!raw) return value
-  return renderConditionExpression(raw) ?? value
+  const rendered = renderConditionExpression(raw)
+  if (rendered == null) return value
+  // Source wording: 自身以外の味方秦国武将が残り体力90%未満で生存している場合
+  return rendered.replace(/^(.+?)の体力が(\d+(?:\.\d+)?%)(未満|以下)かつ生存時$/, '$1が残り体力$2$3で生存している場合')
 }
 
 // ── Durations ───────────────────────────────────────────────────────────────

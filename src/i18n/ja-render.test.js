@@ -284,7 +284,7 @@ describe('source-audited conquest mechanic distinctions', () => {
     expect(renderJapaneseTerm('Marsh')).toBe('泥濘')
     expect(renderJapaneseTerm('Wei Fire Dragon')).toBe('魏火龍')
     expect(renderJapaneseCondition('When passing Forest terrain (effective even if not deployed)'))
-      .toBe('地形【森林】通過時（出撃していなくても有効）')
+      .toBe('地形【森林】を通って侵攻する場合（出撃していなくても有効）')
     expect(renderJapaneseTarget('All ally [Chu]')).toBe('味方楚国全武将')
     expect(renderJapaneseTarget('1 [Qin] enemy')).toBe('敵秦国武将1名')
     expect(renderJapaneseCondition('[Zhao], [Wei], [Chu], [Qi] enemy with highest ATK'))

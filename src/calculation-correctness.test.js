@@ -8,10 +8,8 @@ import {
   calcTeamEnemyDebuffs,
   findCharByName,
   getMultiplier,
-  isTargetedBy,
   parseBuffEffect,
   parseTargetMechanics,
-  rosterCriterionMatches,
   rosterHasCriterion,
 } from './core.jsx'
 import { localizedSkill } from './i18n/data.js'
@@ -156,66 +154,59 @@ describe('source-derived calculation truth set', () => {
     }
   })
 
-  it('exhaustively verifies every effect-level Ally scope as a source-backed recipient union', () => {
-    const expectedRows = [
-      'bikou#0:0', 'bikou#0:1', 'denei#0:1', 'denyuu#0:1', 'en#0:0', 'en#0:1',
-      'kou2#0:1', 'kyouen#0:1', 'kyougai#0:0',
-      'roen#0:1', 'seki#0:1', 'taijifu#0:1',
-    ]
+  it('keeps every source "A and B" ally union in the target field and buffs each listed recipient', () => {
     const sourceUnions = {
-      'bikou#0': '味方歩兵武将と盾兵武将',
-      'denei#0': '味方歩兵武将と盾兵武将',
-      'denyuu#0': '味方歩兵武将と騎兵武将',
-      'en#0': '味方歩兵武将と盾兵武将',
-      'hyouki#0': '味方騎兵武将と弓兵武将',
-      'kou2#0': '味方歩兵武将と盾兵武将',
-      'kyouen#0': '自身と味方騎兵武将',
-      'kyougai#0': '味方歩兵武将と弓兵武将',
-      'roen#0': '味方歩兵武将と盾兵武将',
-      'seki#0': '味方歩兵武将と弓兵武将',
-      'taijifu#0': '味方歩兵武将と騎兵武将',
+      'bikou#0': ['味方歩兵武将と盾兵武将', 'Ally [Infantry] and [Shield]', ['Infantry', 'Shield']],
+      'denei#0': ['味方歩兵武将と盾兵武将', 'Ally [Infantry] and [Shield]', ['Infantry', 'Shield']],
+      'denyuu#0': ['味方歩兵武将と騎兵武将', 'Ally [Infantry] and [Cavalry]', ['Infantry', 'Cavalry']],
+      'en#0': ['味方歩兵武将と盾兵武将', 'Ally [Infantry] and [Shield]', ['Infantry', 'Shield']],
+      'hyouki#0': ['味方騎兵武将と弓兵武将', 'Ally [Cavalry] / Ally [Archer]', ['Cavalry', 'Archer']],
+      'karyoten#0': ['自身と味方歩兵武将と騎兵武将', 'Self and ally [Infantry] and [Cavalry]', ['self', 'Infantry', 'Cavalry']],
+      'kou2#0': ['味方歩兵武将と盾兵武将', 'Ally [Infantry] and [Shield]', ['Infantry', 'Shield']],
+      'kyouen#0': ['自身と味方騎兵武将', 'Self and ally [Cavalry]', ['self', 'Cavalry']],
+      'kyougai#0': ['味方歩兵武将と弓兵武将', 'Ally [Infantry] and [Archer]', ['Infantry', 'Archer']],
+      'roen#0': ['味方歩兵武将と盾兵武将', 'Ally [Infantry] and [Shield]', ['Infantry', 'Shield']],
+      'seki#0': ['味方歩兵武将と弓兵武将', 'Ally [Infantry] and [Archer]', ['Infantry', 'Archer']],
+      'taijifu#0': ['味方歩兵武将と騎兵武将', 'Ally [Infantry] and [Cavalry]', ['Infantry', 'Cavalry']],
+      'takukei#0': ['自身と味方歩兵武将と盾兵武将', 'Self and ally [Infantry] and [Shield]', ['self', 'Infantry', 'Shield']],
     }
-    for (const [sourceKey, sourceText] of Object.entries(sourceUnions)) {
+
+    // No row may carry a second unit type inside the effect text any more.
+    const effectScoped = ALL.flatMap((owner) => (owner.skills || []).flatMap((skill, skillIndex) =>
+      (skill.effects || []).flatMap((effect, effectIndex) =>
+        /^Ally\s+\[/i.test(effect.effect || '') ? [`${owner.id}#${skillIndex}:${effectIndex}`] : [])))
+    expect(effectScoped).toEqual([])
+
+    for (const [sourceKey, [sourceText, targetText, recipients]] of Object.entries(sourceUnions)) {
       const source = sourceSkillMap.skills[sourceKey]
       expect(source?.status, `source mapping ${sourceKey}`).toBe('exact')
       expect(japaneseSkills.skills[String(source.skillId)].desc, sourceKey).toContain(sourceText)
-    }
 
-    const scopedRows = []
-    for (const owner of ALL) {
-      for (const [skillIndex, skill] of (owner.skills || []).entries()) {
-        for (const [effectIndex, effect] of (skill.effects || []).entries()) {
-          if (/^Ally\s+\[/i.test(effect.effect || '')) scopedRows.push({ owner, skill, skillIndex, effect, effectIndex })
-        }
-      }
-    }
-    expect(scopedRows.map(({ owner, skillIndex, effectIndex }) => `${owner.id}#${skillIndex}:${effectIndex}`).sort()).toEqual(expectedRows.sort())
+      const [ownerId, skillIndex] = sourceKey.split('#')
+      const owner = ALL.find((candidate) => candidate.id === ownerId)
+      const skill = owner.skills[Number(skillIndex)]
+      const unionRows = skill.effects.filter((effect) => effect.target === targetText)
+      expect(unionRows.length, `${sourceKey}: union target rows`).toBeGreaterThan(0)
 
-    for (const { owner, skill, effect } of scopedRows) {
-      const modifiers = parseBuffEffect(effect.effect)
-      expect(modifiers.length, `${owner.id}: ${effect.effect}`).toBeGreaterThan(0)
-      expect(modifiers.every((modifier) => modifier.recipientCriteria), `${owner.id}: recipient criteria`).toBe(true)
-
-      const base = ALL.find((candidate) => isTargetedBy(effect.target, candidate, owner, [owner, candidate]))
-      const recipient = ALL.find((candidate) =>
-        modifiers.some((modifier) => rosterCriterionMatches(candidate, modifier.recipientCriteria, owner, false)) &&
-        !isTargetedBy(effect.target, candidate, owner, [owner, candidate]))
-      expect(base, `${owner.id}: base recipient`).toBeTruthy()
-      expect(recipient, `${owner.id}: supplemental recipient`).toBeTruthy()
-
-      const opponentCriteria = modifiers.find((modifier) => modifier.opponentCriteria)?.opponentCriteria
-      const opponent = opponentCriteria
-        ? ALL.find((candidate) => rosterHasCriterion([candidate], opponentCriteria))
-        : null
-      const scopedOwner = { ...owner, skills: [{ ...skill, effects: [effect] }], roleSkill: null }
-      for (const candidate of [base, recipient]) {
-        const target = candidate.id === owner.id ? scopedOwner : withoutSkills(candidate)
-        const team = target.id === scopedOwner.id ? [scopedOwner] : [scopedOwner, target]
-        const stats = calcCharBuffs(target, team, opponent ? [withoutSkills(opponent)] : [], false, false, true)
-        for (const modifier of modifiers) {
-          const bucket = stats[modifier.stat]
-          expect(bucket, `${owner.id}: ${candidate.id}: ${modifier.stat}`).toBeTruthy()
-          expect(modifier.dir === 'Up' ? bucket.up : bucket.down).toBeGreaterThan(0)
+      for (const effect of unionRows) {
+        const modifiers = parseBuffEffect(effect.effect)
+        expect(modifiers.length, `${sourceKey}: ${effect.effect}`).toBeGreaterThan(0)
+        const opponentCriteria = modifiers.find((modifier) => modifier.opponentCriteria)?.opponentCriteria
+        const opponents = opponentCriteria
+          ? [withoutSkills(ALL.find((candidate) => rosterHasCriterion([candidate], opponentCriteria)))]
+          : []
+        const scopedOwner = { ...owner, skills: [{ ...skill, effects: [effect] }], roleSkill: null }
+        for (const recipient of recipients) {
+          const target = recipient === 'self'
+            ? scopedOwner
+            : withoutSkills(ALL.find((candidate) => candidate.id !== owner.id && candidate.unit_type === recipient))
+          const team = target.id === scopedOwner.id ? [scopedOwner] : [scopedOwner, target]
+          const stats = calcCharBuffs(target, team, opponents, false, false, true)
+          for (const modifier of modifiers) {
+            const bucket = stats[modifier.stat]
+            expect(bucket, `${sourceKey}: ${recipient}: ${modifier.stat}`).toBeTruthy()
+            expect(modifier.dir === 'Up' ? bucket.up : bucket.down, `${sourceKey}: ${recipient}: ${modifier.stat}`).toBeGreaterThan(0)
+          }
         }
       }
     }
