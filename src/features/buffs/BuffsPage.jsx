@@ -2,8 +2,7 @@ import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import cwBuffsData from '../../../data/cw_buffs.json'
 import cwTeamBuffs from '../../../data/cw_team_buffs.json'
-import sceneCardBuffs from '../../../data/scene_card_cw_buffs.json'
-import { ALL, CHAR_BY_ID, CC, FACTIONS, CharIcon, BuffValueCluster, OwnedToggle, ProgressTools, RedCrystalCostChip, SCENE_CARD, SceneStarControl, buffEntryRarity, buffSourceId, findCharByName, persosThumb, progressFilterItems, redCrystalBuffUnlockCost, useProgressTracker } from '../../core.jsx'
+import { ALL, CHAR_BY_ID, CC, FACTIONS, CharIcon, BuffValueCluster, OwnedToggle, ProgressTools, RedCrystalCostChip, SceneStarControl, buffEntryRarity, buffSourceId, findCharByName, persosThumb, progressFilterItems, redCrystalBuffUnlockCost, useProgressTracker, useReleaseData } from '../../core.jsx'
 import { resolveRegularBuffCharacter } from '../../buff-identity.js'
 import Dialog from '../../Dialog.jsx'
 import { ArtLightbox, ViewArtButton } from '../../art-preview.jsx'
@@ -33,6 +32,7 @@ export function TerrainIcon({terrain,size=72}){
 export function BuffsPage(){
   const { t } = useTranslation('common')
   const locale = useLocale()
+  const { PUBLIC_SCENE_BUFF_CARDS: sceneCards } = useReleaseData()
   // Verified source conditions: ordinary/ura skill growth uses 武運;
   // Toubi general398, LG ability1469 requires LG覚醒値2 for the Qin HP buff.
   const unlockLabelFor = entry => locale.code === 'ja' && entry.special_label
@@ -417,18 +417,19 @@ export function BuffsPage(){
   // data localizer rather than the UI catalog.
   const sceneStatLabel=name=>localizedText(name,locale)
   const sceneStatMeta={
-    hp:{label:sceneStatLabel('HP'),color:BUFF_STAT_COLORS.HP,total:SCENE_CARD.hp,unit:''},
-    atk:{label:sceneStatLabel('Attack'),color:BUFF_STAT_COLORS.Attack,total:SCENE_CARD.atk,unit:''},
-    def:{label:sceneStatLabel('Defense'),color:BUFF_STAT_COLORS.Defense,total:SCENE_CARD.def,unit:''},
-    morale:{label:sceneStatLabel('Max Morale'),color:'#5a8fcb',total:SCENE_CARD.maxMp,unit:''},
-    crit_rate:{label:sceneStatLabel('Critical Rate'),color:'#b85b28',total:SCENE_CARD.critRate/100,unit:'%'},
-    evasion:{label:sceneStatLabel('Evasion'),color:'#7a65c7',total:SCENE_CARD.dodgeRate/100,unit:'%'},
-    hit_rate:{label:sceneStatLabel('Hit Rate'),color:'#c79a3a',total:(SCENE_CARD.hitRate||0)/100,unit:'%'},
-    atk_down_resist:{label:sceneStatLabel('Attack Down Resistance'),color:'#b5654d',total:(SCENE_CARD.atkDownResist||0)/100,unit:'%'},
-    def_down_resist:{label:sceneStatLabel('Defense Down Resistance'),color:'#5d8aa8',total:(SCENE_CARD.defDownResist||0)/100,unit:'%'},
-    enemy_def_down:{label:t('buffs.enemyDefenseReduction'),color:'#9b4d36',total:SCENE_CARD.enemyDefReduction||0,unit:'',direction:'down'},
+    hp:{label:sceneStatLabel('HP'),color:BUFF_STAT_COLORS.HP,unit:''},
+    atk:{label:sceneStatLabel('Attack'),color:BUFF_STAT_COLORS.Attack,unit:''},
+    def:{label:sceneStatLabel('Defense'),color:BUFF_STAT_COLORS.Defense,unit:''},
+    morale:{label:sceneStatLabel('Max Morale'),color:'#5a8fcb',unit:''},
+    crit_rate:{label:sceneStatLabel('Critical Rate'),color:'#b85b28',unit:'%'},
+    evasion:{label:sceneStatLabel('Evasion'),color:'#7a65c7',unit:'%'},
+    hit_rate:{label:sceneStatLabel('Hit Rate'),color:'#c79a3a',unit:'%'},
+    atk_down_resist:{label:sceneStatLabel('Attack Down Resistance'),color:'#b5654d',unit:'%'},
+    def_down_resist:{label:sceneStatLabel('Defense Down Resistance'),color:'#5d8aa8',unit:'%'},
+    enemy_def_down:{label:t('buffs.enemyDefenseReduction'),color:'#9b4d36',unit:'',direction:'down'},
+    enemy_hp_down:{label:t('buffs.enemyHpReduction'),color:'#9b4d36',unit:'',direction:'down'},
   }
-  const sceneStatOrder=['hp','atk','def','morale','crit_rate','evasion','hit_rate','atk_down_resist','def_down_resist','enemy_def_down']
+  const sceneStatOrder=Object.keys(sceneStatMeta).filter(stat=>sceneCards.some(card=>card.stat===stat))
   const sceneCardStar=card=>{
     const saved=Number(tracker.progress.sceneBuffStars?.[card.id]||0)
     if(saved>0) return Math.min(6,Math.max(0,Math.round(saved)))
@@ -447,9 +448,8 @@ export function BuffsPage(){
     const sign=card.direction==='down'?(value?'-':''):'+'
     return card.valueMode==='percent'?`${sign}${formatFixedNumber(value,locale,2)}%`:`${sign}${formatLocaleNumber(value,locale)}`
   }
-  const sceneTotalText=m=>sceneValueText({direction:m.direction,valueMode:m.unit==='%'?'percent':'flat'},m.total)
-  const sceneCardIds=(sceneCardBuffs.cards||[]).map(c=>c.id)
-  const sceneOwnedCount=(sceneCardBuffs.cards||[]).filter(c=>sceneCardStar(c)>0).length
+  const sceneTotalText=(m,total)=>sceneValueText({direction:m.direction,valueMode:m.unit==='%'?'percent':'flat'},total)
+  const sceneOwnedCount=sceneCards.filter(card=>sceneCardStar(card)>0).length
   const buffStats=['HP','Attack','Defense']
   const buildSourceRows=()=>{
     const rows=[]
@@ -496,7 +496,7 @@ export function BuffsPage(){
         })
       })
     })
-    ;(sceneCardBuffs.cards||[]).forEach(card=>{
+    sceneCards.forEach(card=>{
       const m=sceneStatMeta[card.stat]
       rows.push({
         bucket:'sceneBuffStars',
@@ -528,7 +528,7 @@ export function BuffsPage(){
     {label:t('buffs.specialUnits'),rows:BUFF_ARMIES.map(key=>({key,kind:'army',color:CC[ARMY_PARENT_STATE[key]]||'#888'}))},
     {label:t('buffs.siegeWeapons'),rows:BUFF_SIEGE.map(key=>({key,kind:'siege',color:SIEGE_META[key]?.color||'#888'}))},
   ]
-  const sceneOwnedByStat=stat=>(sceneCardBuffs.cards||[]).filter(c=>c.stat===stat).reduce((sum,c)=>sum+sceneCardValueAt(c),0)
+  const sceneOwnedByStat=stat=>sceneCards.filter(card=>card.stat===stat).reduce((sum,card)=>sum+sceneCardValueAt(card),0)
   const isProgressRowOwned=r=>r.bucket==='sceneBuffStars'?sceneCardStar({id:r.id})>0:tracker.isOwned(r.bucket,r.id)
   const allOwnedCount=progressRows.reduce((n,r)=>n+(isProgressRowOwned(r)?1:0),0)
   const statProgressCell=(kind,key,stat)=>(
@@ -576,7 +576,7 @@ export function BuffsPage(){
                   {sceneStatOrder.map(stat=>{
                     const meta=sceneStatMeta[stat]
                     const val=sceneOwnedByStat(stat)
-                    const text=sceneTotalText({...meta,total:val})
+                    const text=sceneTotalText(meta,val)
                     return(
                       <span key={stat} className="buff-summary-stat" data-scene-stat-total={stat}>
                         <b>{meta.label}</b>
@@ -595,7 +595,7 @@ export function BuffsPage(){
   const renderSceneCardsSection=()=>(
     <div className="buff-scene-section" style={{marginBottom:'2rem',display:'flex',flexDirection:'column',gap:'10px'}}>
         <div className="progress-section-bar">
-          <span>{t('buffs.buffsOwned', { owned: sceneOwnedCount, total: sceneCardIds.length })}</span>
+          <span>{t('buffs.buffsOwned', { owned: sceneOwnedCount, total: sceneCards.length })}</span>
           <div className="progress-filter-group" aria-label={t('buffs.ownershipFilter')}>
             {progressFilterItems.map(item=>(
               <button key={item.id} type="button" className={sceneProgressFilter===item.id?'active':''} onClick={()=>setSceneProgressFilter(item.id)}>{t(item.key,{defaultValue:item.label})}</button>
@@ -604,7 +604,8 @@ export function BuffsPage(){
         </div>
         {sceneStatOrder.map(stat=>{
           const m=sceneStatMeta[stat]
-          const cards=(sceneCardBuffs.cards||[]).filter(c=>c.stat===stat)
+          const cards=sceneCards.filter(card=>card.stat===stat)
+          const total=cards.reduce((sum,card)=>sum+card.value,0)
           const visibleCards=cards.filter(card=>{
             const owned=sceneCardStar(card)>0
             return sceneProgressFilter==='all'||(sceneProgressFilter==='owned'?owned:!owned)
@@ -621,7 +622,7 @@ export function BuffsPage(){
               }}>
                 <span style={{display:'inline-flex',alignItems:'center',gap:'10px',flexWrap:'wrap'}}>
                   <span style={{fontSize:'.86rem',fontWeight:900,color:m.color}}>{m.label}</span>
-                  <span dir="ltr" style={{fontSize:'.95rem',fontWeight:900,color:'var(--txt)'}}>{sceneTotalText(m)}</span>
+                  <span dir="ltr" style={{fontSize:'.95rem',fontWeight:900,color:'var(--txt)'}}>{sceneTotalText(m,total)}</span>
                   <span style={{fontSize:'.66rem',color:'var(--txt3)',padding:'2px 8px',borderRadius:'999px',background:'var(--bg2)',border:'1px solid var(--bdr)'}}>{t('ownedCount',{owned:ownedCount,total:cards.length})}</span>
                 </span>
               </summary>

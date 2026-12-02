@@ -197,8 +197,18 @@ export const buffSourceId=(_kind,_key,_stat,entry,_i)=>buffOwnershipId(entry)
 // holding rows out of the dataset, so provenance stays intact and the card
 // appears on its own release day with no code change.
 const cw6Cards=cw6SceneCards.cards||[]
-const releaseTimes=[...new Set(cw6Cards.map(card=>card.publicTime*1000).filter(time=>Number.isFinite(time)&&time>0))].sort((a,b)=>a-b)
+const passiveSceneCards=sceneCardBuffs.cards||[]
+const releaseTimes=[...new Set([...cw6Cards,...passiveSceneCards]
+  .map(card=>card.publicTime*1000)
+  .filter(time=>Number.isFinite(time)&&time>0)
+)].sort((a,b)=>a-b)
 const isCardPublic=(card,time)=>!card?.publicTime||card.publicTime*1000<=time
+const publicSceneCards=(cards,stage)=>cards.filter(card=>isCardPublic(card,stage)).map(card=>({
+  ...card,
+  image:versionPublicAsset(card.image),
+  thumb:versionPublicAsset(card.thumb),
+  ownerIcon:versionPublicAsset(card.ownerIcon),
+}))
 // Star-6 skills reach a character through the same card, so an unreleased card
 // must also keep its skill off the character page, the builder and Share Team.
 const withoutUnreleasedStar6=(character,unreleasedIds)=>{
@@ -273,12 +283,7 @@ const releaseDataCache=new Map()
 export function getReleaseData(time){
   const stage=releaseStage(releaseTimes,time)
   if(releaseDataCache.has(stage)) return releaseDataCache.get(stage)
-  const cards=cw6Cards.filter(card=>isCardPublic(card,stage)).map(card=>({
-    ...card,
-    image:versionPublicAsset(card.image),
-    thumb:versionPublicAsset(card.thumb),
-    ownerIcon:versionPublicAsset(card.ownerIcon),
-  }))
+  const cards=publicSceneCards(cw6Cards,stage)
   const unreleasedIds=new Set(cw6Cards.filter(card=>!isCardPublic(card,stage)).flatMap(card=>card.cwIds||[]))
   const roster=versionedRoster.map(character=>withoutUnreleasedStar6(character,unreleasedIds))
   const byId=Object.fromEntries(roster.map(character=>[character.id,character]))
@@ -286,6 +291,7 @@ export function getReleaseData(time){
   const data={
     ALL:roster,
     PUBLIC_CW6_CARDS:cards,
+    PUBLIC_SCENE_BUFF_CARDS:publicSceneCards(passiveSceneCards,stage),
     ARCHIVE_BROWSE_CHARACTERS:roster.filter(character=>Boolean(character.image)),
     CHAR_BY_ID:byId,
     CHAR_BY_NAME:byName,

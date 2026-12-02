@@ -1,0 +1,225 @@
+{
+  "_schema": "ranhq.scene_card_source/1",
+  "provenance": "VERIFIED_ORIGINAL",
+  "sourceSnapshot": "v8.9.0_20261125_61c98a09",
+  "releaseEvidence": {
+    "publicTime": 1796202000,
+    "status": "scheduled-in-master"
+  },
+  "masterSha256": {
+    "masters_001.bin": "b9d01724191cde6c9f3d7e25e9fee432a1da87d1a9b372538c6c525c1e83fd63",
+    "masters_002.bin": "fc74517fe58062ad2fd4b01c18edef12f9f684229622dbb5e8b833e8574e4772",
+    "masters_003.bin": "dc421dd7f24e392e6418127b7888c3e1534795604dc5681792911783ff2795e4",
+    "masters_004.bin": "4ea06a2bb1b1399b7c8a98efd0fcf9454818b2d1d2dec9ed0f4b36c8385163bd",
+    "masters_005.bin": "a493419ed998de8ed9f068e67878177efa1a6c432369f4a74c5c6aae674377c8"
+  },
+  "sceneCard": {
+    "id": 41001,
+    "name": "UR馬南慈:対秦国の結集",
+    "publicTime": 1796202000,
+    "rarityId": 4,
+    "scenePieceRankUp": 1,
+    "scenePiecePrice": -1,
+    "scenePiecePayBack": 40,
+    "scenePiecePayBackRankGroupId": 0,
+    "normalSkillId": 107,
+    "extraEffectCharacterId": 215,
+    "extraSkillId": 10000,
+    "extraEffectAbilityId": 1616,
+    "extraEffectTrickId1": 0,
+    "extraEffectTrickId2": 0,
+    "extraSpecialSkillId": 0,
+    "changeSkillId": 0,
+    "maxChangeSkillId": 0,
+    "replaceRankRate": 0,
+    "normalRankSkillGroupId": 40020,
+    "extraRankSkillGroupId": 41010,
+    "normalSkillTextId": 25,
+    "extraSkillTextId": 567,
+    "textId": 467,
+    "normalRankSkillTextId": 2,
+    "extraRankSkillTextId": 101,
+    "imageId": 11001,
+    "normalSkillMainIconId": 428,
+    "normalSkillSubIconId": 0,
+    "extraSkillMainIconId": 4,
+    "extraSkillSubIconId": 0,
+    "extraSkillSubIconIds": "0",
+    "secondSkillFlg": 0
+  },
+  "normalSkill": {
+    "id": 107,
+    "name": "【同盟争覇戦】敵軍体力低下",
+    "skillTypeId": 11,
+    "param1Min": 600,
+    "param1Max": 3000,
+    "param2Min": 0,
+    "param2Max": 0,
+    "param3Min": 0,
+    "param3Max": 0,
+    "param4Min": 0,
+    "param4Max": 0,
+    "param5Min": 0,
+    "param5Max": 0,
+    "param6Min": 0,
+    "param6Max": 0,
+    "param7Min": 0,
+    "param7Max": 0,
+    "textId": 30,
+    "mainIconId": 0,
+    "subIconId": 0
+  },
+  "ranks": [
+    {
+      "id": 401,
+      "name": "URランク１",
+      "rarityId": 4,
+      "rank": 1,
+      "maxLevel": 35,
+      "totalRankExp": 0
+    },
+    {
+      "id": 402,
+      "name": "URランク２",
+      "rarityId": 4,
+      "rank": 2,
+      "maxLevel": 40,
+      "totalRankExp": 50
+    },
+    {
+      "id": 403,
+      "name": "URランク３",
+      "rarityId": 4,
+      "rank": 3,
+      "maxLevel": 45,
+      "totalRankExp": 150
+    },
+    {
+      "id": 404,
+      "name": "URランク４",
+      "rarityId": 4,
+      "rank": 4,
+      "maxLevel": 50,
+      "totalRankExp": 350
+    },
+    {
+      "id": 405,
+      "name": "URランク５",
+      "rarityId": 4,
+      "rank": 5,
+      "maxLevel": 55,
+      "totalRankExp": 650
+    },
+    {
+      "id": 406,
+      "name": "URランク６",
+      "rarityId": 4,
+      "rank": 6,
+      "maxLevel": 60,
+      "totalRankExp": 1100
+    }
+  ],
+  "rankCapLevels": [
+    {
+      "id": 435,
+      "name": "UR Lv35",
+      "rarityId": 4,
+      "level": 35,
+      "totalLevelExp": 21360,
+      "skillLevelBonus": 21
+    },
+    {
+      "id": 440,
+      "name": "UR Lv40",
+      "rarityId": 4,
+      "level": 40,
+      "totalLevelExp": 39060,
+      "skillLevelBonus": 23
+    },
+    {
+      "id": 445,
+      "name": "UR Lv45",
+      "rarityId": 4,
+      "level": 45,
+      "totalLevelExp": 65150,
+      "skillLevelBonus": 26
+    },
+    {
+      "id": 450,
+      "name": "UR Lv50",
+      "rarityId": 4,
+      "level": 50,
+      "totalLevelExp": 101170,
+      "skillLevelBonus": 29
+    },
+    {
+      "id": 455,
+      "name": "UR Lv55",
+      "rarityId": 4,
+      "level": 55,
+      "totalLevelExp": 148170,
+      "skillLevelBonus": 32
+    },
+    {
+      "id": 460,
+      "name": "UR Lv60",
+      "rarityId": 4,
+      "level": 60,
+      "totalLevelExp": 206660,
+      "skillLevelBonus": 35
+    }
+  ],
+  "texts": {
+    "MsgSceneCardName.stbl": {
+      "slot": 467,
+      "value": "対秦国の結集",
+      "sha256": "fe9ef9f5a48c313c6e75f82181689bd8ebbe5faf11a7f24c8f0324f3819a1972"
+    },
+    "MsgSceneCardSkillName.stbl": {
+      "slot": 25,
+      "value": "敵軍体力低下【同盟争覇戦】",
+      "sha256": "03f2d1828d59875234f6a2b8b333ed44513393192c61737826d0085e790b0ddc"
+    },
+    "MsgSceneCardSkillDesc.stbl": {
+      "slot": 25,
+      "value": "同盟争覇戦で敵全部隊の体力上限が低下する。\n所持しているだけで効果が有効。",
+      "sha256": "45958b6d28525df4346c610277c56ec7e461cf1cc4ba34c502cfae06d0043fb9"
+    },
+    "MsgSceneCardSkillParamDesc.stbl": {
+      "slot": 25,
+      "value": "【同盟争覇戦】敵軍体力上限低下 -{1:value},,,,,,",
+      "sha256": "51c154cc67a90cd0e99346b91ae58b9acaccab444fcd644ad68c603de5061ee1"
+    }
+  },
+  "scaling": {
+    "valueMode": "flat",
+    "parameter": 1,
+    "maxCardLevel": 60,
+    "starValues": [
+      1983,
+      2186,
+      2389,
+      2593,
+      2796,
+      3000
+    ],
+    "basis": "Maximum card level at each UR rank. The level interpolation uses the same 600..3000 flat HP parameter range and rank caps as normal skill 100 on passive HP cards 40148, 40199, 40218 and 40247."
+  },
+  "artwork": {
+    "sourcePath": "C:\\kingdom_data\\decrypted\\scene_card\\sc11001_c.png",
+    "sourceSha256": "169c925da145ab1dfdfefae27424092143f3a9b40ed6197878c3bbfe2208c251",
+    "full": "/scene_cards/webp/Bananji-Enemy-HP-Reduction.webp",
+    "fullSha256": "a3d99b85e793929dc938daf998fdbcd8960eb9fc0b5cb29e15983134bca5d787",
+    "thumbnail": "/scene_cards/thumbs/Bananji-Enemy-HP-Reduction-thumb.webp",
+    "thumbnailSha256": "4c5113981b34c7d7c1f7a7f81d623b4730b346669427bac1e7936826d5d72666",
+    "fullSize": [
+      1024,
+      1024
+    ],
+    "thumbnailSize": [
+      320,
+      320
+    ],
+    "fullPixelIdentical": true
+  }
+}

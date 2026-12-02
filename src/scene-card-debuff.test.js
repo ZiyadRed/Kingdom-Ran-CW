@@ -2,7 +2,9 @@ import { describe, expect, it } from 'vitest'
 import cards from '../data/scene_card_cw_buffs.json'
 import cw6 from '../data/cw6_scene_cards.json'
 import source from '../data/source/queen_biki_scene_card_2026-11-01.json'
+import bananjiSource from '../data/source/bananji_scene_card_2026-12-02.json'
 import characters from '../data/source/characters.map.json'
+import { getReleaseData } from './core.jsx'
 import { CATALOGS } from './i18n/i18n.js'
 import { emptyProgress, parseProgressBackup, progressImportCounts } from './progress-storage.js'
 
@@ -57,5 +59,55 @@ describe('Queen Biki passive enemy DEF reduction', () => {
       expect(progressImportCounts(roundTrip)).toEqual({ cw6: 1, scene: 3, buffs: 1 })
     }
     expect(imported).toEqual(prior)
+  })
+})
+
+describe('Bananji passive enemy max HP reduction', () => {
+  const card = cards.cards.find(entry => entry.id === bananjiSource.sceneCard.id)
+
+  it('uses the original ownership effect and flat HP values at each UR rank cap', () => {
+    const { sceneCard, normalSkill, ranks, scaling, texts } = bananjiSource
+    expect(card).toMatchObject({
+      ownerId: 'bananji',
+      imageId: sceneCard.imageId,
+      name_jp: texts['MsgSceneCardName.stbl'].value,
+      stat: 'enemy_hp_down',
+      target: 'enemy',
+      direction: 'down',
+      valueMode: 'flat',
+      value: normalSkill.param1Max,
+      source: {
+        sceneCardId: sceneCard.id,
+        characterId: characters.characters.bananji.characterId,
+        normalSkillId: sceneCard.normalSkillId,
+        normalSkillTextId: sceneCard.normalSkillTextId,
+        skillTypeId: 11,
+      },
+    })
+    expect(card.source.characterId).toBe(sceneCard.extraEffectCharacterId)
+    expect(card.source.normalSkillId).toBe(normalSkill.id)
+    expect(texts['MsgSceneCardSkillDesc.stbl']).toMatchObject({
+      slot: sceneCard.normalSkillTextId,
+      value: '同盟争覇戦で敵全部隊の体力上限が低下する。\n所持しているだけで効果が有効。',
+    })
+    expect(CATALOGS.ja.buffs.enemyHpReduction).toBe(texts['MsgSceneCardSkillName.stbl'].value.replace('【同盟争覇戦】', ''))
+    const { param1Min: min, param1Max: max } = normalSkill
+    expect(card.starValues).toEqual(ranks.map(rank =>
+      Math.floor(min + (max - min) * (rank.maxLevel - 1) / (scaling.maxCardLevel - 1)),
+    ))
+    expect(cards.totals.enemyHpReduction).toBe(card.value)
+    expect(cards.totals.hp).toBe(cards.cards.filter(entry => entry.stat === 'hp').reduce((sum, entry) => sum + entry.value, 0))
+  })
+
+  it('exposes the passive to the tracker at the game-data time', () => {
+    const release = Date.parse('2026-12-02T09:00:00Z')
+    expect(card.publicTime * 1000).toBe(release)
+    expect(getReleaseData(release - 1).PUBLIC_SCENE_BUFF_CARDS.some(entry => entry.id === card.id)).toBe(false)
+    expect(getReleaseData(release).PUBLIC_SCENE_BUFF_CARDS.find(entry => entry.id === card.id)).toMatchObject({
+      ownerId: card.ownerId,
+      thumb: `${card.thumb}?v=${bananjiSource.artwork.thumbnailSha256.slice(0, 16)}`,
+      image: `${card.image}?v=${bananjiSource.artwork.fullSha256.slice(0, 16)}`,
+    })
+    expect(cw6.cards.find(entry => entry.id === card.id)).toBeUndefined()
   })
 })

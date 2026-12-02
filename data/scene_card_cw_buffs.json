@@ -9,7 +9,8 @@
     "hitRate": 700,
     "atkDownResist": 500,
     "defDownResist": 500,
-    "enemyDefReduction": 500
+    "enemyDefReduction": 500,
+    "enemyHpReduction": 3000
   },
   "cards": [
     {
@@ -597,6 +598,42 @@
         "nameTextId": 463,
         "normalSkillTextId": 27,
         "evidence": "data/source/queen_biki_scene_card_2026-11-01.json"
+      }
+    },
+    {
+      "id": 41001,
+      "imageId": 11001,
+      "name_en": "Rally Against Qin",
+      "name_jp": "対秦国の結集",
+      "stat": "enemy_hp_down",
+      "statLabel": "Enemy Max HP Reduction",
+      "value": 3000,
+      "valueMode": "flat",
+      "direction": "down",
+      "target": "enemy",
+      "image": "/scene_cards/webp/Bananji-Enemy-HP-Reduction.webp",
+      "ownerId": "bananji",
+      "ownerName": "Bananji",
+      "ownerNameJp": "馬南慈",
+      "ownerIcon": "/icons/Bananji.webp",
+      "thumb": "/scene_cards/thumbs/Bananji-Enemy-HP-Reduction-thumb.webp",
+      "publicTime": 1796202000,
+      "starValues": [
+        1983,
+        2186,
+        2389,
+        2593,
+        2796,
+        3000
+      ],
+      "source": {
+        "sceneCardId": 41001,
+        "characterId": 215,
+        "normalSkillId": 107,
+        "skillTypeId": 11,
+        "nameTextId": 467,
+        "normalSkillTextId": 25,
+        "evidence": "data/source/bananji_scene_card_2026-12-02.json"
       }
     }
   ]

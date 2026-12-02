@@ -92,6 +92,7 @@ const completeBuilder = {
 
 test('Japanese authored UI uses official terms and source-backed Scene Card owner names', async ({ page, path, locale }) => {
   test.skip(locale !== 'ja', 'Japanese authenticity contract')
+  await page.clock.setFixedTime(new Date(Math.max(Date.now(), ...sceneCards.map(card => (card.publicTime ?? 0) * 1000))))
   await instrumentStorage(page, {
     'ranhq:party-builder': JSON.stringify(completeBuilder),
     'ranhq-progress-v3': JSON.stringify({

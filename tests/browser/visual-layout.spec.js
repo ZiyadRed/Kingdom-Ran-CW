@@ -18,6 +18,7 @@ const overlap = (one, two) => (
 )
 
 test('Scene Card totals keep localized labels and values readable without collisions', async ({ page, path, locale }) => {
+  await page.clock.setFixedTime(new Date(Math.max(Date.now(), ...sceneCards.map(card => (card.publicTime ?? 0) * 1000))))
   await instrumentStorage(page, {
     'ranhq-progress-v3': JSON.stringify({
       cw6Cards: {}, sceneBuffCards: {}, buffSources: {},
