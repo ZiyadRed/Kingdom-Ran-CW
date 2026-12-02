@@ -2267,17 +2267,22 @@ function TierTeamCard({team,def,ss=false,onLoadTeam}){
   const locale = useLocale()
   const{t}=useTranslation('common')
   const chars=team.members.map(findCharByName).filter(Boolean)
+  const teamName=localizedTeamName(team.name,locale.code)
   // Clicking a team card loads it into the Party Builder (attacking side).
   const load=onLoadTeam?()=>onLoadTeam(chars,'attack'):null
   const interactive=load?{
     role:'button',tabIndex:0,
-    'aria-label':`${t('setAttacker')}: ${localizedTeamName(team.name,locale.code)}`,
+    'aria-label':`${t('setAttacker')}: ${teamName}`,
     onClick:load,
     onKeyDown:event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();load()}},
   }:{}
+  const style={'--mw-accent':def.accent,'--mw-ring':ss?'#b9912e':def.ring,'--mw-faction':CC[team.country]||'#8a7a62'}
   return(
-    <div className={'mw-team'+(ss?' mw-team--ss':'')+(load?' mw-team--load':'')} data-team-preset={team.name} style={{borderInlineStartColor:def.accent}} {...interactive}>
-      <div className="mw-team-name">{localizedTeamName(team.name,locale.code)}</div>
+    <div className={'mw-team'+(ss?' mw-team--ss':'')+(load?' mw-team--load':'')} data-team-preset={team.name} style={style} {...interactive}>
+      <div className="mw-team-head">
+        <div className="mw-team-name">{teamName}</div>
+        <span className="mw-team-faction">{countryGroupLabel(team.country,locale,t)}</span>
+      </div>
       <div className="mw-team-members" dir="ltr">
         {chars.map((c,ci)=>{
           const star6=(c.skills||[]).some(s=>s.star6)
@@ -2285,8 +2290,8 @@ function TierTeamCard({team,def,ss=false,onLoadTeam}){
           const roleLabel=roleType?localizedText(roleType,locale):null
           return(
             <div key={ci} className="mw-member" dir={locale.direction}>
-              <div className="mw-avatar" style={{borderColor:ss?'#b9912e':def.ring}}>
-                <CharIcon c={c} size={44} round={true} className="mw-avatar-img"/>
+              <div className="mw-avatar">
+                <CharIcon c={c} size={48} round={true} className="mw-avatar-img"/>
               </div>
               {(roleType||star6)&&<div className="mw-badges">
                 {roleType&&<span className={`mw-role-badge mw-role-badge-${roleType.toLowerCase()}`} data-role-badge={roleType} role="img" aria-label={roleLabel} title={roleLabel}>
@@ -2303,21 +2308,34 @@ function TierTeamCard({team,def,ss=false,onLoadTeam}){
   )
 }
 
+const TIER_ORDER=['S','A','B','C']
+
 export function TierPage({onLoadTeam}){
   const { t } = useTranslation('common')
   // The SS showcase is drawn only while a team actually holds that tier.
   const ssTeams=TIER_TEAMS.filter(team=>team.tier==='SS')
+  const tiers=TIER_ORDER.map(tier=>({tier,def:TIER_DEFS[tier],teams:TIER_TEAMS.filter(team=>team.tier===tier)})).filter(row=>row.teams.length)
+  const jumpTo=tier=>{
+    const target=document.getElementById(`mw-tier-${tier}`)
+    if(!target) return
+    const reduce=window.matchMedia?.('(prefers-reduced-motion: reduce)').matches
+    target.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'})
+  }
   return(
     <div className="mw-wrap">
       <div className="mw-inner">
 
-        {/* Hero header */}
-        <div className="mw-hero">
+        {/* Hero header + tier jump bar */}
+        <header className="mw-hero">
           <h1 className="mw-hero-title">{t('meta.title')}</h1>
-          <div className="mw-hero-sub">{t('meta.subtitle')}</div>
-          <div className="mw-hero-by">{t('meta.by')} <span>Doge</span></div>
+          <p className="mw-hero-sub">{t('meta.subtitle')}</p>
+          <div className="mw-jump">
+            {tiers.map(({tier,def})=>(
+              <button key={tier} type="button" className="mw-jump-btn" style={{background:def.badge,color:def.badgeText}} onClick={()=>jumpTo(tier)} aria-label={t('meta.tier',{tier})}>{tier}</button>
+            ))}
+          </div>
           <div className="mw-hero-accent"/>
-        </div>
+        </header>
 
         {/* SS — apex showcase (single, centered team) */}
         {ssTeams.length>0&&<section className="mw-ss">
@@ -2334,28 +2352,24 @@ export function TierPage({onLoadTeam}){
           </div>
           <div className="mw-ss-body">
             <div className="mw-ss-teams">
-              {ssTeams.map((team,ti)=><TierTeamCard key={ti} team={team} def={TIER_DEFS.SS} ss onLoadTeam={onLoadTeam}/>)}
+              {ssTeams.map(team=><TierTeamCard key={team.name} team={team} def={TIER_DEFS.SS} ss onLoadTeam={onLoadTeam}/>)}
             </div>
             <div className="mw-ss-tagline">{t('meta.kings')}</div>
           </div>
         </section>}
 
-        {/* S / A / B / C */}
-        {['S','A','B','C'].map(tier=>{
-          const def=TIER_DEFS[tier]
-          const teams=TIER_TEAMS.filter(t=>t.tier===tier)
-          return(
-            <section key={tier} className="mw-section">
-              <div className="mw-tier-head">
-                <div className="mw-tier-badge" style={{background:def.badge,color:def.badgeText}}>{tier}</div>
-                <div className="mw-tier-label" style={{color:def.label}}>{t('meta.tier', { tier })}</div>
-              </div>
-              <div className="mw-teams">
-                {teams.map((team,ti)=><TierTeamCard key={ti} team={team} def={def} onLoadTeam={onLoadTeam}/>)}
-              </div>
-            </section>
-          )
-        })}
+        {/* S / A / B / C — a coloured rail per tier, teams flow beside it */}
+        {tiers.map(({tier,def,teams})=>(
+          <section key={tier} id={`mw-tier-${tier}`} className="mw-section" style={{'--mw-accent':def.accent}} aria-labelledby={`mw-tier-${tier}-label`}>
+            <div className="mw-tier-head">
+              <div className="mw-tier-badge" style={{background:def.badge,color:def.badgeText}} aria-hidden="true">{tier}</div>
+              <h2 id={`mw-tier-${tier}-label`} className="mw-tier-label" style={{color:def.label}}>{t('meta.tier', { tier })}</h2>
+            </div>
+            <div className="mw-teams">
+              {teams.map(team=><TierTeamCard key={team.name} team={team} def={def} onLoadTeam={onLoadTeam}/>)}
+            </div>
+          </section>
+        ))}
 
         <p className="mw-source">{t('meta.source')}</p>
       </div>

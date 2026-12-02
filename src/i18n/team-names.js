@@ -46,8 +46,14 @@ const TEAM_NAMES = {
   'Kanki':          { ja: '桓騎軍',        ar: 'جيش كانكي', fr: 'Armée de Kanki' },
   'Ousen Army':     { ja: '王翦軍',        ar: 'جيش أوسن', fr: 'Armée d’Ousen' },
   'Yan':            { ja: '燕国編成',      ar: 'تشكيلة يان', fr: 'Compo Yan' },
+  // 紀彗軍 / جيش كيسوي / armée de Kisui are the game's own term (see the lexicons).
+  'Kisui Army':     { ja: '紀彗軍',        ar: 'جيش كيسوي', fr: 'Armée de Kisui' },
+  'Hi Shin Infantry':{ ja: '飛信隊歩兵',   ar: 'مشاة وحدة الهاي شين', fr: 'Infanterie Hi Shin' },
+  '6GG v2':         { ja: '六大将軍編成2', ar: 'الجنرالات الستة العظام (نسخة 2)', fr: 'Six Grands Généraux v2' },
+  'Ai v2':          { ja: '毐国編成2',     ar: 'آي (نسخة 2)', fr: 'Ai v2' },
 
   // ── Party-Builder-only extras ──
+  'Ai v1':          { ja: '毐国編成1',     ar: 'آي (نسخة 1)', fr: 'Ai v1' },
   'Ouhon':          { ja: '王賁編成',      ar: 'تشكيلة أوهون', fr: 'Compo Ouhon' },
   'Ousen v3':       { ja: '王翦編成3',       ar: 'أوسن (نسخة 3)', fr: 'Ousen v3' },
   'Karin':          { ja: '媧燐編成',      ar: 'تشكيلة كارين', fr: 'Compo Karin' },

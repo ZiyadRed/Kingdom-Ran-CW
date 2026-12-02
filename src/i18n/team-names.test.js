@@ -50,6 +50,20 @@ describe('team preset names', () => {
     expect(localizedTeamName('Shouheikun', 'fr')).toBe('Compo Shouheikun')
   })
 
+  it('localizes the 2026-12-02 formations with the game’s own unit names', () => {
+    expect(localizedTeamName('Kisui Army', 'ja')).toBe(`${JA_NAMES.Kisui}軍`)
+    expect(localizedTeamName('Hi Shin Infantry', 'ja')).toBe('飛信隊歩兵')
+    expect(localizedTeamName('6GG v2', 'ja')).toBe('六大将軍編成2')
+    expect(localizedTeamName('Ai v1', 'ja')).toBe('毐国編成1')
+    expect(localizedTeamName('Ai v2', 'ja')).toBe('毐国編成2')
+    for (const name of ['Kisui Army', 'Hi Shin Infantry', '6GG v2', 'Ai v1', 'Ai v2']) {
+      for (const locale of ['ja', 'ar', 'fr']) {
+        expect(TEAM_NAMES[name][locale], `${name} ${locale}`).toBeTruthy()
+      }
+      expect(TEAM_NAMES[name].ja, name).not.toMatch(/[A-Za-z]/)
+    }
+  })
+
   it('leaves English alone and falls back rather than guessing', () => {
     expect(localizedTeamName('Gyokuhou', 'en')).toBe('Gyokuhou')
     expect(localizedTeamName('Some Future Team', 'ja')).toBe('Some Future Team')

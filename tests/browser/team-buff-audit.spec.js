@@ -37,9 +37,9 @@ test('new presets preserve order on both sides and only explicitly ranked teams 
     }
     await page.goto(path('/tiers'))
     const section=tier=>page.locator('.mw-section').filter({has:page.locator('.mw-tier-badge',{hasText:new RegExp(`^${tier}$`)})})
-    await expect(section('B').locator('[data-team-preset="Qin Bow Command"]')).toHaveCount(1)
-    await expect(section('A').locator('[data-team-preset="Rigan"]')).toHaveCount(1)
-    for(const name of ['Riboku Vanguard','Wei v2','Kanmei Army']) await expect(page.locator(`[data-team-preset="${name}"]`)).toHaveCount(0)
+    await expect(section('A').locator('[data-team-preset="Qin Bow Command"]')).toHaveCount(1)
+    await expect(section('B').locator('[data-team-preset="Kanmei Army"]')).toHaveCount(1)
+    for(const name of ['Riboku Vanguard','Wei v2','Rigan']) await expect(page.locator(`[data-team-preset="${name}"]`)).toHaveCount(0)
     expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(viewport.width)
   }
 })

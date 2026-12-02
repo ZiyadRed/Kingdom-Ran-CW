@@ -153,10 +153,10 @@ describe('complete Conquest effect review',()=>{
 describe('November preset teams and role limits',()=>{
   it.each([
     ['Riboku Vanguard',['Shunsuiju','Houken','Bananji','Riboku'],undefined],
-    ['Qin Bow Command',['Shouheikun','Sougen','Soujin','Soutan'],'B'],
+    ['Qin Bow Command',['Shouheikun','Sougen','Soujin','Soutan'],'A'],
     ['Wei v2',['Tairoji','Ranbihaku','Reiou','Gohoumei'],undefined],
-    ['Kanmei Army',['Kyoubou','Kanmei','Beiman','Jinou'],undefined],
-    ['Rigan',['Kishou','Kisui','Batei','Ryuuto'],'A'],
+    ['Kanmei Army',['Kyoubou','Kanmei','Beiman','Jinou'],'B'],
+    ['Rigan',['Kishou','Kisui','Batei','Ryuuto'],undefined],
   ])('%s keeps the supplied order and explicit tier placement',(name,members,tier)=>{
     const teams=META_TEAMS.filter(team=>team.name===name)
     expect(teams).toHaveLength(1)

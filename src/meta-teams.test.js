@@ -105,10 +105,10 @@ describe('the two Chu meta teams', () => {
 describe('new Metawatch formations', () => {
   const byName = (name) => META_TEAMS.filter((team) => team.name === name)
 
-  it('adds Renpa v3 exactly once as the supplied Wei Tier B formation', () => {
+  it('keeps Renpa v3 exactly once as the supplied Wei Tier A formation', () => {
     expect(byName('Renpa v3')).toHaveLength(1)
     const team = byName('Renpa v3')[0]
-    expect(team.tier).toBe('B')
+    expect(team.tier).toBe('A')
     expect(team.country).toBe('wei')
     expect(team.members).toEqual(['Rinko', 'Renpa', 'Kaishibou', 'Gohoumei'])
     expect(team.members.map((name) => findCharByName(name)?.name_en))
@@ -151,5 +151,50 @@ describe('Metawatch role portrait badges', () => {
     expect(pagesSource).toContain('data-cw6-badge="true"')
     expect(stylesSource).toContain('.mw-badges { position: absolute;')
     expect(stylesSource).toContain('.mw-role-badge img {')
+  })
+})
+
+describe('the 2026-12-02 tier list', () => {
+  const byName = (name) => META_TEAMS.filter((team) => team.name === name)
+  const ids = (name) => byName(name)[0].members.map((member) => findCharByName(member)?.id)
+
+  it('ranks exactly the owner-curated teams, in the given order', () => {
+    const tiers = Object.fromEntries(['SS', 'S', 'A', 'B', 'C'].map((tier) => [tier, TIER_TEAMS.filter((team) => team.tier === tier).map((team) => team.name)]))
+    expect(tiers).toEqual({
+      SS: [],
+      S: ['Wei', 'Gyokuhou', 'YTW', 'Archers', 'Chu Shields', 'Kisui Army'],
+      A: ['Zhao', 'Qin Shields', 'Hi Shin', 'Qin Bow Command', 'Renpa v3', 'Chu Cavalry'],
+      B: ['6GG v2', 'Kanki', 'Moubo', 'Hi Shin Infantry', 'Archer Garrison', 'Kanmei Army'],
+      C: ['Han', 'Yan', 'Ai v2'],
+    })
+  })
+
+  it('adds the new formations once each with the requested generals', () => {
+    const expected = {
+      'Kisui Army': ['zhao', ['batei', 'kisui', 'shinseijou', 'ryuuto']],
+      'Hi Shin Infantry': ['qin', ['tonkaku', 'kanto', 'heirai', 'tonkoku']],
+      'Qin Shields': ['qin', ['hakuki', 'akou', 'raido', 'ousen']],
+      '6GG v2': ['qin', ['sho', 'hakuki', 'ouki', 'koshou']],
+      'Ai v1': ['ai', ['rouai', 'queen_biki', 'hanoki', 'wategi']],
+      'Ai v2': ['ai', ['koreki', 'rouai', 'hanoki', 'hanroki']],
+    }
+    for (const [name, [country, members]] of Object.entries(expected)) {
+      expect(byName(name), name).toHaveLength(1)
+      expect(byName(name)[0].country, name).toBe(country)
+      expect(ids(name), name).toEqual(members)
+    }
+    expect(byName('Ai v1')[0].tier).toBeUndefined()
+  })
+
+  it('keeps formerly ranked teams available in the Party Builder only', () => {
+    for (const name of ['Karin + Kanmei', 'Hakuki + Ousen', 'YTW + Triplets', 'Rigan', '6GG', 'Renpa v1', 'Karin Army', 'Ai', 'Ousen Army']) {
+      expect(byName(name), name).toHaveLength(1)
+      expect(byName(name)[0].tier, name).toBeUndefined()
+    }
+  })
+
+  it('no longer credits a tier-list author', () => {
+    expect(pagesSource).not.toContain('Doge')
+    expect(pagesSource).not.toContain("t('meta.by')")
   })
 })
