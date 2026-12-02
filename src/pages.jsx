@@ -601,7 +601,7 @@ export function ArchivePage({onAddToBuilder,onLoadTeam}){
             {previousCharacter
               ?<Link className="detail-step" to={`/archive/characters/${previousCharacter.id}${returnSearch}`} aria-label={`${t('archive.previousGeneral')}: ${previousCharacter.displayName}`}><span aria-hidden="true">‹</span> {previousCharacter.displayName}</Link>
               :<span className="detail-step-spacer"/>}
-            {onAddToBuilder&&<button type="button" className="detail-add-builder" onClick={()=>onAddToBuilder(selected)}>+ {t('archive.addToBuilder')}</button>}
+            {onAddToBuilder&&<button type="button" className="detail-add-builder" onClick={()=>onAddToBuilder(selected,findCharById)}>+ {t('archive.addToBuilder')}</button>}
             {nextCharacter
               ?<Link className="detail-step detail-step-next" to={`/archive/characters/${nextCharacter.id}${returnSearch}`} aria-label={`${t('archive.nextGeneral')}: ${nextCharacter.displayName}`}>{nextCharacter.displayName} <span aria-hidden="true">›</span></Link>
               :<span className="detail-step-spacer"/>}
@@ -1180,7 +1180,7 @@ export function BuilderPage({atk:atkIds,def:defIds,atkSk,defSk,setAtkSk,setDefSk
   },[])
   return(
     <div className="main-page builder-page">
-      {picker&&<Picker onSelect={c=>setSlot(c,picker.side,picker.idx)} onClose={()=>setPicker(null)} excl={excl} returnFocus={()=>document.querySelector(`[data-builder-slot="${picker.side}-${picker.idx}"] button, button[data-builder-slot="${picker.side}-${picker.idx}"]`)}/>}
+      {picker&&<Picker onSelect={c=>setSlot(c,picker.side,picker.idx,findCharById)} onClose={()=>setPicker(null)} excl={excl} returnFocus={()=>document.querySelector(`[data-builder-slot="${picker.side}-${picker.idx}"] button, button[data-builder-slot="${picker.side}-${picker.idx}"]`)}/>}
       <h1 className="pg-title">{t('builder.title')}</h1>
       <p className="pg-sub">{t('builder.subtitle')}</p>
       {atkF.length+defF.length===0&&<p className="builder-empty-hint"><button type="button" onClick={scrollToKnownTeams}>{t('builder.emptyHint')}</button></p>}

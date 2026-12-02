@@ -10,9 +10,11 @@ export const CASTLE_POINT_VALUES = {
   small: 1000,
 }
 
+// Normal and Selection battles keep separate boards; the label is the
+// battle's name, never a bare version number.
 const MODES = [
-  { id: 'normal', label: '1.0' },
-  { id: 'selection', label: '2.0' },
+  { id: 'normal', labelKey: 'castlePoints.versionOne' },
+  { id: 'selection', labelKey: 'castlePoints.versionTwo' },
 ]
 
 const CASTLE_TYPES = [
@@ -243,58 +245,63 @@ export default function CastlePointsPage(){
     })
   }
 
+  const maxProjected = Math.max(0, ...ranked.map(alliance => alliance.projected))
+  const barWidth = value => (maxProjected > 0 ? `${(value / maxProjected) * 100}%` : '0%')
+  const standingTitle = standing?.status === 'tied-first'
+    ? t('castlePoints.projectedTiedFirst')
+    : standing?.status === 'first'
+      ? t('castlePoints.projectedFirst')
+      : pointsLabel(gapToFirst, 'behindFirst', t, locale)
+  const standingDetail = standing?.status === 'tied-first'
+    ? t('castlePoints.tiedLeading')
+    : standing?.status === 'first'
+      ? t('castlePoints.leading')
+      : t('castlePoints.roughly', { count: castleEquivalent(gapToFirst, t, locale) })
+
   return (
     <div className="castle-points-page">
-      <section className="cp-head">
-        <div>
-          <p>{t('castlePoints.tool')}</p>
+      <header className="cp-head">
+        <div className="cp-head-title">
           <h1>{t('castlePoints.title')}</h1>
-        </div>
-        <div className="cp-mode-tabs" role="tablist" aria-label={t('castlePoints.mode')}>
-          {MODES.map(item => (
-            <button
-              key={item.id}
-              type="button"
-              role="tab"
-              aria-selected={mode === item.id}
-              className={mode === item.id ? 'is-active' : ''}
-              onClick={() => setMode(item.id)}
-              title={item.id === 'normal' ? t('castlePoints.versionOne') : t('castlePoints.versionTwo')}
-            >
-              {item.label}
-            </button>
-          ))}
-        </div>
-      </section>
-
-      <p className="cp-mode-help">{t('castlePoints.versionOne')} · {t('castlePoints.versionTwo')}</p>
-
-      <section className="cp-score-strip" aria-label={t('castlePoints.pointSummary')}>
-        {CASTLE_TYPES.map(type => (
-          <div key={type.id} className={`cp-score-card cp-score-${type.id}`}>
-            <img src={type.icon} alt="" aria-hidden="true" />
-            <div>
-              <b>{formatNumber(CASTLE_POINT_VALUES[type.id], locale)}</b>
-              <span>{castleTypeLabel(type.id, t, i18n.language)}</span>
-            </div>
+          <div className="cp-mode-tabs" role="tablist" aria-label={t('castlePoints.mode')}>
+            {MODES.map(item => (
+              <button
+                key={item.id}
+                type="button"
+                role="tab"
+                aria-selected={mode === item.id}
+                className={mode === item.id ? 'is-active' : ''}
+                onClick={() => setMode(item.id)}
+              >
+                {t(item.labelKey)}
+              </button>
+            ))}
           </div>
-        ))}
+        </div>
+
+        {/* Your alliance's projected place: the one answer this page exists for. */}
         <div
-          className="cp-score-card cp-score-mine"
+          className={`cp-score-mine${standing?.status !== 'behind' ? ' is-leading' : ''}`}
           data-rank={me?.rank}
           data-tied={me?.isTied ? 'true' : 'false'}
         >
-          <b>{me ? t('castlePoints.rankLabel', { rank: formatNumber(me.rank, locale) }) : '-'}</b>
-          <span>{me ? projectedSummary(me.projected, t, locale) : t('noBoard', { defaultValue: 'No board' })}</span>
+          <div className="cp-standing-rank">
+            <b>{me ? t('castlePoints.rankLabel', { rank: formatNumber(me.rank, locale) }) : '-'}</b>
+            <span>{me ? projectedSummary(me.projected, t, locale) : t('noBoard', { defaultValue: 'No board' })}</span>
+          </div>
+          <div className={`cp-gap-box${standing?.status !== 'behind' ? ' is-leading' : ''}`} data-standing={standing?.status}>
+            <b>{standingTitle}</b>
+            <span>{standingDetail}</span>
+          </div>
         </div>
-      </section>
+      </header>
 
       <div className="cp-layout">
         <section className="cp-panel cp-board-panel">
           <div className="cp-panel-head">
             <div>
               <h2>{t('castlePoints.board')}</h2>
-              <span>{countLabel(board.length, 'allianceCount', t, locale)} / {countLabel(totalCastles, 'castleCount', t, locale)}</span>
+              <span>{countLabel(board.length, 'allianceCount', t, locale)} · {countLabel(totalCastles, 'castleCount', t, locale)}</span>
             </div>
             <div className="cp-head-actions">
               {isEmptyBoard(board) && <button type="button" className="cp-soft-btn ux-example-btn" onClick={loadExample}>{t('ux.example.load')}</button>}
@@ -309,9 +316,12 @@ export default function CastlePointsPage(){
                   <th>{t('castlePoints.alliance')}</th>
                   {CASTLE_TYPES.map(type => (
                     <th key={type.id}>
-                      <span className="cp-castle-head">
+                      <span className="cp-castle-head" title={castleTypeLabel(type.id, t, i18n.language)}>
                         <img src={type.icon} alt="" aria-hidden="true" />
-                        <span>{t(`castlePoints.${type.id}Short`, { defaultValue: type.short })}</span>
+                        <span className="cp-castle-head-text">
+                          <span>{t(`castlePoints.${type.id}Short`, { defaultValue: type.short })}</span>
+                          <small>{formatNumber(CASTLE_POINT_VALUES[type.id], locale)}</small>
+                        </span>
                       </span>
                     </th>
                   ))}
@@ -326,7 +336,7 @@ export default function CastlePointsPage(){
                   const today = result?.today || 0
                   const projected = result?.projected || 0
                   return (
-                    <tr key={alliance.id}>
+                    <tr key={alliance.id} className={alliance.isMine ? 'is-mine' : undefined}>
                       <td>
                         <div className="cp-name-cell">
                           <input
@@ -345,6 +355,7 @@ export default function CastlePointsPage(){
                           <span className="cp-mobile-cell-label">
                             <img src={type.icon} alt="" aria-hidden="true" />
                             {castleTypeLabel(type.id, t, i18n.language)}
+                            <small>{formatNumber(CASTLE_POINT_VALUES[type.id], locale)}</small>
                           </span>
                           <CastleStepper
                             alliance={alliance}
@@ -383,7 +394,7 @@ export default function CastlePointsPage(){
           <div className="cp-panel-head">
             <div>
               <h2>{t('castlePoints.ranking')}</h2>
-            <span>{pointsLabel(totalToday, 'pointsToday', t, locale)}</span>
+              <span>{pointsLabel(totalToday, 'pointsToday', t, locale)}</span>
             </div>
           </div>
 
@@ -392,7 +403,7 @@ export default function CastlePointsPage(){
             {ranked.map((alliance, index) => (
               <div
                 key={alliance.id}
-                className={`cp-rank-row is-rank-${Math.min(alliance.rank, 3)}${alliance.isMine ? ' is-mine' : ''}`}
+                className={`cp-rank-row is-rank-${Math.min(alliance.rank, 4)}${alliance.isMine ? ' is-mine' : ''}`}
                 data-alliance-id={alliance.id}
                 data-rank={alliance.rank}
                 data-tied={alliance.isTied ? 'true' : 'false'}
@@ -410,22 +421,14 @@ export default function CastlePointsPage(){
                     <b>{formatNumber(alliance.projected, locale)}</b>
                     <span>{`+${formatNumber(alliance.today || 0, locale)}`}</span>
                   </div>
+                  {/* Carried points in stone, today's castles in gold. */}
+                  <div className="cp-rank-bar" aria-hidden="true">
+                    <span className="cp-bar-carried" style={{ width: barWidth(alliance.carried) }} />
+                    <span className="cp-bar-today" style={{ width: barWidth(alliance.today) }} />
+                  </div>
                 </div>
               </div>
             ))}
-          </div>
-
-          <div className={`cp-gap-box${standing?.status !== 'behind' ? ' is-leading' : ''}`} data-standing={standing?.status}>
-            <b>{standing?.status === 'tied-first'
-              ? t('castlePoints.projectedTiedFirst')
-              : standing?.status === 'first'
-                ? t('castlePoints.projectedFirst')
-                : pointsLabel(gapToFirst, 'behindFirst', t, locale)}</b>
-            <span>{standing?.status === 'tied-first'
-              ? t('castlePoints.tiedLeading')
-              : standing?.status === 'first'
-                ? t('castlePoints.leading')
-                : t('castlePoints.roughly', { count: castleEquivalent(gapToFirst, t, locale) })}</span>
           </div>
         </aside>
       </div>

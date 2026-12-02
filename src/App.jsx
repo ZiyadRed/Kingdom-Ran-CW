@@ -3,7 +3,7 @@ import { Routes, Route, Link, useNavigate, useLocation } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { canonicalPath, characterRouteId, routeSeo, setSeo } from './seo.js'
 import { enabledLocales, localePrefixedPath, stripLocalePrefix, useLocale, writeLocalePreference } from './i18n/index.js'
-import { builderStateHasSetup, createDefaultBuilderState, DEFAULT_BUILDER_SKILL_MASK, reconcileBuilderState, usePersistedBuilderState } from './builder-storage.js'
+import { builderStateHasSetup, createDefaultBuilderState, DEFAULT_BUILDER_SKILL_MASK, defaultRoleMasks, defaultRoleSelection, reconcileBuilderState, usePersistedBuilderState } from './builder-storage.js'
 import { decodeBuilderShareSearch } from './builder-share.js'
 import RouteErrorBoundary from './RouteErrorBoundary.jsx'
 import Dialog from './Dialog.jsx'
@@ -189,21 +189,29 @@ export default function App(){
     setTeam(p=>p.map(id=>id===char.id?null:id))
     if(idx>=0) setSk(p=>p.map((m,i)=>i===idx?{...DEFAULT_SK}:m))
   }
-  const setSlot=(char,side,idx)=>{
-    const isAtk=side==='attack'
-    const setTeam=isAtk?setAtk:setDef
-    const setSk=isAtk?setAtkSk:setDefSk
-    setTeam(p=>{const n=[...p];const e=n.findIndex(id=>id===char.id);if(e!==-1)n[e]=null;n[idx]=char.id;return n})
-    setSk(p=>{const n=[...p];n[idx]={...DEFAULT_SK};return n})
+  // `lookup` (id -> character) lets a newly placed Leader/Strategist start
+  // with its role on without taking it from a general already holding it.
+  const setSlot=(char,side,idx,lookup)=>{
+    const teamKey=side==='attack'?'attack':'defense'
+    const skKey=side==='attack'?'attackSkills':'defenseSkills'
+    setBuilderState(previous=>{
+      const team=[...previous[teamKey]]
+      const existing=team.findIndex(id=>id===char.id)
+      if(existing!==-1) team[existing]=null
+      team[idx]=char.id
+      const masks=[...previous[skKey]]
+      masks[idx]={...DEFAULT_SK,role:defaultRoleSelection(team,masks,idx,char,lookup)}
+      return {...previous,[teamKey]:team,[skKey]:masks}
+    })
   }
   // Archive profiles drop a general into the first open Attacking slot (then
   // Defending). A general already on a team, or a full builder, just opens it.
-  const addToBuilder=char=>{
+  const addToBuilder=(char,lookup)=>{
     if(char&&!atk.includes(char.id)&&!def.includes(char.id)){
       const atkIdx=atk.findIndex(id=>!id)
       const defIdx=def.findIndex(id=>!id)
-      if(atkIdx!==-1) setSlot(char,'attack',atkIdx)
-      else if(defIdx!==-1) setSlot(char,'defense',defIdx)
+      if(atkIdx!==-1) setSlot(char,'attack',atkIdx,lookup)
+      else if(defIdx!==-1) setSlot(char,'defense',defIdx,lookup)
     }
     navigate('/builder')
   }
@@ -223,8 +231,9 @@ export default function App(){
   const loadMetaTeam=(chars,side)=>{
     const picked=(chars||[]).filter(Boolean).slice(0,4)
     const slots=[...picked.map(char=>char.id),...Array(Math.max(0,4-picked.length)).fill(null)]
-    if(side==='attack'){ setAtk(slots); setAtkSk(defaultSks()) }
-    else { setDef(slots); setDefSk(defaultSks()) }
+    const masks=defaultRoleMasks(picked)
+    if(side==='attack'){ setAtk(slots); setAtkSk(masks) }
+    else { setDef(slots); setDefSk(masks) }
     navigate('/builder')
   }
   // Preserve the shell's Home code split. Saved IDs are reconciled against the
@@ -351,7 +360,7 @@ export default function App(){
       <footer className="foot">
         <div className="foot-inner">
           <div className="foot-primary">
-            <span>{t('footer.madeBy')} <bdi><strong>@ZiyadRed</strong></bdi> · Purgatory 復活 · Room 575</span>
+            <span>{t('footer.madeBy')} <bdi><strong>@ZiyadRed</strong></bdi> · NEXTpandilla · Room 769</span>
             <span>{t('footer.specialThanks')} <bdi><strong>@WiperLuffy</strong></bdi> · <a href="https://touranko.vercel.app" target="_blank" rel="noopener noreferrer">touranko.vercel.app</a></span>
             <a className="foot-discord" href="https://discord.gg/XeeuWs9G2K" target="_blank" rel="noopener noreferrer">{t('footer.joinDiscord')}</a>
           </div>

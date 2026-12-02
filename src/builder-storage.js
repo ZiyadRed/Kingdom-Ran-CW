@@ -83,6 +83,33 @@ function reconcileSide(ids, masks, characterById) {
   return { team, skills }
 }
 
+/**
+ * Leader/Strategist skills start switched on when a general is placed, unless
+ * another general on the same side already holds that role (the existing pick
+ * wins). `lookup` resolves an id to its character; without it, any other
+ * active role on the side keeps the new one off rather than guessing.
+ */
+export function defaultRoleSelection(team, masks, idx, character, lookup) {
+  const type = character?.roleSkill?.type
+  if (!type) return false
+  return !team.some((id, i) => {
+    if (i === idx || !id || masks?.[i]?.role !== true) return false
+    if (typeof lookup !== 'function') return true
+    return lookup(id)?.roleSkill?.type === type
+  })
+}
+
+/** Masks for a whole preset team: the first Leader and first Strategist, in member order, start on. */
+export function defaultRoleMasks(characters) {
+  const used = new Set()
+  return Array.from({ length: BUILDER_SLOT_COUNT }, (_, index) => {
+    const type = characters?.[index]?.roleSkill?.type
+    const role = Boolean(type && !used.has(type))
+    if (role) used.add(type)
+    return { ...DEFAULT_BUILDER_SKILL_MASK, role }
+  })
+}
+
 /** Remove deleted IDs and impossible/duplicate role assignments. */
 export function reconcileBuilderState(value, characters) {
   const normalized = normalizeBuilderState(value)

@@ -3,6 +3,8 @@ import {
   BUILDER_SCHEMA_VERSION,
   BUILDER_STORAGE_KEY,
   createDefaultBuilderState,
+  defaultRoleMasks,
+  defaultRoleSelection,
   normalizeBuilderState,
   readBuilderState,
   reconcileBuilderState,
@@ -98,5 +100,37 @@ describe('Party Builder persistence', () => {
     global.window.localStorage.getItem = () => { throw new Error('blocked') }
     expect(readBuilderState()).toEqual(createDefaultBuilderState())
     expect(writeBuilderState(state)).toBe(false)
+  })
+})
+
+describe('default Leader/Strategist selection', () => {
+  const chars = {
+    renpa: { id: 'renpa', roleSkill: { type: 'Leader' } },
+    kanmei: { id: 'kanmei', roleSkill: { type: 'Leader' } },
+    gohoumei: { id: 'gohoumei', roleSkill: { type: 'Strategist' } },
+    rinko: { id: 'rinko' },
+  }
+  const lookup = (id) => chars[id] || null
+  const off = { n: 3, s6: true, role: false }
+  const on = { n: 3, s6: true, role: true }
+
+  it('turns a newly placed role general on when the side has no holder', () => {
+    expect(defaultRoleSelection(['renpa', null, null, null], [off, off, off, off], 0, chars.renpa, lookup)).toBe(true)
+    expect(defaultRoleSelection(['rinko', null, null, null], [off, off, off, off], 0, chars.rinko, lookup)).toBe(false)
+  })
+
+  it('keeps the existing holder of the same role, but not of the other role', () => {
+    const masks = [on, off, off, off]
+    expect(defaultRoleSelection(['renpa', 'kanmei', null, null], masks, 1, chars.kanmei, lookup)).toBe(false)
+    expect(defaultRoleSelection(['renpa', 'gohoumei', null, null], masks, 1, chars.gohoumei, lookup)).toBe(true)
+  })
+
+  it('stays off rather than guessing when no lookup is available', () => {
+    expect(defaultRoleSelection(['renpa', 'gohoumei', null, null], [on, off, off, off], 1, chars.gohoumei)).toBe(false)
+  })
+
+  it('enables the first Leader and first Strategist of a preset in member order', () => {
+    expect(defaultRoleMasks([chars.rinko, chars.renpa, chars.kanmei, chars.gohoumei]).map((mask) => mask.role))
+      .toEqual([false, true, false, true])
   })
 })

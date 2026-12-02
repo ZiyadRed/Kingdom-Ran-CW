@@ -1,4 +1,5 @@
 import { test, expect, instrumentStorage, storage, saved, settle, expectLocale } from './fixtures.js'
+import { CATALOGS } from '../../src/i18n/i18n.js'
 
 test('Castle boards and Team Cost choices persist through refresh and locale changes', async ({ page, path, locale }) => {
   await instrumentStorage(page, saved)
@@ -9,7 +10,7 @@ test('Castle boards and Team Cost choices persist through refresh and locale cha
   for (const [i, value] of ['2', '3', '4'].entries()) await row.locator('.cp-stepper input').nth(i).fill(value)
   await row.locator('.cp-total-input').fill('12345')
   await expect(row.locator('.cp-projected')).toHaveText(/26[,\s]?545/)
-  await page.getByRole('tab', { name: '2.0', exact: true }).click()
+  await page.getByRole('tab', { name: CATALOGS[locale].castlePoints.versionTwo, exact: true }).click()
   await row.locator('.cp-stepper input').first().fill('1')
   await row.locator('.cp-total-input').fill('77')
   await expect(row.locator('.cp-projected')).toHaveText(/2[,\s]?777/)
@@ -18,7 +19,7 @@ test('Castle boards and Team Cost choices persist through refresh and locale cha
   expect(JSON.parse(castle).boards.normal[0]).toMatchObject({ name: 'My Alliance', large: 2, medium: 3, small: 4, carried: 12345 })
   await page.reload()
   await expect(row.locator('.cp-projected')).toHaveText(/2[,\s]?777/)
-  await page.getByRole('tab', { name: '1.0', exact: true }).click()
+  await page.getByRole('tab', { name: CATALOGS[locale].castlePoints.versionOne, exact: true }).click()
   await expect(row.locator('.cp-name-cell input')).toHaveValue('My Alliance')
   await expect(row.locator('.cp-projected')).toHaveText(/26[,\s]?545/)
   await page.goto(path('/cost'))
