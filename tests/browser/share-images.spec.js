@@ -3,7 +3,7 @@ import { test, expect } from './fixtures.js'
 const characters={en:'moubu',ja:'kisui',ar:'ka',fr:'gokei'}
 const localized={
   en:{disabled:'No skills selected',cw6:'Morale Consumption Down 30%',noRole:'No Leader / Strategist skill'},
-  ja:{disabled:'スキル未選択',cw6:'士気消費30%低下',noRole:'争覇総大将・争覇軍師スキルなし'},
+  ja:{disabled:'スキル未選択',cw6:'士気消費30%軽減',noRole:'争覇総大将・争覇軍師スキルなし'},
   ar:{disabled:'لم تُحدد أي مهارات',cw6:'خفض استهلاك المعنويات بنسبة 30%',noRole:'لا توجد مهارة قائد أو استراتيجي'},
   fr:{disabled:'Aucune compétence sélectionnée',cw6:'-30% de consommation de moral',noRole:'Pas de compétence de Leader ou de Stratège'},
 }

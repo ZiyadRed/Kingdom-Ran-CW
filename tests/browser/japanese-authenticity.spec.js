@@ -122,7 +122,7 @@ test('Japanese authored UI uses official terms and source-backed Scene Card owne
   await settle(page)
   await expect(page.getByRole('main')).toContainText('争覇解放石')
   await expect(page.getByRole('main')).not.toContainText('赤の結晶')
-  await expect(page.getByRole('main')).toContainText('専用争覇解放石(飛信隊)')
+  await expect(page.getByRole('main')).toContainText('専用争覇解放石（飛信隊）')
   await expect(page.getByRole('main')).toContainText('争覇総大将解放石')
   await expect(page.getByRole('main')).toContainText('争覇軍師解放石')
   await expect(page.getByRole('main')).not.toContainText(/技能|[赤青橙緑]の争覇解放石/)
