@@ -253,17 +253,6 @@ textarea {
   font-size: 11px;
 }
 
-.foot-discord {
-  margin-left: auto;
-  padding: 7px 11px;
-  border: 1px solid var(--bdr);
-  border-radius: var(--radius-sm);
-  background: var(--sur);
-  color: var(--navy) !important;
-  font-weight: 800;
-  text-decoration: none !important;
-}
-
 /* Home */
 .home-page { padding-bottom: 64px; }
 
@@ -922,7 +911,6 @@ textarea {
   .foot-inner { padding: 20px 16px 22px; }
   .foot-primary,
   .foot-legal { display: grid; gap: 6px; }
-  .foot-discord { margin: 6px 0 0; justify-self: start; }
 
   .home-page { padding-bottom: 36px; }
   .home-hero { display: flex; flex-direction: column; min-height: 0; align-items: stretch; background: var(--navy); }

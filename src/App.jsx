@@ -360,9 +360,8 @@ export default function App(){
       <footer className="foot">
         <div className="foot-inner">
           <div className="foot-primary">
-            <span>{t('footer.madeBy')} <bdi><strong>@ZiyadRed</strong></bdi> · NEXTpandilla · Room 769</span>
+            <span>{t('footer.madeBy')} <bdi><strong>@ZiyadRed</strong></bdi> · NEXTpandilla · 769</span>
             <span>{t('footer.specialThanks')} <bdi><strong>@WiperLuffy</strong></bdi> · <a href="https://touranko.vercel.app" target="_blank" rel="noopener noreferrer">touranko.vercel.app</a></span>
-            <a className="foot-discord" href="https://discord.gg/XeeuWs9G2K" target="_blank" rel="noopener noreferrer">{t('footer.joinDiscord')}</a>
           </div>
           <div className="foot-legal">
             <span>{t('footer.unofficial')}</span>
