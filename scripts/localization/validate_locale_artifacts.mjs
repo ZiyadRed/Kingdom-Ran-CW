@@ -27,9 +27,9 @@ const has = (p) => existsSync(join(root, p))
 // Multiple deterministic project rows can share a canonical CW skillId.
 // Assert project coverage and distinct canonical entries independently.
 const PENDING_KEYS = []
-const EXPECTED_PROJECT_SKILLS = 678
-const EXPECTED_DETERMINISTIC = 678
-const EXPECTED_CANONICAL_SKILLS = 616
+const EXPECTED_PROJECT_SKILLS = 679
+const EXPECTED_DETERMINISTIC = 679
+const EXPECTED_CANONICAL_SKILLS = 617
 const EXPECTED_AMBIGUOUS = 0
 // Choukatsu/Maikou were promoted to exact from the Ver8.9.0 (2026-11-25) master.
 const EXPECTED_PENDING = 0

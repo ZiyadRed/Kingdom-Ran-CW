@@ -65,3 +65,38 @@ describe('Ryuuto future CW6',()=>{
     expect(calcCharBuffs(shin,[ryuuto,kisui,batei,shin],[],false,true).ATK?.up||0).toBe(0)
   })
 })
+
+describe('Kouretsu CW6',()=>{
+  const release=Date.parse('2026-12-04T09:00:00Z')
+  const after=getReleaseData(release)
+  const owner=applyMask(after.findCharById('kouretsu'),{n:0,s6:true,role:false})
+  const bare=id=>({...after.findCharById(id),skills:[],roleSkill:null})
+
+  it('publishes the card and the rank-six skill together at the game-data time',()=>{
+    const before=getReleaseData(release-1)
+    expect(before.PUBLIC_CW6_CARDS.find(card=>card.id===42007)).toBeUndefined()
+    expect(before.findCharById('kouretsu').skills.some(skill=>skill.star6)).toBe(false)
+
+    const card=after.PUBLIC_CW6_CARDS.find(card=>card.id===42007)
+    expect(card).toMatchObject({owner_id:'kouretsu',publicTime:release/1000})
+    expect(owner.skills).toMatchObject([{cwId:903,textId:902,star6:true}])
+    expect(card.skill.effects).toEqual(owner.skills[0].effects)
+  })
+
+  it('applies the self and Renpa Army bonuses and targets enemy cavalry only',()=>{
+    const kaishibou=bare('kaishibou'),karin=bare('karin')
+    const team=[owner,kaishibou,karin]
+    const cavalry=bare('kanki'),shield=bare('ousen')
+    for (const member of [owner,kaishibou]) {
+      const buffs=calcCharBuffs(member,team,[cavalry,shield],false,true)
+      expect(buffs.DEF?.up).toBe(40)
+      expect(buffs['HP Recovery Rate']?.up).toBe(30)
+      expect(buffs['HP Recovery']).toBeUndefined()
+    }
+    const other=calcCharBuffs(karin,team,[cavalry,shield],false,true)
+    expect(other.DEF).toBeUndefined()
+    expect(other['HP Recovery Rate']).toBeUndefined()
+    expect(calcTeamEnemyDebuffs(team,[cavalry,shield])['Enemy Cavalry']?.down).toEqual({ATK:20})
+    expect(calcTeamEnemyDebuffs(team,[shield])).toEqual({})
+  })
+})

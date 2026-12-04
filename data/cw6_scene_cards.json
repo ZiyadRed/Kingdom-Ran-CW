@@ -1636,6 +1636,55 @@
           }
         ]
       }
+    },
+    {
+      "id": 42007,
+      "imageId": 12007,
+      "name_jp": "耐え難い恥辱",
+      "name_en": "Unbearable Shame",
+      "skill_en": "Holding Nothing Back",
+      "skill_jp": "出し惜しみ無し",
+      "image": "/scene_cards/webp/Kouretsu-CW6-star.webp",
+      "thumb": "/scene_cards/thumbs/Kouretsu-CW6-star-thumb.webp",
+      "owner_id": "kouretsu",
+      "ownerName": "Kouretsu",
+      "ownerNameJp": "考烈王",
+      "ownerIcon": "/icons/Kouretsu.webp",
+      "publicTime": 1796374800,
+      "cwIds": [
+        898,
+        899,
+        900,
+        901,
+        902,
+        903
+      ],
+      "skill": {
+        "name_en": "Holding Nothing Back",
+        "name_jp": "出し惜しみ無し☆6",
+        "type": "Strategy",
+        "star6": true,
+        "effects": [
+          {
+            "condition": null,
+            "target": "Self and ally Renpa Army",
+            "effect": "DEF Up 40%",
+            "duration": null
+          },
+          {
+            "condition": null,
+            "target": "Self and ally Renpa Army",
+            "effect": "HP Recovery Rate Up 30%",
+            "duration": null
+          },
+          {
+            "condition": null,
+            "target": "Enemy [Cavalry]",
+            "effect": "ATK Down 20%",
+            "duration": null
+          }
+        ]
+      }
     }
   ]
 }

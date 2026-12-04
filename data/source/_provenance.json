@@ -29,13 +29,13 @@
     "unresolved": 0
   },
   "cwSkillMapping": {
-    "inputFileSha256": "7365D186B61746EBA351411DB97A102A303371B7A7308859082C641508F93AC7",
-    "total": 678,
+    "inputFileSha256": "15125C038AD037D4B1A0C7B9DF71D925291A5DE19802B8FE794CBE06D2067730",
+    "total": 679,
     "exact": 634,
-    "resolved": 44,
+    "resolved": 45,
     "ambiguous": 0,
     "unresolved": 0,
-    "deterministic": 678,
+    "deterministic": 679,
     "pendingSource": 0
   },
   "stblTables": {
@@ -61,10 +61,10 @@
     }
   },
   "generatedArtifacts": {
-    "deterministicProjectSkills": 678,
-    "canonicalJapaneseSkills": 616,
+    "deterministicProjectSkills": 679,
+    "canonicalJapaneseSkills": 617,
     "ambiguousProjectSkills": 0,
-    "sourceIndexRows": 678,
+    "sourceIndexRows": 679,
     "rubyReadingsAvailable": 193,
     "rubyReadingsMissing": 21
   }

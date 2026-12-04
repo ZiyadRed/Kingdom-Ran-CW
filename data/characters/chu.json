@@ -451,6 +451,34 @@
             "duration": null
           }
         ]
+      },
+      {
+        "name_en": "Holding Nothing Back",
+        "name_jp": "出し惜しみ無し☆6",
+        "type": "Strategy",
+        "star6": true,
+        "cwId": 903,
+        "textId": 902,
+        "effects": [
+          {
+            "condition": null,
+            "target": "Self and ally Renpa Army",
+            "effect": "DEF Up 40%",
+            "duration": null
+          },
+          {
+            "condition": null,
+            "target": "Self and ally Renpa Army",
+            "effect": "HP Recovery Rate Up 30%",
+            "duration": null
+          },
+          {
+            "condition": null,
+            "target": "Enemy [Cavalry]",
+            "effect": "ATK Down 20%",
+            "duration": null
+          }
+        ]
       }
     ],
     "image": "/persos/kouretsu.webp",

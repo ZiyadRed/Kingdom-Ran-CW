@@ -29,11 +29,11 @@ const EXPECTED_EXACT = 203
 const EXPECTED_RESOLVED = 11
 
 // ── Phase 2 CW-skill expectations ────────────────────────────────────────────
-const EXPECTED_SKILLS = 678
+const EXPECTED_SKILLS = 679
 const EXPECTED_SKILL_AMBIGUOUS = 0
-const EXPECTED_SKILL_DETERMINISTIC = 678
+const EXPECTED_SKILL_DETERMINISTIC = 679
 const EXPECTED_BASE = 642
-const EXPECTED_SCENE_CARD_RANK = 36
+const EXPECTED_SCENE_CARD_RANK = 37
 const AMBIGUOUS_KEYS = []
 
 // Choukatsu/Maikou were promoted to exact from the Ver8.9.0 (2026-11-25) master;
@@ -391,7 +391,7 @@ for (const [key, entry] of Object.entries(skillEntries)) {
   }
 }
 
-// 9. Star-6 / scene-card-rank rows: exactly 34, never a normal 4th base slot.
+// 9. Star-6 / scene-card-rank rows never represent a fourth base slot.
 // cardId is cross-verified against data/cw6_scene_cards.json (card exists,
 // card owner matches the project slug, and the card's star-6 skill name
 // matches the row's source name after the ☆6 rank-suffix is normalized — two

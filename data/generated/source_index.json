@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "ranhq.source_index/1",
-    "rows": 678
+    "rows": 679
   },
   "skills": {
     "rouai#0": {
@@ -175,6 +175,10 @@
     "kouretsu#2": {
       "status": "exact",
       "skillId": 458
+    },
+    "kouretsu#3": {
+      "status": "resolved",
+      "skillId": 903
     },
     "hakusui#0": {
       "status": "exact",

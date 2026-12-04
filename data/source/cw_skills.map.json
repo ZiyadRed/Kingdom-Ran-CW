@@ -9099,6 +9099,63 @@
         "name_jp": "不意の襲撃",
         "effectsHash": "d6313991d2b8c59b579f37c3eb118a7554a03af696bcbbbc1cc1360f535b8801"
       }
+    },
+    "kouretsu#3": {
+      "status": "resolved",
+      "characterId": 199,
+      "skillId": 903,
+      "textId": 902,
+      "sourceType": "scene_card_rank",
+      "sourceSlot": null,
+      "sourceNameJp": "出し惜しみ無し☆6",
+      "fingerprint": {
+        "name_jp": "出し惜しみ無し☆6",
+        "effectsHash": "76579792b43b3b7f60885a0b4ade21d29174c622fe83141ff1171a1654c048c4"
+      },
+      "sceneCard": {
+        "cardId": 42007,
+        "rank": 6,
+        "rankGroupId": 37,
+        "ranks": [
+          {
+            "id": 217,
+            "rankGroupId": 37,
+            "rank": 1,
+            "skillId": 898
+          },
+          {
+            "id": 218,
+            "rankGroupId": 37,
+            "rank": 2,
+            "skillId": 899
+          },
+          {
+            "id": 219,
+            "rankGroupId": 37,
+            "rank": 3,
+            "skillId": 900
+          },
+          {
+            "id": 220,
+            "rankGroupId": 37,
+            "rank": 4,
+            "skillId": 901
+          },
+          {
+            "id": 221,
+            "rankGroupId": 37,
+            "rank": 5,
+            "skillId": 902
+          },
+          {
+            "id": 222,
+            "rankGroupId": 37,
+            "rank": 6,
+            "skillId": 903
+          }
+        ]
+      },
+      "basis": "mstSceneCards 42007 (CW grant 10013) extraEffectAbilityId 37 -> mstSceneCardRankUnionConquestSkills rank 6 (row 222) -> mstUnionConquestSkills 903 textId 902. Availability follows the card publicTime."
     }
   }
 }
