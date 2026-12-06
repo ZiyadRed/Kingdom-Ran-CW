@@ -2270,15 +2270,24 @@ function TierTeamCard({team,def,ss=false,onLoadTeam}){
   const teamName=localizedTeamName(team.name,locale.code)
   // Clicking a team card loads it into the Party Builder (attacking side).
   const load=onLoadTeam?()=>onLoadTeam(chars,'attack'):null
+  const Card=load?Link:'div'
   const interactive=load?{
-    role:'button',tabIndex:0,
+    to:'/builder',
+    role:'button',
     'aria-label':`${t('setAttacker')}: ${teamName}`,
-    onClick:load,
-    onKeyDown:event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();load()}},
+    onClick:event=>{
+      event.preventDefault()
+      load()
+    },
+    onKeyDown:event=>{
+      if(event.key!==' ')return
+      event.preventDefault()
+      load()
+    },
   }:{}
   const style={'--mw-accent':def.accent,'--mw-ring':ss?'#b9912e':def.ring,'--mw-faction':CC[team.country]||'#8a7a62'}
   return(
-    <div className={'mw-team'+(ss?' mw-team--ss':'')+(load?' mw-team--load':'')} data-team-preset={team.name} style={style} {...interactive}>
+    <Card className={'mw-team'+(ss?' mw-team--ss':'')+(load?' mw-team--load':'')} data-team-preset={team.name} style={style} {...interactive}>
       <div className="mw-team-head">
         <div className="mw-team-name">{teamName}</div>
         <span className="mw-team-faction">{countryGroupLabel(team.country,locale,t)}</span>
@@ -2304,7 +2313,7 @@ function TierTeamCard({team,def,ss=false,onLoadTeam}){
           )
         })}
       </div>
-    </div>
+    </Card>
   )
 }
 

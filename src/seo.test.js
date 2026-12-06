@@ -23,6 +23,8 @@ describe('locale-aware SEO helpers', () => {
   it('generates unique localized guide metadata and noindexes application state', () => {
     expect(routeSeo('/guide').title).toContain('Castle War Guide')
     expect(routeSeo('/ja/guide/terrain', 'ja').title).toContain('地形効果')
+    expect(routeSeo('/ja/guide/leaders', 'ja').description).toContain('発動条件')
+    expect(routeSeo('/ja/cw-stats', 'ja').description).toContain('争覇戦力計算')
     expect(routeSeo('/guide/terrain', 'en').title).not.toBe(routeSeo('/guide/roles', 'en').title)
     expect(routeSeo('/castle-points').robots).toContain('index')
     expect(routeSeo('/sim').robots).toContain('noindex')

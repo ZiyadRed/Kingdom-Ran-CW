@@ -17,7 +17,9 @@ test('Metawatch renders new formations and compact structured role badges', asyn
   for (const [width, height] of [[390, 844], [1440, 900]]) {
     await page.setViewportSize({ width, height })
     await page.goto(path('/tiers'))
-    await expect(page.locator('.mw-team').filter({ hasText: expected.renpa })).toBeVisible()
+    const teamCard = page.locator('.mw-team').filter({ hasText: expected.renpa })
+    await expect(teamCard).toBeVisible()
+    await expect(teamCard).toHaveAttribute('href', path('/builder'))
     await expect(page.locator('.mw-team[data-team-preset="Shouheikun"]')).toHaveCount(0)
 
     const renpa = page.locator('.mw-member').filter({ has: page.locator('img[src*="/icons/Renpa.webp"]') }).first()
