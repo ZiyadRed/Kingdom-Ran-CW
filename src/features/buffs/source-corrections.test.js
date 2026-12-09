@@ -3,6 +3,7 @@ import units from '../../../data/cw_buffs.json'
 import teams from '../../../data/cw_team_buffs.json'
 import evidence from '../../../data/source/buff_corrections_2026-10-05.json'
 import moubuOfficers from '../../../data/source/moubu_officers_2026-10-14.json'
+import decemberUra from '../../../data/source/chouyou_koujun_ura_2026-12-09.json'
 import sourceMap from '../../../data/source/cw_skills.map.json'
 import legacy from '../../../data/buff_ownership_legacy.json'
 import { ALL, CHAR_BY_ID, normalizeProgress, redCrystalBuffUnlockCost } from '../../core.jsx'
@@ -11,7 +12,7 @@ import { localizedCharacter, localizedText } from '../../i18n/data.js'
 import { matchesCharacterName } from '../../i18n/ar-character-names.js'
 import { BUFF_ARMIES, ARMY_ICON_CHAR, ARMY_PARENT_STATE } from './data.js'
 
-const corrections = [...evidence.corrections, ...moubuOfficers.corrections]
+const corrections = [...evidence.corrections, ...moubuOfficers.corrections, ...decemberUra.corrections]
 const entriesFor = record => (record.kind === 'unit' ? units : teams[record.kind === 'state' ? 'states' : 'armies'])[record.category][record.stat]
 const entryFor = record => entriesFor(record).find(entry => entry.ownership_id === record.ownership_id)
 
@@ -50,6 +51,30 @@ describe('source-verified buff corrections', () => {
     expect(duke.map(entry => entry.value)).toEqual([5, 5])
     expect(duke.map(entry => entry.skill_layer)).toEqual(['normal', 'ura'])
     expect(new Set(duke.map(entry => entry.ownership_id)).size).toBe(duke.length)
+  })
+
+  it('links the December 9 sources by game ID and retains the officers’ June ownership', () => {
+    const normalIds = new Set(decemberUra.existingNormal.map(record => record.ownership_id))
+    const legacyKeys = Object.entries(legacy.legacyKeys)
+      .filter(([, targets]) => targets.some(id => normalIds.has(id)))
+      .map(([key]) => [key, true])
+    const saved = normalizeProgress({ buffSources: Object.fromEntries(legacyKeys) })
+    expect(Object.keys(saved.buffSources).sort()).toEqual([...normalIds].sort())
+
+    for (const record of [...decemberUra.existingNormal, ...decemberUra.corrections]) {
+      expect(entryFor(record)).toMatchObject({
+        name: CHAR_BY_ID[record.character_id].name_en,
+        character_id: record.character_id,
+        characterId: record.characterId,
+        source_id: `${record.method}:${record.characterId}:${record.skillId}`,
+        skill_layer: record.method,
+        value: record.value,
+      })
+    }
+
+    for (const record of decemberUra.corrections) {
+      expect(saved.buffSources[record.ownership_id]).toBeUndefined()
+    }
   })
 
   it('resolves the corrected Archer HP skill by its actual owner assignment', () => {

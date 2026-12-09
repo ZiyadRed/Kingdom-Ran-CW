@@ -908,7 +908,32 @@
       ]
     },
     "Ousen Army": {
-      "HP": [],
+      "HP": [
+        {
+          "name": "Chouyou",
+          "name_jp": "丁陽",
+          "character_id": "chouyou",
+          "characterId": 256,
+          "faction": "qin",
+          "type": "SR",
+          "value": 5.0,
+          "source_id": "ura:256:11023",
+          "ownership_id": "buff_a9cd6e1659ab4cf39c663b95b4d7d1b5",
+          "skill_layer": "ura"
+        },
+        {
+          "name": "Koujun",
+          "name_jp": "高順",
+          "character_id": "koujyun",
+          "characterId": 257,
+          "faction": "qin",
+          "type": "SR",
+          "value": 5.0,
+          "source_id": "ura:257:11023",
+          "ownership_id": "buff_91735d3b2c58419e8fab429dffb38d5b",
+          "skill_layer": "ura"
+        }
+      ],
       "Attack": [
         {
           "name": "Eiki",
@@ -920,6 +945,30 @@
           "value": 5.0,
           "source_id": "ura:254:10990",
           "ownership_id": "buff_7ab5e8deddd94ca6b2b9a5014c977ca7",
+          "skill_layer": "ura"
+        },
+        {
+          "name": "Chouyou",
+          "name_jp": "丁陽",
+          "character_id": "chouyou",
+          "characterId": 256,
+          "faction": "qin",
+          "type": "SR",
+          "value": 5.0,
+          "source_id": "ura:256:10990",
+          "ownership_id": "buff_42be6e49505b42e9abe40b70e978c069",
+          "skill_layer": "ura"
+        },
+        {
+          "name": "Koujun",
+          "name_jp": "高順",
+          "character_id": "koujyun",
+          "characterId": 257,
+          "faction": "qin",
+          "type": "SR",
+          "value": 5.0,
+          "source_id": "ura:257:10990",
+          "ownership_id": "buff_3778610ea6494b3a83987464dcc03c45",
           "skill_layer": "ura"
         }
       ],
@@ -941,20 +990,28 @@
           "ownership_id": "buff_e93ce40de521418b974dff36d1f9e05f"
         },
         {
-          "name": "Koujyun",
+          "name": "Koujun",
           "name_jp": "高順",
+          "character_id": "koujyun",
+          "characterId": 257,
           "faction": "qin",
           "type": "SR",
           "value": 5.0,
-          "ownership_id": "buff_e7d786f388c74e1ca7adfc281acc10bd"
+          "source_id": "normal:257:1814",
+          "ownership_id": "buff_e7d786f388c74e1ca7adfc281acc10bd",
+          "skill_layer": "normal"
         },
         {
           "name": "Chouyou",
           "name_jp": "丁陽",
+          "character_id": "chouyou",
+          "characterId": 256,
           "faction": "qin",
           "type": "SR",
           "value": 5.0,
-          "ownership_id": "buff_48208c4b5df549acb119b3b5a4ac6d14"
+          "source_id": "normal:256:1814",
+          "ownership_id": "buff_48208c4b5df549acb119b3b5a4ac6d14",
+          "skill_layer": "normal"
         }
       ]
     },
