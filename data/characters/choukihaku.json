@@ -1,0 +1,76 @@
+[
+  {
+    "id": "choukihaku",
+    "name_en": "Choukihaku",
+    "name_jp": "趙季伯",
+    "country": "zhao",
+    "rarity": "UR",
+    "image": "/persos/choukihaku.webp",
+    "skills": [
+      {
+        "name_en": "HP Recovery [Red Elephant]",
+        "name_jp": "体力回復【赤象】",
+        "type": "Strategy",
+        "effects": [
+          {
+            "condition": "Surviving",
+            "target": "Ally [Zhao]",
+            "effect": "HP Recovery 20%",
+            "duration": null
+          },
+          {
+            "condition": null,
+            "target": "Ally [Zhao]",
+            "effect": "\"Poison\" Resistance 30%",
+            "duration": null
+          }
+        ]
+      },
+      {
+        "name_en": "Well Fed and Clothed",
+        "name_jp": "豊衣足食",
+        "type": "Strategy",
+        "effects": [
+          {
+            "condition": "Surviving",
+            "target": "Ally [Zhao]",
+            "effect": "HP Recovery 30%",
+            "duration": null
+          },
+          {
+            "condition": null,
+            "target": "Ally [Zhao]",
+            "effect": "\"Poison\" Resistance 50%",
+            "duration": null
+          },
+          {
+            "condition": null,
+            "target": "Ally [Zhao]",
+            "effect": "Status Effect Immunity (excl. Provoke)",
+            "duration": "1 time"
+          }
+        ]
+      },
+      {
+        "name_en": "HP Enhancement – Special Large Improved [Shield Soldiers]",
+        "name_jp": "体力強化・特大改【盾兵】",
+        "type": "Internal Affairs",
+        "effects": [
+          {
+            "condition": "CW battle (active even when not deployed)",
+            "target": "Ally [Shield]",
+            "effect": "Max HP Up 22.8%",
+            "duration": null
+          }
+        ]
+      }
+    ],
+    "source": {
+      "characterId": 267,
+      "generalIds": [
+        565,
+        566
+      ]
+    }
+  }
+]

@@ -26,15 +26,15 @@ const has = (p) => existsSync(join(root, p))
 
 // Multiple deterministic project rows can share a canonical CW skillId.
 // Assert project coverage and distinct canonical entries independently.
-const PENDING_KEYS = []
-const EXPECTED_PROJECT_SKILLS = 679
+const PENDING_KEYS = ['choukihaku#0', 'choukihaku#1', 'choukihaku#2']
+const EXPECTED_PROJECT_SKILLS = 682
 const EXPECTED_DETERMINISTIC = 679
 const EXPECTED_CANONICAL_SKILLS = 617
 const EXPECTED_AMBIGUOUS = 0
-// Choukatsu/Maikou were promoted to exact from the Ver8.9.0 (2026-11-25) master.
-const EXPECTED_PENDING = 0
-const EXPECTED_CHARACTERS = 214
-const EXPECTED_READINGS_AVAILABLE = 193
+// Choukihaku: announcement-only until the Ver8.10.0 master data is acquired.
+const EXPECTED_PENDING = 3
+const EXPECTED_CHARACTERS = 215
+const EXPECTED_READINGS_AVAILABLE = 194
 const EXPECTED_READINGS_MISSING = 21
 const AMBIGUOUS_KEYS = []
 

@@ -75,6 +75,7 @@ export function correctedCharacterSearchTarget(query) {
 }
 
 export const AR_CHARACTER_NAMES = {
+  'Choukihaku': 'تشوكيهاكو',
   'Choukatsu': 'تشوكاتسو',
   'Maikou': 'مايكو',
   'Koshuu': 'كوشو',

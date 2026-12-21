@@ -9156,6 +9156,48 @@
         ]
       },
       "basis": "mstSceneCards 42007 (CW grant 10013) extraEffectAbilityId 37 -> mstSceneCardRankUnionConquestSkills rank 6 (row 222) -> mstUnionConquestSkills 903 textId 902. Availability follows the card publicTime."
+    },
+    "choukihaku#0": {
+      "status": "pending_source",
+      "characterId": 267,
+      "skillId": null,
+      "textId": null,
+      "sourceType": "base",
+      "sourceSlot": 1,
+      "sourceNameJp": "体力回復【赤象】",
+      "basis": "Official announcement https://www.kingdomran.jp/info/urlg_choukihaku (2026-12-21). The December 9 acquisition (v8.9.0_20261209_c711bc53) still assigns generic skill 1 to character 267 (mstUnionConquestGenerals 267: skill1id=1, skill2-10=0); promote to exact after the Ver8.10.0 data is acquired.",
+      "fingerprint": {
+        "name_jp": "体力回復【赤象】",
+        "effectsHash": "6ff7543bf82fd2707e32ce34723377bf434144bd42363c180984fb4f4102b2ab"
+      }
+    },
+    "choukihaku#1": {
+      "status": "pending_source",
+      "characterId": 267,
+      "skillId": null,
+      "textId": null,
+      "sourceType": "base",
+      "sourceSlot": 2,
+      "sourceNameJp": "豊衣足食",
+      "basis": "Official announcement https://www.kingdomran.jp/info/urlg_choukihaku (2026-12-21). The December 9 acquisition (v8.9.0_20261209_c711bc53) still assigns generic skill 1 to character 267 (mstUnionConquestGenerals 267: skill1id=1, skill2-10=0); promote to exact after the Ver8.10.0 data is acquired.",
+      "fingerprint": {
+        "name_jp": "豊衣足食",
+        "effectsHash": "d87417895ebfb69b3df512343dd9278082bafe1ecad30989f8ae855d9f7b1581"
+      }
+    },
+    "choukihaku#2": {
+      "status": "pending_source",
+      "characterId": 267,
+      "skillId": null,
+      "textId": null,
+      "sourceType": "base",
+      "sourceSlot": 3,
+      "sourceNameJp": "体力強化・特大改【盾兵】",
+      "basis": "Official announcement https://www.kingdomran.jp/info/urlg_choukihaku (2026-12-21). The December 9 acquisition (v8.9.0_20261209_c711bc53) still assigns generic skill 1 to character 267 (mstUnionConquestGenerals 267: skill1id=1, skill2-10=0); promote to exact after the Ver8.10.0 data is acquired.",
+      "fingerprint": {
+        "name_jp": "体力強化・特大改【盾兵】",
+        "effectsHash": "1118f1b142a32fa3cdd67b9b668b4a0e56cb01da5baafc773935ac440817cf8f"
+      }
     }
   }
 }

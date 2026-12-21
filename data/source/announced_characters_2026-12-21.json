@@ -1,0 +1,153 @@
+{
+  "schema": "ranhq.announced_characters/1",
+  "reviewDate": "2026-12-21",
+  "sourceSnapshot": {
+    "snapshotLabel": "v8.9.0_20261209_c711bc53",
+    "snapshotDate": "2026-12-09",
+    "sourceRoot": "C:\\kingdom_data\\decrypted",
+    "decryptedMasterSha256": {
+      "masters_001.bin": "0B3F188C38CCC0EB14EB05DD9A9D436074720259E6F503A09A6BB9BB10C99C13",
+      "masters_002.bin": "80D0D6CA00D46E5A8179EBCE464F4300CD4EB229C2C838817D6A4F293057871C",
+      "masters_003.bin": "B7495E1056C7E389C00BDB188FDB5B6AD71D56767C77E59830CAE98178C8CDD3",
+      "masters_004.bin": "AE9759C404CDBD60E7DEC7E81C86F01BD060A15937F0900C8155F4AC7863E6B7",
+      "masters_005.bin": "11825219F0B39E7B2F03EBBDD63D20D1447ED29965E83DA91504C744017D014D"
+    },
+    "limitation": "Acquisition from December 9 (Ver8.9.0). It already contains Choukihaku's general rows 565/566 (publicTime 1798002600), name, reading and normal abilities, but his CW kit is the generic placeholder (mstUnionConquestGenerals 267 skill1id=1, skill2-10=0), so the published announcement is the source for his CW skills until the Ver8.10.0 data is acquired."
+  },
+  "officialRelease": {
+    "version": "8.10.0",
+    "announcement": "https://www.kingdomran.jp/info/urlg_choukihaku",
+    "inGame": "After the Ver8.10.0 maintenance on 2026-12-23 (Wed)",
+    "generalPublicTime": 1798002600,
+    "generalPublicTimeJst": "2026-12-23T14:10:00+09:00"
+  },
+  "visibility": "Owner request 2026-12-21: add from the official announcement. The site has no per-character release gate; same treatment as the November 23 Choukatsu/Maikou additions.",
+  "characters": [
+    {
+      "id": "choukihaku",
+      "characterId": 267,
+      "generalIds": [
+        565,
+        566
+      ],
+      "nameJp": "趙季伯",
+      "rubyJp": "ちょうきはく",
+      "initialRarity": "UR",
+      "availableRarities": [
+        "UR",
+        "LG"
+      ],
+      "classification": {
+        "country": "zhao",
+        "unitType": "Shield",
+        "attributeId": 3,
+        "postTypeId": 2,
+        "groups": []
+      },
+      "announcement": {
+        "url": "https://www.kingdomran.jp/info/urlg_choukihaku",
+        "date": "2026-12-21"
+      },
+      "artwork": {
+        "url": "https://s3.ap-northeast-1.amazonaws.com/official-operation.s3.sand.okp.mobcast.io/wp-content/uploads/2026/12/02140120/ef5e32cc8d631c96ef3a13344adc619b.png",
+        "rarity": "LG",
+        "sourceSha256": "04F3F8E98D1B551E858A6C81B78CD557D177FC26CEB51C3BE5DF4C930A762788",
+        "width": 313,
+        "height": 440,
+        "output": "public/persos/choukihaku.webp",
+        "outputWidth": 626,
+        "outputHeight": 880,
+        "thumbnail": "public/persos/thumbs/choukihaku.webp",
+        "outputSha256": "807be1decf94b80e8f53cefd0ff889105b400e3a7636ac6c73eefba545d802cb",
+        "thumbnailSha256": "c6eb7de15c6298f3e336c9a4634e077787c2fa37cd068b904d469df7f81a0df3",
+        "lossless": false,
+        "preparation": "Owner request: upscale to the site's standard 626x880 banner size. RGB upscaled x4 with Real-ESRGAN realesrgan-x4plus-anime (realesrgan-ncnn-py 2.0.0; fully transparent pixels inpainted first so no halo forms at the card edge), alpha upscaled x4 with Lanczos, then the RGBA image Lanczos-downsampled to 626x880 (exactly 2x). No crop, repaint or composite. Saved as WebP quality 90, method 6. Thumbnail: 320x450 Lanczos, WebP quality 82, method 6, as in scripts/gen_optimized_images.py.",
+        "urCard": {
+          "url": "https://s3.ap-northeast-1.amazonaws.com/official-operation.s3.sand.okp.mobcast.io/wp-content/uploads/2026/12/02140120/655414497bd08010cab14bfd5a88b1ce.png",
+          "sourceSha256": "81FC6C6D58CBD711C0CD28A6D8A40DA09735C4C9626CB1AE6F7905C84DAFD650",
+          "note": "Not used: the banner shows the highest form (LG), as for Roen, Chouyou and Koujun."
+        },
+        "iconNote": "Native icon unavailable: design 235 (assets 669/670) is not in the December 9 acquisition. The portrait fallback uses the card."
+      },
+      "cwSkills": [
+        {
+          "projectKey": "choukihaku#0",
+          "characterId": 267,
+          "sourceSlot": 1,
+          "nameJp": "体力回復【赤象】",
+          "typeJp": "軍略スキル",
+          "descriptionJp": "生存している味方趙国武将の体力を20%回復する。\n味方趙国武将の「毒」状態になる確率が30%低下する。",
+          "skillId": null,
+          "textId": null
+        },
+        {
+          "projectKey": "choukihaku#1",
+          "characterId": 267,
+          "sourceSlot": 2,
+          "nameJp": "豊衣足食",
+          "typeJp": "軍略スキル",
+          "descriptionJp": "生存している味方趙国武将の体力を30%回復する。\n味方趙国武将の「毒」状態になる確率が50%低下する。\n味方趙国武将への挑発を除いた状態異常を無効化 (1回)する。",
+          "skillId": null,
+          "textId": null
+        },
+        {
+          "projectKey": "choukihaku#2",
+          "characterId": 267,
+          "sourceSlot": 3,
+          "nameJp": "体力強化・特大改【盾兵】",
+          "typeJp": "内政スキル",
+          "descriptionJp": "同盟争覇戦時に味方盾兵武将の体力上限を22.8%上昇する。\n自身が出撃していなくても有効。",
+          "skillId": null,
+          "textId": null,
+          "note": "Name and description match the shared canonical skill 389 / textId 389 (already carried by Ouken and Keibin) verbatim, but the December 9 master does not yet assign it to character 267, so the row stays unassigned."
+        }
+      ]
+    }
+  ],
+  "verifiedBuffs": [
+    {
+      "kind": "state",
+      "category": "Zhao",
+      "stat": "Defense",
+      "character_id": "choukihaku",
+      "characterId": 267,
+      "value": 5.0,
+      "skillLayer": "normal",
+      "generalId": 565,
+      "slot": 4,
+      "skillId": 1356,
+      "skillNameJp": "争覇防御力強化【趙】",
+      "fieldAbilityId": 84,
+      "level": 99,
+      "fieldRow": {
+        "effectLvB": 50000,
+        "countryId": 2,
+        "belongId": 0
+      },
+      "note": "LG general 566 carries the same slot-4 ability 1356.",
+      "ownership_id": "buff_abe2f40ff8a64839a8c9fad42753e9cb"
+    }
+  ],
+  "announcedBuffs": [
+    {
+      "kind": "unit",
+      "category": "Shield",
+      "stat": "HP",
+      "character_id": "choukihaku",
+      "characterId": 267,
+      "value": 22.8,
+      "basis": "CW internal-affairs skill choukihaku#2 体力強化・特大改【盾兵】 from the announcement; same value as the Ouken/Keibin rows for canonical skill 389.",
+      "ownership_id": "buff_f276608acff341c4880a4750a1ed5f0d"
+    }
+  ],
+  "notIncluded": [
+    {
+      "skillNameJp": "何をバカな / 全軍全能力強化・大【防城】 / 蔵は無数にある / 救民の連携術【趙季伯】 / 門を開いて難民を助けよ / 民こそ国の礎",
+      "reason": "Field, siege, internal-affairs and LG skills outside Castle War; the site lists only the 争覇戦スキル."
+    },
+    {
+      "skillNameJp": "争覇防御力強化【趙】_裏",
+      "reason": "No mstUnitSecondSkillGenerals binding for generals 565/566 in the December 9 acquisition, so no ura buff is listed."
+    }
+  ]
+}

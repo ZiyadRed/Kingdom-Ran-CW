@@ -212,5 +212,6 @@
   "koshuu": {"unit_type": "Infantry", "groups": [], "initial_rarity": "SR", "stats_fallback_rarity": "SR"},
   "koreki": {"unit_type": "Infantry", "groups": [], "initial_rarity": "SR", "stats_fallback_rarity": "SR"},
   "choukatsu": {"unit_type": "Cavalry", "groups": [], "initial_rarity": "SR", "stats_fallback_rarity": "SR"},
-  "maikou": {"unit_type": "Cavalry", "groups": [], "initial_rarity": "SR", "stats_fallback_rarity": "SR"}
+  "maikou": {"unit_type": "Cavalry", "groups": [], "initial_rarity": "SR", "stats_fallback_rarity": "SR"},
+  "choukihaku": {"unit_type": "Shield", "groups": [], "initial_rarity": "UR", "stats_fallback_rarity": "UR"}
 }

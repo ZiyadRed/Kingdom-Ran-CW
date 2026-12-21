@@ -162,6 +162,10 @@ https://ranhq.vercel.app/archive/characters/choukatsu
 https://ranhq.vercel.app/ja/archive/characters/choukatsu
 https://ranhq.vercel.app/ar/archive/characters/choukatsu
 https://ranhq.vercel.app/fr/archive/characters/choukatsu
+https://ranhq.vercel.app/archive/characters/choukihaku
+https://ranhq.vercel.app/ja/archive/characters/choukihaku
+https://ranhq.vercel.app/ar/archive/characters/choukihaku
+https://ranhq.vercel.app/fr/archive/characters/choukihaku
 https://ranhq.vercel.app/archive/characters/chouko
 https://ranhq.vercel.app/ja/archive/characters/chouko
 https://ranhq.vercel.app/ar/archive/characters/chouko

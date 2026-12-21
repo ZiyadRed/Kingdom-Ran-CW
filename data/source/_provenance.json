@@ -21,22 +21,22 @@
     }
   },
   "characterMapping": {
-    "inputFileSha256": "0D7C46B16056752870A07824A3916CC26F279A1879AA7FE67E45983CB8846280",
-    "total": 214,
-    "exact": 203,
+    "inputFileSha256": "F502DEBC7CBDB4E53AA512552D4A7CADADF87C5B970FB02647A8B9D85F6CE40E",
+    "total": 215,
+    "exact": 204,
     "resolved": 11,
     "ambiguous": 0,
     "unresolved": 0
   },
   "cwSkillMapping": {
-    "inputFileSha256": "15125C038AD037D4B1A0C7B9DF71D925291A5DE19802B8FE794CBE06D2067730",
-    "total": 679,
+    "inputFileSha256": "74BF516BC920A144FD4088B34AE68D7F77DCC7E5B0CA1021129E6DFDAA0321F7",
+    "total": 682,
     "exact": 634,
     "resolved": 45,
     "ambiguous": 0,
     "unresolved": 0,
     "deterministic": 679,
-    "pendingSource": 0
+    "pendingSource": 3
   },
   "stblTables": {
     "MsgUnionConquestSkillName.stbl": {
@@ -64,8 +64,8 @@
     "deterministicProjectSkills": 679,
     "canonicalJapaneseSkills": 617,
     "ambiguousProjectSkills": 0,
-    "sourceIndexRows": 679,
-    "rubyReadingsAvailable": 193,
+    "sourceIndexRows": 682,
+    "rubyReadingsAvailable": 194,
     "rubyReadingsMissing": 21
   }
 }

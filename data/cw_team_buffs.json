@@ -102,6 +102,18 @@
           "skill_layer": "normal",
           "source_id": "normal:265:1356",
           "ownership_id": "buff_1872f605c695442a8cbb98937a2041b6"
+        },
+        {
+          "name": "Choukihaku",
+          "name_jp": "趙季伯",
+          "character_id": "choukihaku",
+          "characterId": 267,
+          "faction": "zhao",
+          "type": "UR",
+          "value": 5.0,
+          "skill_layer": "normal",
+          "source_id": "normal:267:1356",
+          "ownership_id": "buff_abe2f40ff8a64839a8c9fad42753e9cb"
         }
       ]
     },

@@ -2745,6 +2745,18 @@
         4
       ],
       "status": "exact"
+    },
+    "choukihaku": {
+      "characterId": 267,
+      "generalIds": [
+        565,
+        566
+      ],
+      "rarityIds": [
+        4,
+        5
+      ],
+      "status": "exact"
     }
   }
 }

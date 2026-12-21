@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema": "ranhq.source_index/1",
-    "rows": 679
+    "rows": 682
   },
   "skills": {
     "rouai#0": {
@@ -115,6 +115,18 @@
     "maikou#2": {
       "status": "exact",
       "skillId": 897
+    },
+    "choukihaku#0": {
+      "status": "pending_source",
+      "skillId": null
+    },
+    "choukihaku#1": {
+      "status": "pending_source",
+      "skillId": null
+    },
+    "choukihaku#2": {
+      "status": "pending_source",
+      "skillId": null
     },
     "jinou#0": {
       "status": "exact",

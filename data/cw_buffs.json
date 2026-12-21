@@ -1131,6 +1131,16 @@
         "ownership_id": "buff_83710303633f4f0e9c88404633541bec"
       },
       {
+        "name": "Choukihaku",
+        "name_jp": "趙季伯",
+        "character_id": "choukihaku",
+        "faction": "zhao",
+        "type": "UR",
+        "star6": false,
+        "value": 22.8,
+        "ownership_id": "buff_f276608acff341c4880a4750a1ed5f0d"
+      },
+      {
         "name": "Kuzen",
         "name_jp": "蒙恬のじィ",
         "character_id": "kuzen",

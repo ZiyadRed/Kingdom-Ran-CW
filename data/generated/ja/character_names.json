@@ -3,7 +3,7 @@
     "schema": "ranhq.character_names/1",
     "source": "data/characters/*.json",
     "note": "English character name -> Japanese name, for effect text that names an ally",
-    "entries": 213
+    "entries": 214
   },
   "names": {
     "Rouai": "嫪毐",
@@ -15,6 +15,7 @@
     "Kouyoku": "項翼",
     "Choukatsu": "趙括",
     "Maikou": "昧広",
+    "Choukihaku": "趙季伯",
     "Jinou": "仁凹",
     "Goumasho": "剛摩諸",
     "Beiman": "貝満",

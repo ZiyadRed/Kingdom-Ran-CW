@@ -27,8 +27,8 @@ const readings = J('data/generated/ja/character_readings.json')
 const provenance = J('data/source/_provenance.json')
 const skillMap = J('data/source/cw_skills.map.json')
 const deterministicRows = Object.values(skillMap.skills).filter(entry => ['exact', 'resolved'].includes(entry.status))
-// Choukatsu/Maikou were promoted to exact from the Ver8.9.0 (2026-11-25) master.
-const pendingKeys = []
+// Choukihaku: announcement-only until the Ver8.10.0 master data is acquired.
+const pendingKeys = ['choukihaku#0', 'choukihaku#1', 'choukihaku#2']
 
 const characters = []
 for (const f of readdirSync(join(root, 'data/characters'))) {
