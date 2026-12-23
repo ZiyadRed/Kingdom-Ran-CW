@@ -395,6 +395,7 @@
         ]
       }
     ],
+    "image": "/persos/douken.webp",
     "icon": "/icons/Douken.webp",
     "source": {
       "characterId": 48,
@@ -456,6 +457,7 @@
         ]
       }
     ],
+    "image": "/persos/shishi.webp",
     "icon": "/icons/Shishi.webp",
     "source": {
       "characterId": 91,
@@ -517,6 +519,7 @@
         ]
       }
     ],
+    "image": "/persos/gii.webp",
     "icon": "/icons/Gii.webp",
     "source": {
       "characterId": 97,
@@ -973,7 +976,7 @@
         ]
       }
     ],
-    "image": null,
+    "image": "/persos/hyou.webp",
     "icon": "/icons/Hyou.webp",
     "source": {
       "characterId": 55,
@@ -1809,6 +1812,7 @@
         ]
       }
     ],
+    "image": "/persos/kei.webp",
     "icon": "/icons/Kei.webp",
     "source": {
       "characterId": 19,
@@ -2441,6 +2445,7 @@
         ]
       }
     ],
+    "image": "/persos/hakukisei.webp",
     "icon": "/icons/Hakukisei.webp",
     "source": {
       "characterId": 49,
@@ -3018,6 +3023,7 @@
         ]
       }
     ],
+    "image": "/persos/kou2.webp",
     "icon": "/icons/Kou2.webp",
     "source": {
       "characterId": 23,

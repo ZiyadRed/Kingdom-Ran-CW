@@ -15,6 +15,17 @@ function sha256(bytes) {
   return crypto.createHash('sha256').update(bytes).digest('hex')
 }
 
+// Canvas size and alpha flag from the extended header of a lossy WebP.
+function readExtendedWebp(bytes) {
+  expect(bytes.toString('ascii', 0, 4)).toBe('RIFF')
+  expect(bytes.toString('ascii', 8, 16)).toBe('WEBPVP8X')
+  return {
+    width: bytes.readUIntLE(24, 3) + 1,
+    height: bytes.readUIntLE(27, 3) + 1,
+    alpha: Boolean(bytes[20] & 0x10),
+  }
+}
+
 function readLosslessWebp(bytes) {
   expect(bytes.toString('ascii', 0, 4)).toBe('RIFF')
   expect(bytes.toString('ascii', 8, 12)).toBe('WEBP')
@@ -38,13 +49,14 @@ function readLosslessWebp(bytes) {
 }
 
 describe('strict replacement-banner acceptance', () => {
-  it('records a decision for all 21 rejected attempts and keeps 18 on fallback', () => {
+  it('records a decision for all 21 rejected attempts and leaves none on fallback', () => {
     expect(audit.characters.map(entry => entry.id)).toEqual(expectedIds)
     expect(audit.counts).toEqual({
       attempted: 21,
       accepted_new_banner: 3,
+      built_from_game_layout: 18,
       accepted_improved_crop: 0,
-      keep_fallback_unresolved: 18,
+      keep_fallback_unresolved: 0,
     })
     for (const entry of audit.characters) {
       expect(entry.rejected_attempt.decision, entry.id).toBe('REJECTED')
@@ -55,7 +67,7 @@ describe('strict replacement-banner acceptance', () => {
     }
   })
 
-  it('maps only the official transparent banners', () => {
+  it('maps the official transparent banners', () => {
     const accepted = audit.characters.filter(entry => entry.outcome === 'ACCEPTED NEW BANNER')
     // Roen's official LG card arrived with the November 23, 2026 announcement.
     expect(accepted.map(entry => entry.id)).toEqual(['yugi', 'roen', 'domon'])
@@ -75,25 +87,38 @@ describe('strict replacement-banner acceptance', () => {
     }
   })
 
-  it('does not leave rejected files or mappings in the release tree', () => {
-    const unresolved = audit.characters.filter(entry => entry.outcome === 'KEEP FALLBACK / UNRESOLVED')
-    expect(unresolved).toHaveLength(18)
-    for (const entry of unresolved) {
+  it('maps the banners built from the game card layout, never the rejected files', () => {
+    const built = audit.characters.filter(entry => entry.outcome === 'BUILT FROM GAME CARD LAYOUT')
+    expect(built).toHaveLength(18)
+    for (const entry of built) {
       const character = ALL.find(candidate => candidate.id === entry.id)
-      expect(character.image ?? null, entry.id).toBe(null)
-      expect(fs.existsSync(`public/persos/${entry.id}.webp`), entry.id).toBe(false)
-      expect(fs.existsSync(`public/persos/thumbs/${entry.id}.webp`), entry.id).toBe(false)
+      const banner = entry.built_banner
+      expect(character.image, entry.id).toBe(versionPublicAsset(`/persos/${entry.id}.webp`))
+      // The card must belong to this general, in a form recorded for them.
+      expect(entry.authentic_identity, entry.id).toContainEqual(expect.objectContaining({ generalId: banner.generalId, assetId: banner.assetId }))
+      expect(character.source.generalIds, entry.id).toContain(banner.generalId)
+      expect(banner.layout, entry.id).toBe(`general_card_rare_${banner.rarity.toLowerCase()}.csb`)
+      const full = fs.readFileSync(banner.final_path)
+      const thumb = fs.readFileSync(banner.thumbnail_path)
+      expect(sha256(full), entry.id).toBe(banner.webp_sha256)
+      expect(sha256(thumb), entry.id).toBe(banner.thumbnail_sha256)
+      expect(readExtendedWebp(full), entry.id).toEqual({ width: 626, height: 880, alpha: true })
+      expect(readExtendedWebp(thumb), entry.id).toEqual({ width: 320, height: 450, alpha: true })
     }
   })
 
-  it('keeps bannerless generals out of browsing but available through search', () => {
-    const unresolved = audit.characters.filter(entry => entry.outcome === 'KEEP FALLBACK / UNRESOLVED')
+  it('leaves a general without a banner only when the audit says so', () => {
+    const unresolved = audit.characters.filter(entry => entry.outcome === 'KEEP FALLBACK / UNRESOLVED').map(entry => entry.id)
+    expect(ALL.filter(character => !character.image).map(character => character.id).sort()).toEqual(unresolved.sort())
+  })
+
+  it('browses every general with a banner and finds the audited ones through search', () => {
     const browseIds = new Set(ARCHIVE_BROWSE_CHARACTERS.map(character => character.id))
     expect(ARCHIVE_CHAR_COUNT).toBe(ARCHIVE_BROWSE_CHARACTERS.length)
     expect(ARCHIVE_BROWSE_CHARACTERS.every(character => Boolean(character.image))).toBe(true)
-    for (const entry of unresolved) {
+    for (const entry of audit.characters) {
       const character = ALL.find(candidate => candidate.id === entry.id)
-      expect(browseIds.has(entry.id), entry.id).toBe(false)
+      expect(browseIds.has(entry.id), entry.id).toBe(Boolean(character.image))
       for (const locale of ['en', 'ja', 'ar', 'fr']) {
         expect(searchCharacters(ALL, character.name_en, locale).map(candidate => candidate.id), `${entry.id} in ${locale}`).toContain(entry.id)
       }

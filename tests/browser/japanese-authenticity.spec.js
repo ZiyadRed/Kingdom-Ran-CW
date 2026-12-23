@@ -40,7 +40,6 @@ test('Japanese profiles show the resolved source skills and archive links announ
   const akou = page.locator('.banner-card[data-detail-id="akou"]')
   const accessible = await akou.ariaSnapshot()
   expect((accessible.match(/亜光/g) || [])).toHaveLength(1)
-  await expect(page.locator('.archive-browse-note')).toContainText('画像のない武将')
 })
 
 test('Japanese readings work on daily-use character searches and keep selections after refresh', async ({ page, path, locale }) => {

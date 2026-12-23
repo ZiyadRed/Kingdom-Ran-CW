@@ -66,19 +66,21 @@ test('Archive overview and collections retain distinct crawlable pages and saved
   expect(await page.evaluate(() => window.__storageWrites)).toEqual([])
 })
 
-test('all search-only records retain searchable cards and direct detail documents', async ({ page, path }) => {
+test('banner-audit records retain searchable cards and direct detail documents', async ({ page, path }) => {
   const searchOnly = readCharacters().filter(character => !character.image)
   // Bannerless records are exactly the banner audit's unresolved fallbacks
-  // (Roen left that list when his official LG card was added on 2026-11-23).
-  const unresolved = JSON.parse(readFileSync('docs/character-integrity/banner-rework.json', 'utf8')).characters
-    .filter(entry => entry.outcome === 'KEEP FALLBACK / UNRESOLVED').map(entry => entry.id)
+  // (none since 2026-12-24, when the last 18 cards were built from the game layout).
+  const audited = JSON.parse(readFileSync('docs/character-integrity/banner-rework.json', 'utf8')).characters
+  const unresolved = audited.filter(entry => entry.outcome === 'KEEP FALLBACK / UNRESOLVED').map(entry => entry.id)
   expect(searchOnly.map(character => character.id).sort()).toEqual(unresolved.sort())
   await page.goto(path('/archive/characters'))
   // The first hydration pass restores the collection's default URL state.
   // Wait for that navigation before typing so it cannot reset the search.
   await expect(page).toHaveURL(/\?faction=all$/)
   const search = page.locator('input[type="search"]:visible').first()
-  for (const character of searchOnly) {
+  const records = readCharacters().filter(character => audited.some(entry => entry.id === character.id && entry.outcome !== 'ACCEPTED NEW BANNER'))
+  expect(records.length).toBeGreaterThan(0)
+  for (const character of records) {
     await search.fill(character.name_en)
     const detailPath = path(`/archive/characters/${character.id}`)
     const card=page.locator(`.banner-card[data-detail-id="${character.id}"]`)
@@ -88,7 +90,7 @@ test('all search-only records retain searchable cards and direct detail document
     expect(detail.heading, character.id).toBeTruthy()
     expect(detail.canonical).toBe('https://ranhq.vercel.app' + detailPath)
   }
-  await page.locator(`.banner-card[data-detail-id="${searchOnly.at(-1).id}"]`).click()
+  await page.locator(`.banner-card[data-detail-id="${records.at(-1).id}"]`).click()
   await expect(page.locator('.detail-info h1')).toBeVisible()
 })
 

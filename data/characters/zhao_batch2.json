@@ -590,6 +590,7 @@
         ]
       }
     ],
+    "image": "/persos/miyamoto.webp",
     "icon": "/icons/Miyamoto.webp",
     "source": {
       "characterId": 17,
@@ -651,6 +652,7 @@
         ]
       }
     ],
+    "image": "/persos/saji.webp",
     "icon": "/icons/Saji.webp",
     "source": {
       "characterId": 27,
@@ -712,6 +714,7 @@
         ]
       }
     ],
+    "image": "/persos/jokan.webp",
     "icon": "/icons/Jokan.webp",
     "source": {
       "characterId": 31,

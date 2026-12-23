@@ -19,26 +19,26 @@ Every old attempt has an opaque black matte around the irregular frame. A rectan
 | Character | Old attempt | Same-source crop | Final outcome |
 |---|---|---|---|
 | Yugi (`yugi`, 有義) | Black matte; action composition otherwise plausible | Rejected | ACCEPTED NEW BANNER - clean official transparent overview PNG |
-| Ketsushi (`kesshi`, 竭氏) | Black matte; flat patterned low-rarity presentation | Rejected | KEEP FALLBACK - official transparent candidate still has the flat N presentation |
-| Amon (`amon`, 亜門) | Black matte; flat patterned low-rarity presentation | Rejected | KEEP FALLBACK - no suitable authentic finished action card found |
-| Koushou (`jiou`, 江彰) | Black matte; flat patterned low-rarity presentation | Rejected | KEEP FALLBACK - no suitable authentic finished action card found |
-| Douken (`douken`, 道剣) | Black matte; flat patterned low-rarity presentation | Rejected | KEEP FALLBACK - no suitable authentic finished action card found |
-| Shishi (`shishi`, 肆氏) | Black matte; flat patterned low-rarity presentation | Rejected | KEEP FALLBACK - no suitable authentic finished action card found |
-| Gikou (`gii`, 魏興) | Black matte; flat patterned low-rarity presentation | Rejected | KEEP FALLBACK - no suitable authentic finished action card found |
-| Hyou (`hyou`, 漂) | Black matte; action composition otherwise plausible | Rejected | KEEP FALLBACK - no clean official finished action card found |
-| Kei (`kei`, 慶) | Black matte; flat patterned low-rarity presentation | Rejected | KEEP FALLBACK - no suitable authentic finished action card found |
-| Hakukisai (`hakukisei`, 白亀西) | Black matte; flat patterned low-rarity presentation | Rejected | KEEP FALLBACK - no suitable authentic finished action card found |
+| Ketsushi (`kesshi`, 竭氏) | Black matte; flat patterned low-rarity presentation | Rejected | BUILT FROM GAME LAYOUT (2026-12-24) - see below |
+| Amon (`amon`, 亜門) | Black matte; flat patterned low-rarity presentation | Rejected | BUILT FROM GAME LAYOUT (2026-12-24) - see below |
+| Koushou (`jiou`, 江彰) | Black matte; flat patterned low-rarity presentation | Rejected | BUILT FROM GAME LAYOUT (2026-12-24) - see below |
+| Douken (`douken`, 道剣) | Black matte; flat patterned low-rarity presentation | Rejected | BUILT FROM GAME LAYOUT (2026-12-24) - see below |
+| Shishi (`shishi`, 肆氏) | Black matte; flat patterned low-rarity presentation | Rejected | BUILT FROM GAME LAYOUT (2026-12-24) - see below |
+| Gikou (`gii`, 魏興) | Black matte; flat patterned low-rarity presentation | Rejected | BUILT FROM GAME LAYOUT (2026-12-24) - see below |
+| Hyou (`hyou`, 漂) | Black matte; action composition otherwise plausible | Rejected | BUILT FROM GAME LAYOUT (2026-12-24) - see below |
+| Kei (`kei`, 慶) | Black matte; flat patterned low-rarity presentation | Rejected | BUILT FROM GAME LAYOUT (2026-12-24) - see below |
+| Hakukisai (`hakukisei`, 白亀西) | Black matte; flat patterned low-rarity presentation | Rejected | BUILT FROM GAME LAYOUT (2026-12-24) - see below |
 | Roen (`roen`, 魯延) | Black matte; flat patterned low-rarity presentation | Rejected | ACCEPTED NEW BANNER (2026-11-23) - official transparent LG card from the Ver8.9.0 announcement |
-| Kou (`kou2`, 昂) | Black matte; flat patterned low-rarity presentation | Rejected | KEEP FALLBACK - no suitable authentic finished action card found |
-| Gotan (`gotan`, 剛炭) | Black matte; flat patterned low-rarity presentation | Rejected | KEEP FALLBACK - no suitable authentic finished action card found |
-| Shuki (`shuki`, 朱鬼) | Black matte; flat patterned low-rarity presentation | Rejected | KEEP FALLBACK - no suitable authentic finished action card found |
-| Maki (`maki`, 麻鬼) | Black matte; flat patterned low-rarity presentation | Rejected | KEEP FALLBACK - no suitable authentic finished action card found |
-| Saitaku (`saizatsu`, 蔡沢) | Black matte; flat patterned low-rarity presentation | Rejected | KEEP FALLBACK - no suitable authentic finished action card found |
+| Kou (`kou2`, 昂) | Black matte; flat patterned low-rarity presentation | Rejected | BUILT FROM GAME LAYOUT (2026-12-24) - see below |
+| Gotan (`gotan`, 剛炭) | Black matte; flat patterned low-rarity presentation | Rejected | BUILT FROM GAME LAYOUT (2026-12-24) - see below |
+| Shuki (`shuki`, 朱鬼) | Black matte; flat patterned low-rarity presentation | Rejected | BUILT FROM GAME LAYOUT (2026-12-24) - see below |
+| Maki (`maki`, 麻鬼) | Black matte; flat patterned low-rarity presentation | Rejected | BUILT FROM GAME LAYOUT (2026-12-24) - see below |
+| Saitaku (`saizatsu`, 蔡沢) | Black matte; flat patterned low-rarity presentation | Rejected | BUILT FROM GAME LAYOUT (2026-12-24) - see below |
 | Domon (`domon`, 土門) | Black matte; action composition otherwise plausible | Rejected | ACCEPTED NEW BANNER - clean official transparent overview PNG |
-| Kyuugen (`miyamoto`, 宮元) | Black matte; flat patterned low-rarity presentation | Rejected | KEEP FALLBACK - no suitable authentic finished action card found |
-| Saji (`saji`, 左慈) | Black matte; flat patterned low-rarity presentation | Rejected | KEEP FALLBACK - no suitable authentic finished action card found |
-| Jokan (`jokan`, 徐完) | Black matte; flat patterned low-rarity presentation | Rejected | KEEP FALLBACK - no suitable authentic finished action card found |
-| Chouko (`chouko`, 趙高) | Black matte; flat patterned low-rarity presentation | Rejected | KEEP FALLBACK - no suitable authentic finished action card found |
+| Kyuugen (`miyamoto`, 宮元) | Black matte; flat patterned low-rarity presentation | Rejected | BUILT FROM GAME LAYOUT (2026-12-24) - see below |
+| Saji (`saji`, 左慈) | Black matte; flat patterned low-rarity presentation | Rejected | BUILT FROM GAME LAYOUT (2026-12-24) - see below |
+| Jokan (`jokan`, 徐完) | Black matte; flat patterned low-rarity presentation | Rejected | BUILT FROM GAME LAYOUT (2026-12-24) - see below |
+| Chouko (`chouko`, 趙高) | Black matte; flat patterned low-rarity presentation | Rejected | BUILT FROM GAME LAYOUT (2026-12-24) - see below |
 
 No character qualified as an accepted improved crop.
 
@@ -70,4 +70,23 @@ Ketsushi also had a clean official 313x440 PNG candidate. It was rejected becaus
 - Manual visual review: PASS (24 captures: two accepted banners x four locales x three viewports). Both cards align with adjacent accepted Qin cards and show no black edge artifact or responsive overflow.
 - `git diff --check`: PASS.
 
-The strict outcome is 2 accepted new banners, 0 accepted improved crops, and 19 retained fallbacks.
+The strict outcome on 2026-09-07 was 2 accepted new banners, 0 accepted improved crops, and 19 retained fallbacks. Roen followed on 2026-11-23.
+
+## 2026-12-24: the last 18 banners, built from the game's own layout
+
+The owner asked for banners for every general still on fallback. This replaces two of the September boundaries:
+
+- **"Building new cards from those parts would be an invented composite."** That held while the layout was unknown. The game's card layout files (`general_card_rare_n/r/sr.csb`) and frame atlas (`ui/AT_character_card_frame.plist`) are now decoded, so every piece sits where the game puts it. Nothing was painted, generated or invented.
+- **"A flat patterned rarity field is not accepted."** That patterned field is how the game draws N and R cards, and these 17 generals have no released higher form. Their real card is shown.
+
+| Form | Generals |
+|---|---|
+| N | Ketsushi, Douken, Gikou, Kei, Hakukisai, Kou, Shuki, Maki, Kyuugen, Chouko |
+| R | Amon, Koushou, Shishi, Gotan, Saitaku, Saji, Jokan |
+| SR | Hyou (Cavalry, general 70, with the game's shared `card_bg035` scene) |
+
+- **Which form:** the highest released one, the same rule as every other banner. Amon, Koushou and Jokan also have SR/UR/LG rows dated 2029-12-31 in the game data. Those are unreleased placeholders and were not used.
+- **Unit icon, name plate and rarity mark:** sized and placed as on the official 626x880 cards already on the site, not as inside the game client.
+- **Checks:** the same builder reproduces official SR, UR and LG cards on the site. All 18 were compared with the rejected September copies, which are real cards with black corners: figure, frame and backdrop line up within 4 px on the 626x880 card.
+- **Files:** 626x880 WebP (quality 90) with a 320x450 thumbnail, transparent outside the frame. Layer and output hashes are in `banner-rework.json` under `built_banner`.
+- **Site effect:** every general now has a banner, so the archive gallery shows all of them. The note saying some generals only appear through search is shown only when that is true.

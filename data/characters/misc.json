@@ -432,6 +432,7 @@
         ]
       }
     ],
+    "image": "/persos/kesshi.webp",
     "icon": "/icons/Kesshi.webp",
     "source": {
       "characterId": 88,
@@ -563,6 +564,7 @@
         ]
       }
     ],
+    "image": "/persos/amon.webp",
     "icon": "/icons/Amon.webp",
     "source": {
       "characterId": 8,
@@ -632,7 +634,7 @@
         ]
       }
     ],
-    "image": null,
+    "image": "/persos/jiou.webp",
     "icon": "/icons/Jiou.webp",
     "source": {
       "characterId": 24,

@@ -973,6 +973,7 @@
         ]
       }
     ],
+    "image": "/persos/gotan.webp",
     "icon": "/icons/Gotan.webp",
     "source": {
       "characterId": 25,
@@ -1034,6 +1035,7 @@
         ]
       }
     ],
+    "image": "/persos/shuki.webp",
     "icon": "/icons/Shuki.webp",
     "source": {
       "characterId": 30,
@@ -1095,6 +1097,7 @@
         ]
       }
     ],
+    "image": "/persos/maki.webp",
     "icon": "/icons/Maki.webp",
     "source": {
       "characterId": 59,

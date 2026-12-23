@@ -50,8 +50,9 @@
   "counts": {
     "attempted": 21,
     "accepted_new_banner": 3,
+    "built_from_game_layout": 18,
     "accepted_improved_crop": 0,
-    "keep_fallback_unresolved": 18
+    "keep_fallback_unresolved": 0
   },
   "visual_review": {
     "locales": [
@@ -185,12 +186,13 @@
           "sha256": "328e608ebd0eec60efe4749d05283371f79324f62738ad436288fcdd28403426"
         }
       ],
-      "outcome": "KEEP FALLBACK / UNRESOLVED",
+      "outcome": "BUILT FROM GAME CARD LAYOUT",
       "source_result": {
         "better_authentic_finished_banner_required": true,
         "finished_banner_found": false,
         "local_game_asset_limit": "An authentic transparent character layer exists, but no matching finished action-scene card/background was found; composing a new banner was rejected.",
-        "reason": "No clean authentic finished action-scene banner meeting the visual contract was located."
+        "reason": "No clean authentic finished action-scene banner meeting the visual contract was located.",
+        "resolved": "2026-12-24: owner asked for these banners. The game's own card layout file was decoded, so the card is assembled the way the game draws it instead of an invented composite."
       },
       "rejected_official_candidate": {
         "source_page": "https://www.kingdomran.jp/info/uraskill_ketsushi",
@@ -201,6 +203,37 @@
           440
         ],
         "reason": "The official PNG restores transparent corners, but the static full-body N portrait on a plain patterned rarity field still clashes with the accepted action-scene banner presentation."
+      },
+      "built_banner": {
+        "generalId": 10,
+        "assetId": 10,
+        "rarity": "N",
+        "attributeId": 2,
+        "layout": "general_card_rare_n.csb",
+        "frame_atlas": "ui/AT_character_card_frame.plist",
+        "layers": [
+          {
+            "path": "character/chara/cg052_i01.png",
+            "sha256": "328e608ebd0eec60efe4749d05283371f79324f62738ad436288fcdd28403426"
+          },
+          {
+            "path": "character/card_name/cg052_n01.png",
+            "sha256": "c71b3dcad755f698dc867a9a9983e950b18ddd7e1870f8737ef81e976808eeaf"
+          }
+        ],
+        "final_path": "public/persos/kesshi.webp",
+        "thumbnail_path": "public/persos/thumbs/kesshi.webp",
+        "final_dimensions": [
+          626,
+          880
+        ],
+        "thumbnail_dimensions": [
+          320,
+          450
+        ],
+        "webp_sha256": "d0fd011807399b50e12d60f00aa922855d43e9fb2170e10e4fb509f372d2a265",
+        "thumbnail_sha256": "a0f7f14c81554fba768bd307434ed4378d716f7b7f31abb98fbb9c739e438934",
+        "accepted_date": "2026-12-24"
       }
     },
     {
@@ -240,12 +273,44 @@
           "sha256": "3a961340b3496520f57c84b8cbc3ec6cb11ae990a181689c0f5f316e6ce7451e"
         }
       ],
-      "outcome": "KEEP FALLBACK / UNRESOLVED",
+      "outcome": "BUILT FROM GAME CARD LAYOUT",
       "source_result": {
         "better_authentic_finished_banner_required": true,
         "finished_banner_found": false,
         "local_game_asset_limit": "An authentic transparent character layer exists, but no matching finished action-scene card/background was found; composing a new banner was rejected.",
-        "reason": "No clean authentic finished action-scene banner meeting the visual contract was located."
+        "reason": "No clean authentic finished action-scene banner meeting the visual contract was located.",
+        "resolved": "2026-12-24: owner asked for these banners. The game's own card layout file was decoded, so the card is assembled the way the game draws it instead of an invented composite."
+      },
+      "built_banner": {
+        "generalId": 2,
+        "assetId": 2,
+        "rarity": "R",
+        "attributeId": 2,
+        "layout": "general_card_rare_r.csb",
+        "frame_atlas": "ui/AT_character_card_frame.plist",
+        "layers": [
+          {
+            "path": "character/chara/cg021_i01.png",
+            "sha256": "3a961340b3496520f57c84b8cbc3ec6cb11ae990a181689c0f5f316e6ce7451e"
+          },
+          {
+            "path": "character/card_name/cg021_n01.png",
+            "sha256": "264d559a24e7bc6a905341873f20c2119863c2cdf9f84bf4312d638f9ba574cd"
+          }
+        ],
+        "final_path": "public/persos/amon.webp",
+        "thumbnail_path": "public/persos/thumbs/amon.webp",
+        "final_dimensions": [
+          626,
+          880
+        ],
+        "thumbnail_dimensions": [
+          320,
+          450
+        ],
+        "webp_sha256": "637922471d8f5a79c1dfb83298ca930e4904a0d81c3a8718322a1bd1690a0a83",
+        "thumbnail_sha256": "e594bd1e609b2038d8e1964d47b87f6a9644ada8594f7915b382561a2067ff67",
+        "accepted_date": "2026-12-24"
       }
     },
     {
@@ -285,12 +350,44 @@
           "sha256": "638e79fb7dbb3a1b63e16437de55b1ac82480a20ad8ed2b1b107e380fd693f4c"
         }
       ],
-      "outcome": "KEEP FALLBACK / UNRESOLVED",
+      "outcome": "BUILT FROM GAME CARD LAYOUT",
       "source_result": {
         "better_authentic_finished_banner_required": true,
         "finished_banner_found": false,
         "local_game_asset_limit": "An authentic transparent character layer exists, but no matching finished action-scene card/background was found; composing a new banner was rejected.",
-        "reason": "No clean authentic finished action-scene banner meeting the visual contract was located."
+        "reason": "No clean authentic finished action-scene banner meeting the visual contract was located.",
+        "resolved": "2026-12-24: owner asked for these banners. The game's own card layout file was decoded, so the card is assembled the way the game draws it instead of an invented composite."
+      },
+      "built_banner": {
+        "generalId": 1,
+        "assetId": 1,
+        "rarity": "R",
+        "attributeId": 2,
+        "layout": "general_card_rare_r.csb",
+        "frame_atlas": "ui/AT_character_card_frame.plist",
+        "layers": [
+          {
+            "path": "character/chara/cg020_i01.png",
+            "sha256": "638e79fb7dbb3a1b63e16437de55b1ac82480a20ad8ed2b1b107e380fd693f4c"
+          },
+          {
+            "path": "character/card_name/cg020_n01.png",
+            "sha256": "6601b5d155cc39e6eeb9bfcc5b6690f219ff43c0552aa38fa3d2158313ac516f"
+          }
+        ],
+        "final_path": "public/persos/jiou.webp",
+        "thumbnail_path": "public/persos/thumbs/jiou.webp",
+        "final_dimensions": [
+          626,
+          880
+        ],
+        "thumbnail_dimensions": [
+          320,
+          450
+        ],
+        "webp_sha256": "f7a5eec36db5885149d448a8ef7d63a7aafbfb78bb565f5be009497016b6fa94",
+        "thumbnail_sha256": "4c64b3a91a8789bbf54c88fe9efc7b8295eb8859d1ea11542ed413e5c4b68cc8",
+        "accepted_date": "2026-12-24"
       }
     },
     {
@@ -330,12 +427,44 @@
           "sha256": "0c8056f5d040026f34e022e66c15529f299d810fdf7459b35110b77e2d916e42"
         }
       ],
-      "outcome": "KEEP FALLBACK / UNRESOLVED",
+      "outcome": "BUILT FROM GAME CARD LAYOUT",
       "source_result": {
         "better_authentic_finished_banner_required": true,
         "finished_banner_found": false,
         "local_game_asset_limit": "An authentic transparent character layer exists, but no matching finished action-scene card/background was found; composing a new banner was rejected.",
-        "reason": "No clean authentic finished action-scene banner meeting the visual contract was located."
+        "reason": "No clean authentic finished action-scene banner meeting the visual contract was located.",
+        "resolved": "2026-12-24: owner asked for these banners. The game's own card layout file was decoded, so the card is assembled the way the game draws it instead of an invented composite."
+      },
+      "built_banner": {
+        "generalId": 3,
+        "assetId": 3,
+        "rarity": "N",
+        "attributeId": 2,
+        "layout": "general_card_rare_n.csb",
+        "frame_atlas": "ui/AT_character_card_frame.plist",
+        "layers": [
+          {
+            "path": "character/chara/cg022_i01.png",
+            "sha256": "0c8056f5d040026f34e022e66c15529f299d810fdf7459b35110b77e2d916e42"
+          },
+          {
+            "path": "character/card_name/cg022_n01.png",
+            "sha256": "88c12f9334b2a3d3c47f2ce9c1bdd039c04a87ba49383831c652832832bcbd3b"
+          }
+        ],
+        "final_path": "public/persos/douken.webp",
+        "thumbnail_path": "public/persos/thumbs/douken.webp",
+        "final_dimensions": [
+          626,
+          880
+        ],
+        "thumbnail_dimensions": [
+          320,
+          450
+        ],
+        "webp_sha256": "6f1316e0756e943a2313f10eef97d8b179d4ee1df35e49c2d267c730e3c3726f",
+        "thumbnail_sha256": "4348a3d862b6eb2e29b9b496e7cdb9226c9279ed956391277939b1b79fc11a76",
+        "accepted_date": "2026-12-24"
       }
     },
     {
@@ -375,12 +504,44 @@
           "sha256": "abbe012fbb0afb5ec3dc58b343b75a740be8f397125c729c6219fe5caf033254"
         }
       ],
-      "outcome": "KEEP FALLBACK / UNRESOLVED",
+      "outcome": "BUILT FROM GAME CARD LAYOUT",
       "source_result": {
         "better_authentic_finished_banner_required": true,
         "finished_banner_found": false,
         "local_game_asset_limit": "An authentic transparent character layer exists, but no matching finished action-scene card/background was found; composing a new banner was rejected.",
-        "reason": "No clean authentic finished action-scene banner meeting the visual contract was located."
+        "reason": "No clean authentic finished action-scene banner meeting the visual contract was located.",
+        "resolved": "2026-12-24: owner asked for these banners. The game's own card layout file was decoded, so the card is assembled the way the game draws it instead of an invented composite."
+      },
+      "built_banner": {
+        "generalId": 20,
+        "assetId": 20,
+        "rarity": "R",
+        "attributeId": 2,
+        "layout": "general_card_rare_r.csb",
+        "frame_atlas": "ui/AT_character_card_frame.plist",
+        "layers": [
+          {
+            "path": "character/chara/cg061_i01.png",
+            "sha256": "abbe012fbb0afb5ec3dc58b343b75a740be8f397125c729c6219fe5caf033254"
+          },
+          {
+            "path": "character/card_name/cg061_n01.png",
+            "sha256": "16402d476d33dc638fed5228285b45b963bf6f937a840fe15387f4259b56b863"
+          }
+        ],
+        "final_path": "public/persos/shishi.webp",
+        "thumbnail_path": "public/persos/thumbs/shishi.webp",
+        "final_dimensions": [
+          626,
+          880
+        ],
+        "thumbnail_dimensions": [
+          320,
+          450
+        ],
+        "webp_sha256": "20ea3a38d4aef628124474d48c3bcff35f7b40b48254acecaf49516e586a6e64",
+        "thumbnail_sha256": "2c6c1c4843b778e53eaa55d6e22c98ecbf7e592337008b0baa4ef3483546b0e3",
+        "accepted_date": "2026-12-24"
       }
     },
     {
@@ -420,12 +581,44 @@
           "sha256": "9bede41ef69790318c110c2a86a66d5673c3c6143518c9340be1abdcd148630d"
         }
       ],
-      "outcome": "KEEP FALLBACK / UNRESOLVED",
+      "outcome": "BUILT FROM GAME CARD LAYOUT",
       "source_result": {
         "better_authentic_finished_banner_required": true,
         "finished_banner_found": false,
         "local_game_asset_limit": "An authentic transparent character layer exists, but no matching finished action-scene card/background was found; composing a new banner was rejected.",
-        "reason": "No clean authentic finished action-scene banner meeting the visual contract was located."
+        "reason": "No clean authentic finished action-scene banner meeting the visual contract was located.",
+        "resolved": "2026-12-24: owner asked for these banners. The game's own card layout file was decoded, so the card is assembled the way the game draws it instead of an invented composite."
+      },
+      "built_banner": {
+        "generalId": 13,
+        "assetId": 13,
+        "rarity": "N",
+        "attributeId": 2,
+        "layout": "general_card_rare_n.csb",
+        "frame_atlas": "ui/AT_character_card_frame.plist",
+        "layers": [
+          {
+            "path": "character/chara/cg062_i01.png",
+            "sha256": "9bede41ef69790318c110c2a86a66d5673c3c6143518c9340be1abdcd148630d"
+          },
+          {
+            "path": "character/card_name/cg062_n01.png",
+            "sha256": "efdde379b26aa48ea73b60accdd86449e3ab29b83286f763e034fa89448ec107"
+          }
+        ],
+        "final_path": "public/persos/gii.webp",
+        "thumbnail_path": "public/persos/thumbs/gii.webp",
+        "final_dimensions": [
+          626,
+          880
+        ],
+        "thumbnail_dimensions": [
+          320,
+          450
+        ],
+        "webp_sha256": "59113c9f247c83dced99b7e3f203f43fe90fe70cba07fd4987789e208177d18f",
+        "thumbnail_sha256": "c0cc697ece36d08bdaa0e3d204083c99b360625c9495fe8b880f83127128f591",
+        "accepted_date": "2026-12-24"
       }
     },
     {
@@ -474,12 +667,48 @@
           "sha256": "b2ea8241a48d411bf545ab830727f2d46340a7df7617c72e993e6c6f5404b153"
         }
       ],
-      "outcome": "KEEP FALLBACK / UNRESOLVED",
+      "outcome": "BUILT FROM GAME CARD LAYOUT",
       "source_result": {
         "better_authentic_finished_banner_required": true,
         "finished_banner_found": false,
         "local_game_asset_limit": "An authentic transparent character layer exists, but no matching finished action-scene card/background was found; composing a new banner was rejected.",
-        "reason": "The only action-scene rendition found was the black-flattened third-party copy; no clean official finished banner was located."
+        "reason": "The only action-scene rendition found was the black-flattened third-party copy; no clean official finished banner was located.",
+        "resolved": "2026-12-24: owner asked for these banners. The game's own card layout file was decoded, so the card is assembled the way the game draws it instead of an invented composite."
+      },
+      "built_banner": {
+        "generalId": 70,
+        "assetId": 70,
+        "rarity": "SR",
+        "attributeId": 1,
+        "layout": "general_card_rare_sr.csb",
+        "frame_atlas": "ui/AT_character_card_frame.plist",
+        "layers": [
+          {
+            "path": "character/chara/cg125_i01.png",
+            "sha256": "e916380de5d0541ac56cfbf9310266f02b056953d7f864369103c601fadefe9e"
+          },
+          {
+            "path": "character/card_name/cg125_n02.png",
+            "sha256": "8699deff46b39afd7e0b521ffcede683f3f2e94fa7199e47820d54635dba14e0"
+          },
+          {
+            "path": "character/bg/card_bg035.png",
+            "sha256": "c88a91720aa6cb794096e167ac54c742668b7a166d3c4efda35af7b65986ee53"
+          }
+        ],
+        "final_path": "public/persos/hyou.webp",
+        "thumbnail_path": "public/persos/thumbs/hyou.webp",
+        "final_dimensions": [
+          626,
+          880
+        ],
+        "thumbnail_dimensions": [
+          320,
+          450
+        ],
+        "webp_sha256": "24411f045aadf61b013fb1105fe278061d4adb6b9adab3133170e334289af0e4",
+        "thumbnail_sha256": "713ec1d109ede76e23647141ff67138ea6dabd8dc29ddc13749fe19e0eb6d5ec",
+        "accepted_date": "2026-12-24"
       }
     },
     {
@@ -519,12 +748,44 @@
           "sha256": "a187e9fc9987e223ea2b7b6d81165bcbb18b045f251947b60b9ee5c82af1137c"
         }
       ],
-      "outcome": "KEEP FALLBACK / UNRESOLVED",
+      "outcome": "BUILT FROM GAME CARD LAYOUT",
       "source_result": {
         "better_authentic_finished_banner_required": true,
         "finished_banner_found": false,
         "local_game_asset_limit": "An authentic transparent character layer exists, but no matching finished action-scene card/background was found; composing a new banner was rejected.",
-        "reason": "No clean authentic finished action-scene banner meeting the visual contract was located."
+        "reason": "No clean authentic finished action-scene banner meeting the visual contract was located.",
+        "resolved": "2026-12-24: owner asked for these banners. The game's own card layout file was decoded, so the card is assembled the way the game draws it instead of an invented composite."
+      },
+      "built_banner": {
+        "generalId": 23,
+        "assetId": 23,
+        "rarity": "N",
+        "attributeId": 0,
+        "layout": "general_card_rare_n.csb",
+        "frame_atlas": "ui/AT_character_card_frame.plist",
+        "layers": [
+          {
+            "path": "character/chara/cg047_i01.png",
+            "sha256": "a187e9fc9987e223ea2b7b6d81165bcbb18b045f251947b60b9ee5c82af1137c"
+          },
+          {
+            "path": "character/card_name/cg047_n01.png",
+            "sha256": "05eaa6e4584f9223800fd5821b9e77115d20f0e43cdc18fdfa3f09ce20af0f95"
+          }
+        ],
+        "final_path": "public/persos/kei.webp",
+        "thumbnail_path": "public/persos/thumbs/kei.webp",
+        "final_dimensions": [
+          626,
+          880
+        ],
+        "thumbnail_dimensions": [
+          320,
+          450
+        ],
+        "webp_sha256": "4fc796226522c32e9ec260f3c161c9d5552d4d6de3fb59e18a15a35dc8a45537",
+        "thumbnail_sha256": "ade994a0bb94a1f8e9b60c498edcb6fdfb2552608c3af27462e8f8ac12b07c6f",
+        "accepted_date": "2026-12-24"
       }
     },
     {
@@ -564,12 +825,44 @@
           "sha256": "895d316e7ea56b3e029656935aac46296a924d8bf182282a99e91e39f27ecf03"
         }
       ],
-      "outcome": "KEEP FALLBACK / UNRESOLVED",
+      "outcome": "BUILT FROM GAME CARD LAYOUT",
       "source_result": {
         "better_authentic_finished_banner_required": true,
         "finished_banner_found": false,
         "local_game_asset_limit": "An authentic transparent character layer exists, but no matching finished action-scene card/background was found; composing a new banner was rejected.",
-        "reason": "No clean authentic finished action-scene banner meeting the visual contract was located."
+        "reason": "No clean authentic finished action-scene banner meeting the visual contract was located.",
+        "resolved": "2026-12-24: owner asked for these banners. The game's own card layout file was decoded, so the card is assembled the way the game draws it instead of an invented composite."
+      },
+      "built_banner": {
+        "generalId": 21,
+        "assetId": 21,
+        "rarity": "N",
+        "attributeId": 3,
+        "layout": "general_card_rare_n.csb",
+        "frame_atlas": "ui/AT_character_card_frame.plist",
+        "layers": [
+          {
+            "path": "character/chara/cg065_i01.png",
+            "sha256": "895d316e7ea56b3e029656935aac46296a924d8bf182282a99e91e39f27ecf03"
+          },
+          {
+            "path": "character/card_name/cg065_n01.png",
+            "sha256": "4818a6398bc668d780d36ca5b97d73be32e3dd4d7a611807e3fb860c344d86da"
+          }
+        ],
+        "final_path": "public/persos/hakukisei.webp",
+        "thumbnail_path": "public/persos/thumbs/hakukisei.webp",
+        "final_dimensions": [
+          626,
+          880
+        ],
+        "thumbnail_dimensions": [
+          320,
+          450
+        ],
+        "webp_sha256": "f53dd519abd5a750ebc00077b812578d63715f11a4a83e36fc96712eff3ea173",
+        "thumbnail_sha256": "43f8334406e2b5157355bec06e1c3cc7b869ff758f9b0c3e016f4d1c0cf117ac",
+        "accepted_date": "2026-12-24"
       }
     },
     {
@@ -708,12 +1001,44 @@
           "sha256": "86e9e7415b47406283059fc9bdbfc012d19e185d9608c266835b4746265337fc"
         }
       ],
-      "outcome": "KEEP FALLBACK / UNRESOLVED",
+      "outcome": "BUILT FROM GAME CARD LAYOUT",
       "source_result": {
         "better_authentic_finished_banner_required": true,
         "finished_banner_found": false,
         "local_game_asset_limit": "An authentic transparent character layer exists, but no matching finished action-scene card/background was found; composing a new banner was rejected.",
-        "reason": "No clean authentic finished action-scene banner meeting the visual contract was located."
+        "reason": "No clean authentic finished action-scene banner meeting the visual contract was located.",
+        "resolved": "2026-12-24: owner asked for these banners. The game's own card layout file was decoded, so the card is assembled the way the game draws it instead of an invented composite."
+      },
+      "built_banner": {
+        "generalId": 18,
+        "assetId": 18,
+        "rarity": "N",
+        "attributeId": 3,
+        "layout": "general_card_rare_n.csb",
+        "frame_atlas": "ui/AT_character_card_frame.plist",
+        "layers": [
+          {
+            "path": "character/chara/cg046_i01.png",
+            "sha256": "86e9e7415b47406283059fc9bdbfc012d19e185d9608c266835b4746265337fc"
+          },
+          {
+            "path": "character/card_name/cg046_n01.png",
+            "sha256": "2be039d8dd1ea20d203968f1360d70a36626b0622e817686160168bfc619d4c8"
+          }
+        ],
+        "final_path": "public/persos/kou2.webp",
+        "thumbnail_path": "public/persos/thumbs/kou2.webp",
+        "final_dimensions": [
+          626,
+          880
+        ],
+        "thumbnail_dimensions": [
+          320,
+          450
+        ],
+        "webp_sha256": "50d6f0dfc2ec32d13031000b07f71c1158076b0e5a45fb0a6bb0d2274122e436",
+        "thumbnail_sha256": "2d870fb610ef4184808c7dfc289ddbb0783b3eeb641aa0c0751b4694aa961c91",
+        "accepted_date": "2026-12-24"
       }
     },
     {
@@ -753,12 +1078,44 @@
           "sha256": "fef380e80733e5568a287fdf18772cfa9d84848478d0cc432d07a0142251217d"
         }
       ],
-      "outcome": "KEEP FALLBACK / UNRESOLVED",
+      "outcome": "BUILT FROM GAME CARD LAYOUT",
       "source_result": {
         "better_authentic_finished_banner_required": true,
         "finished_banner_found": false,
         "local_game_asset_limit": "An authentic transparent character layer exists, but no matching finished action-scene card/background was found; composing a new banner was rejected.",
-        "reason": "No clean authentic finished action-scene banner meeting the visual contract was located."
+        "reason": "No clean authentic finished action-scene banner meeting the visual contract was located.",
+        "resolved": "2026-12-24: owner asked for these banners. The game's own card layout file was decoded, so the card is assembled the way the game draws it instead of an invented composite."
+      },
+      "built_banner": {
+        "generalId": 11,
+        "assetId": 11,
+        "rarity": "R",
+        "attributeId": 0,
+        "layout": "general_card_rare_r.csb",
+        "frame_atlas": "ui/AT_character_card_frame.plist",
+        "layers": [
+          {
+            "path": "character/chara/cg056_i01.png",
+            "sha256": "fef380e80733e5568a287fdf18772cfa9d84848478d0cc432d07a0142251217d"
+          },
+          {
+            "path": "character/card_name/cg056_n01.png",
+            "sha256": "4553ba1273cc52cffbe33b51a472a6425e570e65cf597b57ca79c509b1ef83e3"
+          }
+        ],
+        "final_path": "public/persos/gotan.webp",
+        "thumbnail_path": "public/persos/thumbs/gotan.webp",
+        "final_dimensions": [
+          626,
+          880
+        ],
+        "thumbnail_dimensions": [
+          320,
+          450
+        ],
+        "webp_sha256": "2c3e64e65e332204738c8336058d7e572ed30b652298662a9b2479b93d11450f",
+        "thumbnail_sha256": "e5b812b90f0a11ec408505e70f81f5ba5a68c4ec18fa9693fe03932a379ac282",
+        "accepted_date": "2026-12-24"
       }
     },
     {
@@ -798,12 +1155,44 @@
           "sha256": "aaecf55f7483968a1c48dbb4bb41ea35ca1a55638115412af114e52421652587"
         }
       ],
-      "outcome": "KEEP FALLBACK / UNRESOLVED",
+      "outcome": "BUILT FROM GAME CARD LAYOUT",
       "source_result": {
         "better_authentic_finished_banner_required": true,
         "finished_banner_found": false,
         "local_game_asset_limit": "An authentic transparent character layer exists, but no matching finished action-scene card/background was found; composing a new banner was rejected.",
-        "reason": "No clean authentic finished action-scene banner meeting the visual contract was located."
+        "reason": "No clean authentic finished action-scene banner meeting the visual contract was located.",
+        "resolved": "2026-12-24: owner asked for these banners. The game's own card layout file was decoded, so the card is assembled the way the game draws it instead of an invented composite."
+      },
+      "built_banner": {
+        "generalId": 14,
+        "assetId": 14,
+        "rarity": "N",
+        "attributeId": 0,
+        "layout": "general_card_rare_n.csb",
+        "frame_atlas": "ui/AT_character_card_frame.plist",
+        "layers": [
+          {
+            "path": "character/chara/cg066_i01.png",
+            "sha256": "aaecf55f7483968a1c48dbb4bb41ea35ca1a55638115412af114e52421652587"
+          },
+          {
+            "path": "character/card_name/cg066_n01.png",
+            "sha256": "d33bf69057953a8377d9e84b30d7ac2f6f9e2166c68b487c86390e6667be30be"
+          }
+        ],
+        "final_path": "public/persos/shuki.webp",
+        "thumbnail_path": "public/persos/thumbs/shuki.webp",
+        "final_dimensions": [
+          626,
+          880
+        ],
+        "thumbnail_dimensions": [
+          320,
+          450
+        ],
+        "webp_sha256": "482474894b3cf3101d13a07a0b9d73cf2ea69b767b9c6bc7719b213da28fa90a",
+        "thumbnail_sha256": "aa7aeaf1134cb879c223a0fecd21fe7bf638bab8a561610dc74c4a6ffc32f373",
+        "accepted_date": "2026-12-24"
       }
     },
     {
@@ -843,12 +1232,44 @@
           "sha256": "f3a356da73782f00ed8c6c2c001e00cf99a40d1185a8515ce363a9abfb718b9f"
         }
       ],
-      "outcome": "KEEP FALLBACK / UNRESOLVED",
+      "outcome": "BUILT FROM GAME CARD LAYOUT",
       "source_result": {
         "better_authentic_finished_banner_required": true,
         "finished_banner_found": false,
         "local_game_asset_limit": "An authentic transparent character layer exists, but no matching finished action-scene card/background was found; composing a new banner was rejected.",
-        "reason": "No clean authentic finished action-scene banner meeting the visual contract was located."
+        "reason": "No clean authentic finished action-scene banner meeting the visual contract was located.",
+        "resolved": "2026-12-24: owner asked for these banners. The game's own card layout file was decoded, so the card is assembled the way the game draws it instead of an invented composite."
+      },
+      "built_banner": {
+        "generalId": 15,
+        "assetId": 15,
+        "rarity": "N",
+        "attributeId": 0,
+        "layout": "general_card_rare_n.csb",
+        "frame_atlas": "ui/AT_character_card_frame.plist",
+        "layers": [
+          {
+            "path": "character/chara/cg067_i01.png",
+            "sha256": "f3a356da73782f00ed8c6c2c001e00cf99a40d1185a8515ce363a9abfb718b9f"
+          },
+          {
+            "path": "character/card_name/cg067_n01.png",
+            "sha256": "addfc137364e409e7894e76abe02bfae0b9bd90cec039585ec5a74a39fdc12de"
+          }
+        ],
+        "final_path": "public/persos/maki.webp",
+        "thumbnail_path": "public/persos/thumbs/maki.webp",
+        "final_dimensions": [
+          626,
+          880
+        ],
+        "thumbnail_dimensions": [
+          320,
+          450
+        ],
+        "webp_sha256": "0c8ea56bba7518e794c15a2a8bd61c3beff9e2d924e5f7990f5e5456b9ec6488",
+        "thumbnail_sha256": "8755db3ddef0659c23a9eb4c42530deed17954cd0b1dc7cc56ddc5f7e628b178",
+        "accepted_date": "2026-12-24"
       }
     },
     {
@@ -888,12 +1309,44 @@
           "sha256": "f4d94e3534d5cc4a92642015caa1077f73a62a2c47204ba8451abff52a4db552"
         }
       ],
-      "outcome": "KEEP FALLBACK / UNRESOLVED",
+      "outcome": "BUILT FROM GAME CARD LAYOUT",
       "source_result": {
         "better_authentic_finished_banner_required": true,
         "finished_banner_found": false,
         "local_game_asset_limit": "An authentic transparent character layer exists, but no matching finished action-scene card/background was found; composing a new banner was rejected.",
-        "reason": "No clean authentic finished action-scene banner meeting the visual contract was located."
+        "reason": "No clean authentic finished action-scene banner meeting the visual contract was located.",
+        "resolved": "2026-12-24: owner asked for these banners. The game's own card layout file was decoded, so the card is assembled the way the game draws it instead of an invented composite."
+      },
+      "built_banner": {
+        "generalId": 46,
+        "assetId": 46,
+        "rarity": "R",
+        "attributeId": 2,
+        "layout": "general_card_rare_r.csb",
+        "frame_atlas": "ui/AT_character_card_frame.plist",
+        "layers": [
+          {
+            "path": "character/chara/cg113_i01.png",
+            "sha256": "f4d94e3534d5cc4a92642015caa1077f73a62a2c47204ba8451abff52a4db552"
+          },
+          {
+            "path": "character/card_name/cg113_n01.png",
+            "sha256": "d2502770111b05792730d1522fde9478d03e130fb893d5ad67d37ef60e15a1cf"
+          }
+        ],
+        "final_path": "public/persos/saizatsu.webp",
+        "thumbnail_path": "public/persos/thumbs/saizatsu.webp",
+        "final_dimensions": [
+          626,
+          880
+        ],
+        "thumbnail_dimensions": [
+          320,
+          450
+        ],
+        "webp_sha256": "541c31bcb6104dbbca44dd929d526f25f3cf2b9ca8acb6b23524f92b41b7d775",
+        "thumbnail_sha256": "c29fdf39818d3240043e557f7377163d3ad1f695a980f638d2badfafe2396ad6",
+        "accepted_date": "2026-12-24"
       }
     },
     {
@@ -997,12 +1450,44 @@
           "sha256": "9964fd2e3cce7e7a7f52e6624a2f0a81490a60c9cf49ca27286cbf7be5ce82a9"
         }
       ],
-      "outcome": "KEEP FALLBACK / UNRESOLVED",
+      "outcome": "BUILT FROM GAME CARD LAYOUT",
       "source_result": {
         "better_authentic_finished_banner_required": true,
         "finished_banner_found": false,
         "local_game_asset_limit": "An authentic transparent character layer exists, but no matching finished action-scene card/background was found; composing a new banner was rejected.",
-        "reason": "No clean authentic finished action-scene banner meeting the visual contract was located."
+        "reason": "No clean authentic finished action-scene banner meeting the visual contract was located.",
+        "resolved": "2026-12-24: owner asked for these banners. The game's own card layout file was decoded, so the card is assembled the way the game draws it instead of an invented composite."
+      },
+      "built_banner": {
+        "generalId": 19,
+        "assetId": 19,
+        "rarity": "N",
+        "attributeId": 3,
+        "layout": "general_card_rare_n.csb",
+        "frame_atlas": "ui/AT_character_card_frame.plist",
+        "layers": [
+          {
+            "path": "character/chara/cg097_i01.png",
+            "sha256": "9964fd2e3cce7e7a7f52e6624a2f0a81490a60c9cf49ca27286cbf7be5ce82a9"
+          },
+          {
+            "path": "character/card_name/cg097_n01.png",
+            "sha256": "561494f28d8c5dbbbe89937e54a5c6b426cf9590020008ec7a489e335d55edae"
+          }
+        ],
+        "final_path": "public/persos/miyamoto.webp",
+        "thumbnail_path": "public/persos/thumbs/miyamoto.webp",
+        "final_dimensions": [
+          626,
+          880
+        ],
+        "thumbnail_dimensions": [
+          320,
+          450
+        ],
+        "webp_sha256": "2d498d1312d64a699b1715a50b0081e70dc01e60be3f221bc7de1ede4859b623",
+        "thumbnail_sha256": "3220e083efcfacefa38f030867e32cf01a88884c65a8837d6b8b9978fbdcac9b",
+        "accepted_date": "2026-12-24"
       }
     },
     {
@@ -1042,12 +1527,44 @@
           "sha256": "9c6175eedbb8fd17436f74ac79c2d89b28ff92dac58abb7ef5c11da174a8de8e"
         }
       ],
-      "outcome": "KEEP FALLBACK / UNRESOLVED",
+      "outcome": "BUILT FROM GAME CARD LAYOUT",
       "source_result": {
         "better_authentic_finished_banner_required": true,
         "finished_banner_found": false,
         "local_game_asset_limit": "An authentic transparent character layer exists, but no matching finished action-scene card/background was found; composing a new banner was rejected.",
-        "reason": "No clean authentic finished action-scene banner meeting the visual contract was located."
+        "reason": "No clean authentic finished action-scene banner meeting the visual contract was located.",
+        "resolved": "2026-12-24: owner asked for these banners. The game's own card layout file was decoded, so the card is assembled the way the game draws it instead of an invented composite."
+      },
+      "built_banner": {
+        "generalId": 34,
+        "assetId": 34,
+        "rarity": "R",
+        "attributeId": 0,
+        "layout": "general_card_rare_r.csb",
+        "frame_atlas": "ui/AT_character_card_frame.plist",
+        "layers": [
+          {
+            "path": "character/chara/cg094_i01.png",
+            "sha256": "9c6175eedbb8fd17436f74ac79c2d89b28ff92dac58abb7ef5c11da174a8de8e"
+          },
+          {
+            "path": "character/card_name/cg094_n01.png",
+            "sha256": "0e04f332f0da2c4927c5c6612904d0c7407950f8f58218813b4da38d08c916ff"
+          }
+        ],
+        "final_path": "public/persos/saji.webp",
+        "thumbnail_path": "public/persos/thumbs/saji.webp",
+        "final_dimensions": [
+          626,
+          880
+        ],
+        "thumbnail_dimensions": [
+          320,
+          450
+        ],
+        "webp_sha256": "fa6c87414ca74cd909e57ad0d1ed031d63616b8b805fec57caff85a2fe88ef13",
+        "thumbnail_sha256": "e939aa8a84933dce7593712168c2de1704f970e19577b85dc76b2c9d866fcc76",
+        "accepted_date": "2026-12-24"
       }
     },
     {
@@ -1087,12 +1604,44 @@
           "sha256": "6cb67cef6b00c31e946c8e9d99b2c2f818b1d91b80c8f8e39bf9e9782afbbd55"
         }
       ],
-      "outcome": "KEEP FALLBACK / UNRESOLVED",
+      "outcome": "BUILT FROM GAME CARD LAYOUT",
       "source_result": {
         "better_authentic_finished_banner_required": true,
         "finished_banner_found": false,
         "local_game_asset_limit": "An authentic transparent character layer exists, but no matching finished action-scene card/background was found; composing a new banner was rejected.",
-        "reason": "No clean authentic finished action-scene banner meeting the visual contract was located."
+        "reason": "No clean authentic finished action-scene banner meeting the visual contract was located.",
+        "resolved": "2026-12-24: owner asked for these banners. The game's own card layout file was decoded, so the card is assembled the way the game draws it instead of an invented composite."
+      },
+      "built_banner": {
+        "generalId": 12,
+        "assetId": 12,
+        "rarity": "R",
+        "attributeId": 0,
+        "layout": "general_card_rare_r.csb",
+        "frame_atlas": "ui/AT_character_card_frame.plist",
+        "layers": [
+          {
+            "path": "character/chara/cg058_i01.png",
+            "sha256": "6cb67cef6b00c31e946c8e9d99b2c2f818b1d91b80c8f8e39bf9e9782afbbd55"
+          },
+          {
+            "path": "character/card_name/cg058_n01.png",
+            "sha256": "cae9dd75985e9913e6a4469e75c5972d6d68ad0623c4ad00fbad0298ac9eaace"
+          }
+        ],
+        "final_path": "public/persos/jokan.webp",
+        "thumbnail_path": "public/persos/thumbs/jokan.webp",
+        "final_dimensions": [
+          626,
+          880
+        ],
+        "thumbnail_dimensions": [
+          320,
+          450
+        ],
+        "webp_sha256": "244df072ec4dc46cfde5bdc4c3cf85508d9dcb27345f491bb2e0adc8a1d8d715",
+        "thumbnail_sha256": "3af4179f500213d113f47e8a35edd1b02d9e799319fb771782e93a16cc1f68ea",
+        "accepted_date": "2026-12-24"
       }
     },
     {
@@ -1132,12 +1681,44 @@
           "sha256": "ce3205653b52255ebcdfab7a456b0040367637b56026cefe4b3a41bfcb11942f"
         }
       ],
-      "outcome": "KEEP FALLBACK / UNRESOLVED",
+      "outcome": "BUILT FROM GAME CARD LAYOUT",
       "source_result": {
         "better_authentic_finished_banner_required": true,
         "finished_banner_found": false,
         "local_game_asset_limit": "An authentic transparent character layer exists, but no matching finished action-scene card/background was found; composing a new banner was rejected.",
-        "reason": "No clean authentic finished action-scene banner meeting the visual contract was located."
+        "reason": "No clean authentic finished action-scene banner meeting the visual contract was located.",
+        "resolved": "2026-12-24: owner asked for these banners. The game's own card layout file was decoded, so the card is assembled the way the game draws it instead of an invented composite."
+      },
+      "built_banner": {
+        "generalId": 17,
+        "assetId": 17,
+        "rarity": "N",
+        "attributeId": 2,
+        "layout": "general_card_rare_n.csb",
+        "frame_atlas": "ui/AT_character_card_frame.plist",
+        "layers": [
+          {
+            "path": "character/chara/cg079_i01.png",
+            "sha256": "ce3205653b52255ebcdfab7a456b0040367637b56026cefe4b3a41bfcb11942f"
+          },
+          {
+            "path": "character/card_name/cg079_n01.png",
+            "sha256": "187b6e1008451d1b434850757c3d5a73e8296c88312ec7c3986f9cd12414c915"
+          }
+        ],
+        "final_path": "public/persos/chouko.webp",
+        "thumbnail_path": "public/persos/thumbs/chouko.webp",
+        "final_dimensions": [
+          626,
+          880
+        ],
+        "thumbnail_dimensions": [
+          320,
+          450
+        ],
+        "webp_sha256": "21662908e78db05598a82b3fe0fdc1d4ed83cba8a0eee8fa07d822a36aa263a0",
+        "thumbnail_sha256": "0707aec72c9a9b5c9a1c3c4516aadd1c242a44bf01845b31520269ea0426301d",
+        "accepted_date": "2026-12-24"
       }
     }
   ]

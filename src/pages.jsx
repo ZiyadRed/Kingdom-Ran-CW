@@ -513,7 +513,8 @@ export function ArchivePage({onAddToBuilder,onLoadTeam}){
           <FilterChipGroup label={t('archive.roleFilter')} options={roleOptions} value={roleFilter} onChange={setRole} className="archive-role-filter"/>
           <ArchiveEffectFilter selected={effectFilters} counts={effectCounts} resultCount={filtered.length} onChange={setEffects}/>
         </div>
-        {!hasSearch&&!hasSkillFilter&&<p className="archive-browse-note">{t('archive.browseNote')}</p>}
+        {/* Only needed while some general has no card art and is therefore missing from the gallery. */}
+        {!hasSearch&&!hasSkillFilter&&ARCHIVE_BROWSE_CHARACTERS.length<ALL.length&&<p className="archive-browse-note">{t('archive.browseNote')}</p>}
         <div className="gallery-grid">
           {!filtered.length&&<p className="search-empty" role="status">{search.trim()?t('stats.noCharacterMatches',{query:search}):t('ux.filters.noMatches')}</p>}
           {localizedFiltered.map((c,index)=>{
