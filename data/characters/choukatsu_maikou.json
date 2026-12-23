@@ -6,6 +6,7 @@
     "country": "zhao",
     "rarity": "SR",
     "image": "/persos/choukatsu.webp",
+    "icon": "/icons/Choukatsu.webp",
     "skills": [
       {
         "name_en": "Valiant General Flash [Red Sheep]",
@@ -92,6 +93,7 @@
     "country": "zhao",
     "rarity": "SR",
     "image": "/persos/maikou.webp",
+    "icon": "/icons/Maikou.webp",
     "skills": [
       {
         "name_en": "Master General Flash [Yellow Tiger]",

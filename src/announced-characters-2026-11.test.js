@@ -88,4 +88,11 @@ describe('November 23 announcement: Choukatsu, Maikou and Roen', () => {
     }
     expect(CHAR_BY_ID.roen).toMatchObject({ rarity: 'R', unit_type: 'Shield' })
   })
+
+  it('serves the native UR game icons for Choukatsu and Maikou', () => {
+    for (const { id, artwork } of announcement.characters) {
+      expect(CHAR_BY_ID[id].icon).toContain(`/${artwork.icon.output.replace('public/', '')}`)
+      expect(createHash('sha256').update(readFileSync(artwork.icon.output)).digest('hex')).toBe(artwork.icon.outputSha256)
+    }
+  })
 })

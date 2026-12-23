@@ -37,12 +37,14 @@ for(const viewport of [{width:390,height:844},{width:1440,height:900}]){
     await page.goto(path('/archive/characters/denrimi'))
     await settle(page)
     await expect(page.locator('main')).toContainText(locale==='ja'?'剛柔一体':'Unity of Hard and Soft')
-    // Choukihaku's native LG icon arrived with the same data.
-    await page.goto(path('/archive/characters/choukihaku'))
-    await settle(page)
-    const nativeIcon=page.locator('img[src*="/icons/Choukihaku.webp"]').first()
-    await expect(nativeIcon).toBeVisible()
-    await expect.poll(()=>nativeIcon.evaluate(img=>img.complete&&img.naturalWidth)).toBe(120)
+    // Native icons for generals first added from announcements arrived with the same data.
+    for(const name of ['Choukihaku','Choukatsu','Maikou']){
+      await page.goto(path(`/archive/characters/${name.toLowerCase()}`))
+      await settle(page)
+      const nativeIcon=page.locator(`img[src*="/icons/${name}.webp"]`).first()
+      await expect(nativeIcon).toBeVisible()
+      await expect.poll(()=>nativeIcon.evaluate(img=>img.complete&&img.naturalWidth)).toBe(120)
+    }
     await page.goto(path('/builder')+encodeBuilderShareSearch(plan))
     await settle(page)
     await expect(page.locator('[data-builder-slot="attack-0"]')).toHaveAttribute('data-builder-character','kanki')

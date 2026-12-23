@@ -57,7 +57,15 @@
         "outputSha256": "b4a666b3822ee08fb2cdfed524fe04cd920f7aabff4fc0d555594e153fe1a3ef",
         "lossless": true,
         "preparation": "Lossless PNG-to-WebP conversion (exact RGB under alpha); decoded RGBA pixels byte-identical; no crop, resize, retouch or composite. 313px source, so the thumbnail is a byte-identical twin.",
-        "iconNote": "Native icon unavailable: the November 18 acquisition maps both new UR assets to placeholder design 216. The authentic UR card is used by the existing portrait fallback."
+        "icon": {
+          "source": "character/icon/cg137_i02.png",
+          "snapshot": "v8.10.0_20261223_a9cfa135",
+          "sourceSha256": "05315EA853941162F31BCC3844FEE60AF0AFBEDE8A694149D1828B33317DEBC3",
+          "output": "public/icons/Choukatsu.webp",
+          "outputSha256": "ade7e4090aa46384baf017a5fd8f1a27c51dbd4a3d41a6ae7255bfb584726380",
+          "lossless": true,
+          "note": "UR general 572 -> asset 676 -> design 137, image 2. Native 120x120 icon converted to lossless WebP; RGBA pixels identical. The November 18 acquisition still mapped this asset to placeholder design 216."
+        }
       },
       "cwSkills": [
         {
@@ -130,7 +138,15 @@
         "outputSha256": "3417228f6feecf0bdd1b53723cb6b59ed4aa8207bf9e0d0c0812432ebb889635",
         "lossless": true,
         "preparation": "Lossless PNG-to-WebP conversion (exact RGB under alpha); decoded RGBA pixels byte-identical; no crop, resize, retouch or composite. 313px source, so the thumbnail is a byte-identical twin.",
-        "iconNote": "Native icon unavailable: the November 18 acquisition maps both new UR assets to placeholder design 216. The authentic UR card is used by the existing portrait fallback."
+        "icon": {
+          "source": "character/icon/cg234_i02.png",
+          "snapshot": "v8.10.0_20261223_a9cfa135",
+          "sourceSha256": "55850D1149742B4E196E5DCBF7DE8D544DBBFE4B6112F18EEA61252D9E06C8BA",
+          "output": "public/icons/Maikou.webp",
+          "outputSha256": "52cc8b22ff4f0e20a76deaf9e012e5b312fdd2b091c84728397274293d48409e",
+          "lossless": true,
+          "note": "UR general 575 -> asset 679 -> design 234, image 2. Native 120x120 icon converted to lossless WebP; RGBA pixels identical. The November 18 acquisition still mapped this asset to placeholder design 216."
+        }
       },
       "cwSkills": [
         {

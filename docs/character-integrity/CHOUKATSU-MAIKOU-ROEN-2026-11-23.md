@@ -71,7 +71,13 @@ still 0 in the data).
 Official 313×440 PNG cards from the announcement pages, SHA-256 verified
 byte-identical to the official CDN files, converted to lossless WebP (decoded
 RGBA identical) with byte-identical thumbnail twins: Roen **LG** (new banner,
-replacing the fallback), Choukatsu UR and Maikou UR. Choukatsu/Maikou native
-icons are not yet available (both assets map to placeholder design 216), so the
-portrait fallback uses the card. OG cards were generated for the three generals
+replacing the fallback), Choukatsu UR and Maikou UR. OG cards were generated for the three generals
 only, with the same template and font families (local @fontsource copies).
+
+Choukatsu and Maikou use their native UR icons from the Ver8.10.0 data
+(`v8.10.0_20261223_a9cfa135`), converted losslessly at 120×120: general 572 ->
+asset 676 -> design 137, image 2 (`character/icon/cg137_i02.png`), and general
+575 -> asset 679 -> design 234, image 2 (`character/icon/cg234_i02.png`). The
+November 18 data still mapped both assets to placeholder design 216, so until
+December 23 the portrait used the card. Their LG forms (573, 576) keep the 2030
+placeholder date, so UR is the highest released form.
