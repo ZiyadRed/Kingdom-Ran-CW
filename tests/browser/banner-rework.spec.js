@@ -7,7 +7,7 @@ const built = audit.characters.filter(entry => entry.outcome === 'BUILT FROM GAM
 // One card per frame design; the unit test covers every file.
 const builtSamples = ['N', 'R', 'SR'].map(rarity => built.find(entry => entry.built_banner.rarity === rarity))
 
-async function expectTransparentBanner(image, { sizes, minTransparent }) {
+async function expectTransparentBanner(image) {
   await image.evaluate(element => element.decode())
   const metrics = await image.evaluate(async element => {
     // naturalWidth is density-corrected for a srcset candidate. Decode the
@@ -38,8 +38,8 @@ async function expectTransparentBanner(image, { sizes, minTransparent }) {
       opaqueDarkFraction: opaqueDark / outer,
     }
   })
-  expect(sizes).toContain(`${metrics.width}x${metrics.height}`)
-  expect(metrics.transparentFraction).toBeGreaterThan(minTransparent)
+  expect(['320x450', '626x880']).toContain(`${metrics.width}x${metrics.height}`)
+  expect(metrics.transparentFraction).toBeGreaterThan(0.7)
   expect(metrics.opaqueDarkFraction).toBeLessThan(0.01)
 }
 
@@ -59,9 +59,7 @@ test('accepted banners render with clean transparent edges in all target viewpor
       await card.scrollIntoViewIfNeeded()
       const image = card.locator('img')
       await expect(image).toHaveAttribute('src', new RegExp(`/persos/thumbs/${entry.id}\\.webp\\?v=[0-9a-f]{16}$`))
-      await expectTransparentBanner(image, entry.built_banner
-        ? { sizes: ['320x450', '626x880'], minTransparent: 0.7 }
-        : { sizes: ['313x440'], minTransparent: 0.8 })
+      await expectTransparentBanner(image)
       expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true)
     }
   }

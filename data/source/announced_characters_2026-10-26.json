@@ -42,6 +42,7 @@
         "width": 313,
         "height": 440,
         "output": "public/persos/koshuu.webp",
+        "supersededBy": "docs/character-integrity/banner-build.json",
         "lossless": true,
         "iconNote": "Native cg232/cg233 icons are absent in the acquired asset cache; use the authentic full UR card in existing icon rendering."
       },
@@ -104,6 +105,7 @@
         "width": 313,
         "height": 440,
         "output": "public/persos/koreki.webp",
+        "supersededBy": "docs/character-integrity/banner-build.json",
         "lossless": true,
         "iconNote": "Native cg232/cg233 icons are absent in the acquired asset cache; use the authentic full UR card in existing icon rendering."
       },

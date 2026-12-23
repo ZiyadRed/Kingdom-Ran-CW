@@ -146,7 +146,8 @@
           440
         ],
         "final_alpha": true,
-        "processing": "Decoded the official palette PNG to RGBA and encoded it as lossless WebP. No crop, resize, stretch, retouch, compositing, painting, or generative fill. Decoded RGBA pixels were verified byte-identical."
+        "processing": "Decoded the official palette PNG to RGBA and encoded it as lossless WebP. No crop, resize, stretch, retouch, compositing, painting, or generative fill. Decoded RGBA pixels were verified byte-identical.",
+        "superseded": "2026-12-24: same card rebuilt at 626x880 from the game art; see docs/character-integrity/banner-build.json."
       }
     },
     {
@@ -231,9 +232,8 @@
           320,
           450
         ],
-        "webp_sha256": "d0fd011807399b50e12d60f00aa922855d43e9fb2170e10e4fb509f372d2a265",
-        "thumbnail_sha256": "a0f7f14c81554fba768bd307434ed4378d716f7b7f31abb98fbb9c739e438934",
-        "accepted_date": "2026-12-24"
+        "accepted_date": "2026-12-24",
+        "file_hashes": "docs/character-integrity/banner-build.json"
       }
     },
     {
@@ -308,9 +308,8 @@
           320,
           450
         ],
-        "webp_sha256": "637922471d8f5a79c1dfb83298ca930e4904a0d81c3a8718322a1bd1690a0a83",
-        "thumbnail_sha256": "e594bd1e609b2038d8e1964d47b87f6a9644ada8594f7915b382561a2067ff67",
-        "accepted_date": "2026-12-24"
+        "accepted_date": "2026-12-24",
+        "file_hashes": "docs/character-integrity/banner-build.json"
       }
     },
     {
@@ -385,9 +384,8 @@
           320,
           450
         ],
-        "webp_sha256": "f7a5eec36db5885149d448a8ef7d63a7aafbfb78bb565f5be009497016b6fa94",
-        "thumbnail_sha256": "4c64b3a91a8789bbf54c88fe9efc7b8295eb8859d1ea11542ed413e5c4b68cc8",
-        "accepted_date": "2026-12-24"
+        "accepted_date": "2026-12-24",
+        "file_hashes": "docs/character-integrity/banner-build.json"
       }
     },
     {
@@ -462,9 +460,8 @@
           320,
           450
         ],
-        "webp_sha256": "6f1316e0756e943a2313f10eef97d8b179d4ee1df35e49c2d267c730e3c3726f",
-        "thumbnail_sha256": "4348a3d862b6eb2e29b9b496e7cdb9226c9279ed956391277939b1b79fc11a76",
-        "accepted_date": "2026-12-24"
+        "accepted_date": "2026-12-24",
+        "file_hashes": "docs/character-integrity/banner-build.json"
       }
     },
     {
@@ -539,9 +536,8 @@
           320,
           450
         ],
-        "webp_sha256": "20ea3a38d4aef628124474d48c3bcff35f7b40b48254acecaf49516e586a6e64",
-        "thumbnail_sha256": "2c6c1c4843b778e53eaa55d6e22c98ecbf7e592337008b0baa4ef3483546b0e3",
-        "accepted_date": "2026-12-24"
+        "accepted_date": "2026-12-24",
+        "file_hashes": "docs/character-integrity/banner-build.json"
       }
     },
     {
@@ -616,9 +612,8 @@
           320,
           450
         ],
-        "webp_sha256": "59113c9f247c83dced99b7e3f203f43fe90fe70cba07fd4987789e208177d18f",
-        "thumbnail_sha256": "c0cc697ece36d08bdaa0e3d204083c99b360625c9495fe8b880f83127128f591",
-        "accepted_date": "2026-12-24"
+        "accepted_date": "2026-12-24",
+        "file_hashes": "docs/character-integrity/banner-build.json"
       }
     },
     {
@@ -706,9 +701,8 @@
           320,
           450
         ],
-        "webp_sha256": "24411f045aadf61b013fb1105fe278061d4adb6b9adab3133170e334289af0e4",
-        "thumbnail_sha256": "713ec1d109ede76e23647141ff67138ea6dabd8dc29ddc13749fe19e0eb6d5ec",
-        "accepted_date": "2026-12-24"
+        "accepted_date": "2026-12-24",
+        "file_hashes": "docs/character-integrity/banner-build.json"
       }
     },
     {
@@ -783,9 +777,8 @@
           320,
           450
         ],
-        "webp_sha256": "4fc796226522c32e9ec260f3c161c9d5552d4d6de3fb59e18a15a35dc8a45537",
-        "thumbnail_sha256": "ade994a0bb94a1f8e9b60c498edcb6fdfb2552608c3af27462e8f8ac12b07c6f",
-        "accepted_date": "2026-12-24"
+        "accepted_date": "2026-12-24",
+        "file_hashes": "docs/character-integrity/banner-build.json"
       }
     },
     {
@@ -860,9 +853,8 @@
           320,
           450
         ],
-        "webp_sha256": "f53dd519abd5a750ebc00077b812578d63715f11a4a83e36fc96712eff3ea173",
-        "thumbnail_sha256": "43f8334406e2b5157355bec06e1c3cc7b869ff758f9b0c3e016f4d1c0cf117ac",
-        "accepted_date": "2026-12-24"
+        "accepted_date": "2026-12-24",
+        "file_hashes": "docs/character-integrity/banner-build.json"
       }
     },
     {
@@ -961,7 +953,8 @@
         ],
         "final_alpha": true,
         "processing": "Decoded the official PNG to RGBA and encoded it as lossless WebP (exact RGB under alpha). No crop, resize, stretch, retouch, compositing, painting, or generative fill. Decoded RGBA pixels were verified byte-identical.",
-        "accepted_date": "2026-11-23"
+        "accepted_date": "2026-11-23",
+        "superseded": "2026-12-24: same card rebuilt at 626x880 from the game art; see docs/character-integrity/banner-build.json."
       }
     },
     {
@@ -1036,9 +1029,8 @@
           320,
           450
         ],
-        "webp_sha256": "50d6f0dfc2ec32d13031000b07f71c1158076b0e5a45fb0a6bb0d2274122e436",
-        "thumbnail_sha256": "2d870fb610ef4184808c7dfc289ddbb0783b3eeb641aa0c0751b4694aa961c91",
-        "accepted_date": "2026-12-24"
+        "accepted_date": "2026-12-24",
+        "file_hashes": "docs/character-integrity/banner-build.json"
       }
     },
     {
@@ -1113,9 +1105,8 @@
           320,
           450
         ],
-        "webp_sha256": "2c3e64e65e332204738c8336058d7e572ed30b652298662a9b2479b93d11450f",
-        "thumbnail_sha256": "e5b812b90f0a11ec408505e70f81f5ba5a68c4ec18fa9693fe03932a379ac282",
-        "accepted_date": "2026-12-24"
+        "accepted_date": "2026-12-24",
+        "file_hashes": "docs/character-integrity/banner-build.json"
       }
     },
     {
@@ -1190,9 +1181,8 @@
           320,
           450
         ],
-        "webp_sha256": "482474894b3cf3101d13a07a0b9d73cf2ea69b767b9c6bc7719b213da28fa90a",
-        "thumbnail_sha256": "aa7aeaf1134cb879c223a0fecd21fe7bf638bab8a561610dc74c4a6ffc32f373",
-        "accepted_date": "2026-12-24"
+        "accepted_date": "2026-12-24",
+        "file_hashes": "docs/character-integrity/banner-build.json"
       }
     },
     {
@@ -1267,9 +1257,8 @@
           320,
           450
         ],
-        "webp_sha256": "0c8ea56bba7518e794c15a2a8bd61c3beff9e2d924e5f7990f5e5456b9ec6488",
-        "thumbnail_sha256": "8755db3ddef0659c23a9eb4c42530deed17954cd0b1dc7cc56ddc5f7e628b178",
-        "accepted_date": "2026-12-24"
+        "accepted_date": "2026-12-24",
+        "file_hashes": "docs/character-integrity/banner-build.json"
       }
     },
     {
@@ -1344,9 +1333,8 @@
           320,
           450
         ],
-        "webp_sha256": "541c31bcb6104dbbca44dd929d526f25f3cf2b9ca8acb6b23524f92b41b7d775",
-        "thumbnail_sha256": "c29fdf39818d3240043e557f7377163d3ad1f695a980f638d2badfafe2396ad6",
-        "accepted_date": "2026-12-24"
+        "accepted_date": "2026-12-24",
+        "file_hashes": "docs/character-integrity/banner-build.json"
       }
     },
     {
@@ -1410,7 +1398,8 @@
           440
         ],
         "final_alpha": true,
-        "processing": "Decoded the official palette PNG to RGBA and encoded it as lossless WebP. No crop, resize, stretch, retouch, compositing, painting, or generative fill. Decoded RGBA pixels were verified byte-identical."
+        "processing": "Decoded the official palette PNG to RGBA and encoded it as lossless WebP. No crop, resize, stretch, retouch, compositing, painting, or generative fill. Decoded RGBA pixels were verified byte-identical.",
+        "superseded": "2026-12-24: same card rebuilt at 626x880 from the game art; see docs/character-integrity/banner-build.json."
       }
     },
     {
@@ -1485,9 +1474,8 @@
           320,
           450
         ],
-        "webp_sha256": "2d498d1312d64a699b1715a50b0081e70dc01e60be3f221bc7de1ede4859b623",
-        "thumbnail_sha256": "3220e083efcfacefa38f030867e32cf01a88884c65a8837d6b8b9978fbdcac9b",
-        "accepted_date": "2026-12-24"
+        "accepted_date": "2026-12-24",
+        "file_hashes": "docs/character-integrity/banner-build.json"
       }
     },
     {
@@ -1562,9 +1550,8 @@
           320,
           450
         ],
-        "webp_sha256": "fa6c87414ca74cd909e57ad0d1ed031d63616b8b805fec57caff85a2fe88ef13",
-        "thumbnail_sha256": "e939aa8a84933dce7593712168c2de1704f970e19577b85dc76b2c9d866fcc76",
-        "accepted_date": "2026-12-24"
+        "accepted_date": "2026-12-24",
+        "file_hashes": "docs/character-integrity/banner-build.json"
       }
     },
     {
@@ -1639,9 +1626,8 @@
           320,
           450
         ],
-        "webp_sha256": "244df072ec4dc46cfde5bdc4c3cf85508d9dcb27345f491bb2e0adc8a1d8d715",
-        "thumbnail_sha256": "3af4179f500213d113f47e8a35edd1b02d9e799319fb771782e93a16cc1f68ea",
-        "accepted_date": "2026-12-24"
+        "accepted_date": "2026-12-24",
+        "file_hashes": "docs/character-integrity/banner-build.json"
       }
     },
     {
@@ -1716,9 +1702,8 @@
           320,
           450
         ],
-        "webp_sha256": "21662908e78db05598a82b3fe0fdc1d4ed83cba8a0eee8fa07d822a36aa263a0",
-        "thumbnail_sha256": "0707aec72c9a9b5c9a1c3c4516aadd1c242a44bf01845b31520269ea0426301d",
-        "accepted_date": "2026-12-24"
+        "accepted_date": "2026-12-24",
+        "file_hashes": "docs/character-integrity/banner-build.json"
       }
     }
   ]

@@ -55,6 +55,7 @@
         "width": 313,
         "height": 440,
         "output": "public/persos/choukihaku.webp",
+        "supersededBy": "docs/character-integrity/banner-build.json",
         "outputWidth": 626,
         "outputHeight": 880,
         "thumbnail": "public/persos/thumbs/choukihaku.webp",

@@ -88,5 +88,15 @@ The owner asked for banners for every general still on fallback. This replaces t
 - **Which form:** the highest released one, the same rule as every other banner. Amon, Koushou and Jokan also have SR/UR/LG rows dated 2029-12-31 in the game data. Those are unreleased placeholders and were not used.
 - **Unit icon, name plate and rarity mark:** sized and placed as on the official 626x880 cards already on the site, not as inside the game client.
 - **Checks:** the same builder reproduces official SR, UR and LG cards on the site. All 18 were compared with the rejected September copies, which are real cards with black corners: figure, frame and backdrop line up within 4 px on the 626x880 card.
-- **Files:** 626x880 WebP (quality 90) with a 320x450 thumbnail, transparent outside the frame. Layer and output hashes are in `banner-rework.json` under `built_banner`.
+- **Files:** 626x880 WebP with a 320x450 thumbnail, transparent outside the frame. Source layers are in `banner-rework.json` under `built_banner`; settings and file hashes are in `banner-build.json`.
 - **Site effect:** every general now has a banner, so the archive gallery shows all of them. The note saying some generals only appear through search is shown only when that is true.
+
+## 2026-12-24: low-quality banners rebuilt
+
+The owner asked for every low-quality banner to be rebuilt, without slowing the site.
+
+- **What was wrong:** 26 files were only 213, 313 or 426 px wide. Sougen's card had no name on it, and Kanto and Heirai had solid white corners. Every full-size file examined up close was a small card enlarged with an upscaler, which had lost or changed details (Karin's lashes and eye colour, Kou's green eyes, Ouki's earrings).
+- **How it was found:** each card was aligned with the game art and its fine detail compared. Small files scored 0.29-0.58 and the enlarged ones 0.48-0.82, where 1 is an exact match.
+- **Same picture, sharper:** the figure and scene keep the framing measured from the card they replace (`framing` in `banner-build.json`). Every old and new card was compared side by side. Two differences are deliberate: Bakukoshin's and Banyou's unit icons now sit at the standard height, and Kaen has the flames that are part of the current game art.
+- **Yugi** keeps shared scene 034 from the official card; the game data lists 031.
+- **Weight:** quality 82 for the card and 80 for the thumbnail. All 215 cards and thumbnails went from 37.0 MB to 28.5 MB. `src/banner-build.test.js` caps every card at 150 KB and every thumbnail at 60 KB.

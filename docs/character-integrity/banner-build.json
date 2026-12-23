@@ -1,0 +1,3157 @@
+{
+ "schema": 1,
+ "date": "2026-12-24",
+ "snapshot": "v8.10.0_20261223_a9cfa135",
+ "layout": "general_card_rare_{n,r,sr,ur,lg}.csb with ui/AT_character_card_frame.plist and ui/AT_master_common01.plist",
+ "framing": "[scale for 1024 px art, centre x, centre y] on the 626x880 card, measured from the card each file replaced",
+ "encoding": {
+  "full": "626x880 WebP quality 82 method 6",
+  "thumbnail": "320x450 WebP quality 80 method 6"
+ },
+ "budget": {
+  "fullBytes": 153600,
+  "thumbnailBytes": 61440
+ },
+ "banners": {
+  "akou": {
+   "generalId": 529,
+   "assetId": 633,
+   "rarity": "LG",
+   "designNo": 223,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.9385, 312.08, 424.49],
+    "scene": [0.9385, 311.59, 423.02]
+   },
+   "replaced": "626x880",
+   "sha256": "2867f6f3db2ceae21505d4ab09512b53dd7554c34452ed9250f995af5bb93b39",
+   "thumbnailSha256": "b095eee1e5d99dfd32d809c1b8a7b6297ed97d8322b0e9c257dc8a5015e313a4"
+  },
+  "amon": {
+   "generalId": 2,
+   "assetId": 2,
+   "rarity": "R",
+   "designNo": 21,
+   "image": 1,
+   "nameNo": 1,
+   "sha256": "6a65a081aa39f492908e08aff3d0796cea312c135b658bd0deac6c2d67fcfb20",
+   "thumbnailSha256": "a1104c04a535795089bcc4bd11394cfbd964519c012cfe7296fcc230873985ae"
+  },
+  "bain": {
+   "generalId": 433,
+   "assetId": 537,
+   "rarity": "LG",
+   "designNo": 203,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8771, 311.97, 438.86],
+    "scene": [0.8767, 310.99, 437.43]
+   },
+   "replaced": "626x880",
+   "sha256": "c2214d4eef589e421f3c16747e182c239eb058ad4e0bd78de46819d3433455d7",
+   "thumbnailSha256": "1ce2a0b08c65295f9244f34ce869cf95efe3c53d0e355b74c90391db1ae7cb6f"
+  },
+  "bajio": {
+   "generalId": 123,
+   "assetId": 119,
+   "rarity": "LG",
+   "designNo": 101,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8799, 312.41, 438.42],
+    "scene": [0.8793, 311.02, 437.7]
+   },
+   "replaced": "626x880",
+   "sha256": "e7b11e6181930612087c047ca4af252842258920aa9d87d43d980732e7d2959e",
+   "thumbnailSha256": "fad68e025e058ba04755acc794876611b5bca430476f7424e8c3094f828cb772"
+  },
+  "bakan": {
+   "generalId": 457,
+   "assetId": 561,
+   "rarity": "LG",
+   "designNo": 55,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.877, 312.86, 437.97],
+    "scene": [0.877, 311.05, 437.67]
+   },
+   "replaced": "626x880",
+   "sha256": "c6876fc3eb56ed7eb03b5e8a3ca66cf17310816f2745ba5fec8bb86b8a6a0a4a",
+   "thumbnailSha256": "97abb5a0554eb96b398cb6eba4d5f3ae2ba13c25c7515a6e420e9197c3820908"
+  },
+  "bakukoshin": {
+   "generalId": 200,
+   "assetId": 277,
+   "rarity": "UR",
+   "designNo": 95,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8644, 314.36, 410.28],
+    "scene": [0.8639, 315.4, 409.86]
+   },
+   "replaced": "626x880",
+   "sha256": "a71848fedf232d0d4815a7a1db081c5538b3ae2d5bab25d0affb1cbb85114af8",
+   "thumbnailSha256": "3253c8e7a4a05ae01b579bfcb8ce9c411728a368d18267e2ac8165d29a088ddc"
+  },
+  "bamyu": {
+   "generalId": 585,
+   "assetId": 689,
+   "rarity": "LG",
+   "designNo": 163,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.9421, 312.08, 424.15],
+    "scene": [0.9421, 312.08, 424.15]
+   },
+   "replaced": "626x880",
+   "sha256": "54d7e080d826a7e21748a557a4a57fa81a0249e9ab49333fe2a8dfbfbb20502f",
+   "thumbnailSha256": "da088951aedcc0117c4a22bb90dfad0a548ee5f814cda736be8b3beade8a3d52"
+  },
+  "bananji": {
+   "generalId": 394,
+   "assetId": 498,
+   "rarity": "LG",
+   "designNo": 195,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.9387, 311.06, 423.3],
+    "scene": [0.9402, 311.16, 423.86]
+   },
+   "replaced": "626x880",
+   "sha256": "b934b6726e61b296ba50dd2139880c95555174deb8c9d772b18c2cfe51926180",
+   "thumbnailSha256": "ca3dcc7d7496e8f27ade0b79d89094400c8ee29f1a8e9c5d615b9687e4e4c211"
+  },
+  "banyou": {
+   "generalId": 268,
+   "assetId": 372,
+   "rarity": "UR",
+   "designNo": 76,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.865, 314.7, 410.38],
+    "scene": [0.8648, 314.44, 409.31]
+   },
+   "replaced": "626x880",
+   "sha256": "712a985951d9f9c9eece05f31dd9459338c5acc008b1d8481cd4d98a35533f04",
+   "thumbnailSha256": "1c3bd8679cc3527fb08340edd65bb97b45afe86cbd7a5ba2a19b9f87efb7be05"
+  },
+  "batei": {
+   "generalId": 392,
+   "assetId": 496,
+   "rarity": "LG",
+   "designNo": 192,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.879, 312.44, 438.22],
+    "scene": [0.8796, 311.89, 436.96]
+   },
+   "replaced": "626x880",
+   "sha256": "aeed42fad96fab30b33451382e19cd8299073613d01aa034d8ef8706b6395f3e",
+   "thumbnailSha256": "a8c88b3c991ac143b43c576c0fe82d6664da23eddcaa9a041d485de94ff96878"
+  },
+  "beiman": {
+   "generalId": 587,
+   "assetId": 691,
+   "rarity": "LG",
+   "designNo": 179,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.9387, 311.4, 424.36],
+    "scene": [0.9387, 311.4, 424.36]
+   },
+   "replaced": "626x880",
+   "sha256": "c1547e0cf781a151aa30fb3297d308439eef5e390e227b7d8cd6a18c9fc45821",
+   "thumbnailSha256": "9ac208a027fcd6bbd154985b37c046329ebe7b65acc97bceab0f3ec42c90132d"
+  },
+  "bihei": {
+   "generalId": 447,
+   "assetId": 551,
+   "rarity": "LG",
+   "designNo": 37,
+   "image": 4,
+   "nameNo": 4,
+   "framing": {
+    "figure": [0.8764, 312.55, 436.87],
+    "scene": [0.876, 310.48, 435.47]
+   },
+   "replaced": "626x880",
+   "sha256": "6caeefe7aa229b97331bd80c373a4f1bb387b5428f4b9a397d5b671ee99e9d6c",
+   "thumbnailSha256": "eea3ea6a029f60ed35e7522293ab121d65fad2007fd16fe4eea05e990790bec0"
+  },
+  "bikou": {
+   "generalId": 450,
+   "assetId": 554,
+   "rarity": "LG",
+   "designNo": 38,
+   "image": 4,
+   "nameNo": 4,
+   "framing": {
+    "figure": [0.8763, 311.69, 437.64],
+    "scene": [0.8754, 311.64, 436.41]
+   },
+   "replaced": "626x880",
+   "sha256": "08d689c921747cdc91354c0e0f002469ed8e7588bccc020745a9ac98cb660bfa",
+   "thumbnailSha256": "a057333fa3a0d8d5875abb596ddb26b6731ea97d2bee051b6f8e8126426da416"
+  },
+  "budai": {
+   "generalId": 480,
+   "assetId": 584,
+   "rarity": "LG",
+   "designNo": 212,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8791, 312.39, 438.35],
+    "scene": [0.88, 311.26, 436.92]
+   },
+   "replaced": "626x880",
+   "sha256": "8a819be32745a1f68b74024a7f63da9a84b26ae4bbe1ed45d2482e03f0239de4",
+   "thumbnailSha256": "9d42dff042bc45cb07cb38501260f5bc7746199b12100043932ee769ac4aa441"
+  },
+  "chouin": {
+   "generalId": 459,
+   "assetId": 563,
+   "rarity": "LG",
+   "designNo": 207,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8792, 311.95, 438.07],
+    "scene": [0.8792, 311.95, 438.07]
+   },
+   "replaced": "626x880",
+   "sha256": "81f82a86e022d0b585653da3583b9ba0d4092d851f9dd16e129bfc27d1125856",
+   "thumbnailSha256": "8496d2bcd998448591a118b99ff7cd862e7d3e8d122625e9059a22cbfe68e439"
+  },
+  "choukatsu": {
+   "generalId": 572,
+   "assetId": 676,
+   "rarity": "UR",
+   "designNo": 137,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8796, 312.17, 438.2],
+    "scene": [0.8796, 312.17, 438.2]
+   },
+   "replaced": "313x440",
+   "sha256": "9559d83a0abe3f51b93ebb34bb67e78e7d64282b2176fd3f2af558b1ee10e46c",
+   "thumbnailSha256": "afd8857a8ec03a58305c481706a22dec7c339b5d6cdd54807364d6800a0f27b0"
+  },
+  "choukihaku": {
+   "generalId": 566,
+   "assetId": 670,
+   "rarity": "LG",
+   "designNo": 235,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.879, 312.0, 437.96],
+    "scene": [0.8788, 311.64, 437.03]
+   },
+   "replaced": "626x880",
+   "sha256": "7aac53e9281040c57e039d66c1776f0c0871135f8353e93e06315f65d4e34c67",
+   "thumbnailSha256": "46e252befd65f7d2f8168ef269f86e84cc6230c679e0082d978d3544eb282387"
+  },
+  "chouko": {
+   "generalId": 17,
+   "assetId": 17,
+   "rarity": "N",
+   "designNo": 79,
+   "image": 1,
+   "nameNo": 1,
+   "sha256": "46b626494d2adc2bd60d61ddeb6e4edc311b3e3f5384d52a17dcdd7eb6cb2018",
+   "thumbnailSha256": "1854869750237370aad5d36122c51518aa6bf4301018235042c5cbdfa5fe31db"
+  },
+  "choushi": {
+   "generalId": 593,
+   "assetId": 697,
+   "rarity": "LG",
+   "designNo": 24,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.8843, 314.66, 400.45],
+    "scene": [0.8833, 313.86, 398.05]
+   },
+   "replaced": "313x440",
+   "sha256": "81839d6b45f583c253edbca70651560ca4c3db819c8fb56ad7a396b827b4e322",
+   "thumbnailSha256": "0b37e0fc52425d5f27883056d93a49f5c38b7b84181eddfcfedcd2910c727aef"
+  },
+  "chousou": {
+   "generalId": 423,
+   "assetId": 527,
+   "rarity": "LG",
+   "designNo": 11,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.8761, 312.08, 438.17],
+    "scene": [0.8765, 312.55, 438.86]
+   },
+   "replaced": "626x880",
+   "sha256": "28a56b2300229655cb0e5b568000323fa68dad525ebc606b40680877fa09d0ab",
+   "thumbnailSha256": "1e2c2f9eb067ae3520f1add858e9b9ee121f786b9925f793b4779db89dcf24e0"
+  },
+  "choutou": {
+   "generalId": 337,
+   "assetId": 441,
+   "rarity": "LG",
+   "designNo": 160,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8795, 312.5, 438.59],
+    "scene": [0.8798, 311.89, 437.58]
+   },
+   "replaced": "626x880",
+   "sha256": "63b05f54b470ba1bc3bb37d7e393c7c0cc86be5fd5bd5c7c676730bf6d4e2948",
+   "thumbnailSha256": "a571e72bff0f239ab8300cda13ee4920308a91383f695e774e1f0d10e8624b6a"
+  },
+  "chouyou": {
+   "generalId": 537,
+   "assetId": 641,
+   "rarity": "LG",
+   "designNo": 228,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.8803, 312.49, 438.55],
+    "scene": [0.8803, 312.49, 438.55]
+   },
+   "replaced": "313x440",
+   "sha256": "d6e4f4bef6690ccb8c80a15821d4938e0e8efaf30a77ab8996ad13e9d3642d62",
+   "thumbnailSha256": "81967c5b57d2f6571c8160ad4032c5aa4f700bd31849203e157e2020fcc2fd76"
+  },
+  "chutetsu": {
+   "generalId": 326,
+   "assetId": 429,
+   "rarity": "SR",
+   "designNo": 40,
+   "image": 1,
+   "nameNo": 1,
+   "sharedScene": 32,
+   "framing": {
+    "figure": [0.8695, 314.67, 439.24],
+    "scene": [0.8495, 324.71, 424.78]
+   },
+   "replaced": "626x880",
+   "sha256": "c779f29c7fde604de63fc6d18ef3faad0e9f0a90338e6c7382da54ef1dfa00de",
+   "thumbnailSha256": "9222088a2d0558415971ebacd122a4f6f76006f714ab4a68d3b1befd655e1163"
+  },
+  "danto": {
+   "generalId": 498,
+   "assetId": 602,
+   "rarity": "LG",
+   "designNo": 217,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.9389, 311.68, 424.58],
+    "scene": [0.939, 311.85, 422.06]
+   },
+   "replaced": "626x880",
+   "sha256": "416db566b17c093ff3bacbae852071cfea0609f35760d8595495e5aee0eb997a",
+   "thumbnailSha256": "8e6a1453392e430e6a0ff6591ce926454d5a60f3821f3909ef1b99b623cd41b6"
+  },
+  "denei": {
+   "generalId": 356,
+   "assetId": 460,
+   "rarity": "LG",
+   "designNo": 31,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.8761, 312.52, 438.03],
+    "scene": [0.8752, 311.35, 436.18]
+   },
+   "replaced": "626x880",
+   "sha256": "418578e0c5d3f64ebfbff8225e83e39d3001ad9d046dddd7c2c4fad7db640406",
+   "thumbnailSha256": "490b4da787f90b872285f8e24a6345c19e0dbabb9b1cd3a37dee8da225d46a9c"
+  },
+  "denrimi": {
+   "generalId": 523,
+   "assetId": 627,
+   "rarity": "LG",
+   "designNo": 219,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.939, 311.63, 424.81],
+    "scene": [0.939, 311.63, 424.81]
+   },
+   "replaced": "626x880",
+   "sha256": "d24e2597c018f16e369336457885e7fd79e64a4fb055fca0f035c68a7e737910",
+   "thumbnailSha256": "637c8f39ec7ed66af551ae057dc3def0b22ef28a9586c865551d0c33dcc9b8bb"
+  },
+  "denyuu": {
+   "generalId": 334,
+   "assetId": 438,
+   "rarity": "LG",
+   "designNo": 39,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.8737, 312.85, 438.74],
+    "scene": [0.8764, 312.2, 438.36]
+   },
+   "replaced": "626x880",
+   "sha256": "9a6e482b73142b4c6a29b04655d272707ce27fcaa9f9aefc4a5877e7ce691211",
+   "thumbnailSha256": "c44ee5c31e105d66cf5d65462b70d423eca1a19b90f31d93a323c9e500cd785a"
+  },
+  "domon": {
+   "generalId": 212,
+   "assetId": 289,
+   "rarity": "SR",
+   "designNo": 150,
+   "image": 1,
+   "nameNo": 1,
+   "sharedScene": 34,
+   "framing": {
+    "figure": [0.8704, 313.56, 439.75],
+    "scene": [0.9, 312.82, 440.78]
+   },
+   "replaced": "313x440",
+   "sha256": "b73757081ad6436395c5a0fbb31dc0d76e4b8d0176dee79e259cab43bb49c646",
+   "thumbnailSha256": "0b85d4ac2daebc4e371bc3b3de364725274df2671cf3df2a4c0fe4fa6195098c"
+  },
+  "douken": {
+   "generalId": 3,
+   "assetId": 3,
+   "rarity": "N",
+   "designNo": 22,
+   "image": 1,
+   "nameNo": 1,
+   "sha256": "83a04dfb6ba8d5b25d89e944b6e15347443361719c02c645e2e2590fb8295ea9",
+   "thumbnailSha256": "2023ab39e6c1e08cf8b7832de7e8f2f29e0269304cd46bfca6b58d597176ce05"
+  },
+  "doukin": {
+   "generalId": 478,
+   "assetId": 582,
+   "rarity": "LG",
+   "designNo": 109,
+   "image": 4,
+   "nameNo": 4,
+   "framing": {
+    "figure": [0.8773, 312.07, 438.57],
+    "scene": [0.8773, 312.07, 438.57]
+   },
+   "replaced": "626x880",
+   "sha256": "0e56702d5eabb7f28af18f7ad1dfc6b6c005697b9ed393114332be412672dc37",
+   "thumbnailSha256": "6d9b11ba495828fe1b6b7e32eb119388e0acb6342302cc010a7f8fc339fea3c6"
+  },
+  "duke_hyou": {
+   "generalId": 124,
+   "assetId": 120,
+   "rarity": "LG",
+   "designNo": 127,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8796, 312.51, 438.59],
+    "scene": [0.8794, 311.33, 436.65]
+   },
+   "replaced": "626x880",
+   "sha256": "a78abc86346086d5e45e12db2f15a641364b71498108485c200832a04ea9f96e",
+   "thumbnailSha256": "4c67a837c5b1885b6f559e025c3860dd18b0d6b5c13ac89ef060aff2d3f7331f"
+  },
+  "duke_sei": {
+   "generalId": 410,
+   "assetId": 514,
+   "rarity": "LG",
+   "designNo": 200,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8762, 312.6, 437.54],
+    "scene": [0.8762, 310.58, 437.32]
+   },
+   "replaced": "626x880",
+   "sha256": "da31bf475d52ca1c5b1c8f9dce0df68fa52c5faf4515435dfe459284ecec6037",
+   "thumbnailSha256": "04e60997e51942b11d638f825d7466eef411fd04e746009b9e330374dd31f7cd"
+  },
+  "ei_sei": {
+   "generalId": 115,
+   "assetId": 111,
+   "rarity": "LG",
+   "designNo": 57,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.88, 312.22, 438.24],
+    "scene": [0.8751, 311.8, 438.02]
+   },
+   "replaced": "626x880",
+   "sha256": "7eba25cfc008c66135fc2b2e42ea0b257f616aaf35901335ed1f4b363ac7f800",
+   "thumbnailSha256": "0d4973c6ed6df7bd961e3d57c30c18b4c78290a2f12ed5a300281fd18a8b02ca"
+  },
+  "eiki": {
+   "generalId": 532,
+   "assetId": 636,
+   "rarity": "LG",
+   "designNo": 227,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.8752, 313.09, 437.93],
+    "scene": [0.8765, 312.87, 438.22]
+   },
+   "replaced": "313x440",
+   "sha256": "6410c2dbe357292c04446f55b04607c172a2e98d72c26c2348a23ff55ba99fc6",
+   "thumbnailSha256": "5f559b9b6280a0a00798bae166c45a2b8567ce36621e3cd5cc4c7c182e3b99e8"
+  },
+  "en": {
+   "generalId": 605,
+   "assetId": 709,
+   "rarity": "LG",
+   "designNo": 69,
+   "image": 4,
+   "nameNo": 4,
+   "framing": {
+    "figure": [0.9166, 316.47, 399.24],
+    "scene": [0.9191, 314.49, 398.97]
+   },
+   "replaced": "313x440",
+   "sha256": "36137868b257d4593cc48e8509f836bc0cc407a51eba7f889f41ad8d25de8ab8",
+   "thumbnailSha256": "1f2f48a4fe1285897a7c1b2ca3cbd4dff131ec739db901a01ddf4c6233da6b18"
+  },
+  "entei": {
+   "generalId": 402,
+   "assetId": 506,
+   "rarity": "LG",
+   "designNo": 51,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.8772, 312.72, 438.61],
+    "scene": [0.8772, 312.72, 438.61]
+   },
+   "replaced": "626x880",
+   "sha256": "09950de4d5fd749d820389d77912f2ab290958be0b0a15abbf5a81eb0fd2bf6b",
+   "thumbnailSha256": "f963d35b9ca2db6773ebf881d31ea2212a776fc230cf762a079f177ede90b52a"
+  },
+  "fuji": {
+   "generalId": 490,
+   "assetId": 594,
+   "rarity": "LG",
+   "designNo": 49,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.9199, 316.83, 399.96],
+    "scene": [0.9186, 314.4, 398.72]
+   },
+   "replaced": "313x440",
+   "sha256": "0624362ede439f91db8616f681a9e4eac12cea635e64b908a8e2a5a4e8381c3e",
+   "thumbnailSha256": "112eb057a97064089fa77016de9c22ccd45366ddca85dc27d8efd35c88f5571f"
+  },
+  "futei": {
+   "generalId": 318,
+   "assetId": 421,
+   "rarity": "LG",
+   "designNo": 164,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.8754, 312.53, 438.44],
+    "scene": [0.8746, 311.18, 437.58]
+   },
+   "replaced": "626x880",
+   "sha256": "989f1aa25d00986aedd2cc0049272c17086d9c1beb368366c01eda8f486f01da",
+   "thumbnailSha256": "f62f657693144a735c38265fca4b8d2d7f825bf4666e254f357187abd2f4a5e6"
+  },
+  "gaimou": {
+   "generalId": 284,
+   "assetId": 387,
+   "rarity": "LG",
+   "designNo": 168,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8795, 312.44, 438.4],
+    "scene": [0.8778, 313.17, 438.43]
+   },
+   "replaced": "626x880",
+   "sha256": "cf65eefd66dbf81c3629ebb5c89418c1d042ff88ccc8c60455748f9603cadaf1",
+   "thumbnailSha256": "10e3d3933c1a6e8b64d88b6bfdc3a266d49fbd3caa097c37adf61b0ac5245728"
+  },
+  "gakuei": {
+   "generalId": 383,
+   "assetId": 487,
+   "rarity": "LG",
+   "designNo": 193,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8764, 311.85, 437.96],
+    "scene": [0.8763, 310.59, 438.41]
+   },
+   "replaced": "626x880",
+   "sha256": "0d2dc044ae502b310cbd5c9d3f7f95e4a8bfade53d805a539e36048a97670cd4",
+   "thumbnailSha256": "d6b8feaf727c2d52cc6703b7ebde63e1bc58856886fbc93baf9d1592791c5756"
+  },
+  "gakujou": {
+   "generalId": 412,
+   "assetId": 516,
+   "rarity": "LG",
+   "designNo": 148,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8783, 312.23, 438.66],
+    "scene": [0.8798, 311.37, 437.7]
+   },
+   "replaced": "626x880",
+   "sha256": "29bc8de4fec60043636c89790e4e18841c0273ee1eebedcebdf9b081f15c6532",
+   "thumbnailSha256": "14de9b6e31097f4cf59d4eb97c14912427278d8d1d64712c6cb667490c158c3d"
+  },
+  "gakuki": {
+   "generalId": 163,
+   "assetId": 236,
+   "rarity": "LG",
+   "designNo": 142,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.879, 312.59, 438.5],
+    "scene": [0.876, 312.27, 438.93]
+   },
+   "replaced": "626x880",
+   "sha256": "1eedbd501ca18c22c142053c10986b8b65558d20c8fe833f8c3283e47a587c91",
+   "thumbnailSha256": "d8ed6b401a9c6a8be4de85954750ff30dbed6259fb386e8df5e8fc5e6d34bcdd"
+  },
+  "gakurai": {
+   "generalId": 354,
+   "assetId": 458,
+   "rarity": "LG",
+   "designNo": 43,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8773, 312.96, 437.98],
+    "scene": [0.8738, 313.45, 438.53]
+   },
+   "replaced": "626x880",
+   "sha256": "b8425c1d4cc6278ac7041f8d479ab05923a799c3db4d212060b0e7abdd8dd4bf",
+   "thumbnailSha256": "8a52863f045364d72b96e584b4a15b490b0fa1f547e558b5a4b0888219da26b7"
+  },
+  "garo": {
+   "generalId": 424,
+   "assetId": 528,
+   "rarity": "LG",
+   "designNo": 42,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8772, 312.02, 438.9],
+    "scene": [0.8768, 311.69, 437.8]
+   },
+   "replaced": "626x880",
+   "sha256": "c8023df114cb18cbc8965b1f9950cf9a1c5c8788bc6a18040bf0c4f7c3b369c6",
+   "thumbnailSha256": "0c820415bcdf6595083d0b8ffec3549c68202abd7ae60d72e3a4956baf368a98"
+  },
+  "gekishin": {
+   "generalId": 158,
+   "assetId": 231,
+   "rarity": "LG",
+   "designNo": 136,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8754, 312.87, 438.77],
+    "scene": [0.8754, 312.87, 438.77]
+   },
+   "replaced": "626x880",
+   "sha256": "c7bb4415ac97cabdac1781dc88ebcb18229066085c1e9368d3fa9f7e1ce1893e",
+   "thumbnailSha256": "fa83b6d193bd25bbb6d9397f7c38f94399d83ef13c5d367f4be7af7fcf41ace5"
+  },
+  "genpo": {
+   "generalId": 358,
+   "assetId": 462,
+   "rarity": "LG",
+   "designNo": 9,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.8804, 312.09, 439.07],
+    "scene": [0.8765, 311.23, 437.39]
+   },
+   "replaced": "626x880",
+   "sha256": "de940f77831483f2c0315d9f052785c17b1d563ce2f5cb0bc2623c8db3b896a4",
+   "thumbnailSha256": "b80302d93ffef3b8839911fdc0207deb882277bee60905434028a3caaf456d4b"
+  },
+  "gii": {
+   "generalId": 13,
+   "assetId": 13,
+   "rarity": "N",
+   "designNo": 62,
+   "image": 1,
+   "nameNo": 1,
+   "sha256": "a4b38b4acb051d299a8e41af8abebc2183bed8d24b042f5bc39d127bad1d714b",
+   "thumbnailSha256": "f18d61ade031ac145e6298397ffe4bd4636a9fccb6a37fbd19130f59bec7bdbe"
+  },
+  "gika": {
+   "generalId": 355,
+   "assetId": 459,
+   "rarity": "LG",
+   "designNo": 110,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.8765, 312.75, 438.34],
+    "scene": [0.8741, 312.33, 438.07]
+   },
+   "replaced": "626x880",
+   "sha256": "0f995afa028738b01c8844a03ae5ffbb116c48e29917ba105f3830e2aea1c8e7",
+   "thumbnailSha256": "12bf7e9c5054b23a4f4eee86c8f76b341af742b5bc515973bc9bc2e90ef8ad9a"
+  },
+  "gohoumei": {
+   "generalId": 292,
+   "assetId": 395,
+   "rarity": "LG",
+   "designNo": 157,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8776, 312.33, 438.33],
+    "scene": [0.8776, 312.33, 438.33]
+   },
+   "replaced": "626x880",
+   "sha256": "47827d814e92ccdb7d9af6139ae7ba88526e9fc040434a831a079c50cbd8dbd9",
+   "thumbnailSha256": "5f3703bdcd849f785c28bc4a4969d02882d5b24fb9fb0c7f13bea4119c701ed9"
+  },
+  "gokei": {
+   "generalId": 118,
+   "assetId": 114,
+   "rarity": "LG",
+   "designNo": 128,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8768, 312.21, 438.42],
+    "scene": [0.8792, 311.58, 437.5]
+   },
+   "replaced": "626x880",
+   "sha256": "fd50c40a7ed7c9648dbcb2b8bc312ca13a8117219a7166a1e914cdb8ce3b5271",
+   "thumbnailSha256": "237e240afcf4fb09dced1c07e71cdc7adb5d4f68a6d4581a3316b2c4be8f1c82"
+  },
+  "gotan": {
+   "generalId": 11,
+   "assetId": 11,
+   "rarity": "R",
+   "designNo": 56,
+   "image": 1,
+   "nameNo": 1,
+   "sha256": "b3bdf5f59447f7e6a4c6b6ae4dd768eea0278bd37bac926aa10e6388a7dad7b6",
+   "thumbnailSha256": "9b8825a579ee1a5dec9224a4a3cec44bbd6c14efa8a3129deec55c4efa35c31f"
+  },
+  "goumasho": {
+   "generalId": 586,
+   "assetId": 690,
+   "rarity": "LG",
+   "designNo": 180,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.939, 312.46, 424.57],
+    "scene": [0.938, 310.3, 424.1]
+   },
+   "replaced": "626x880",
+   "sha256": "cec9b811973ea48479cd000635db849773958c0ecb4785875f9b58966d5ee49b",
+   "thumbnailSha256": "6654c69729cb342ab30f71a45712ba806586552856cbf86efefe4c0746401ed4"
+  },
+  "goutoku": {
+   "generalId": 521,
+   "assetId": 625,
+   "rarity": "LG",
+   "designNo": 215,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.8752, 312.13, 437.72],
+    "scene": [0.8752, 312.13, 437.72]
+   },
+   "replaced": "426x600",
+   "sha256": "ee27d2434b25aeb76e9a7cc0e73481bb0918af0e998455b4695efb551a95d1e7",
+   "thumbnailSha256": "faf7ae4f067e1cb63bfe338e27da1bf2d2d378f27b0b02c51ed2362b2f26ab23"
+  },
+  "hairou": {
+   "generalId": 420,
+   "assetId": 524,
+   "rarity": "LG",
+   "designNo": 26,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.8774, 312.11, 438.06],
+    "scene": [0.8774, 312.66, 438.33]
+   },
+   "replaced": "626x880",
+   "sha256": "97ce49da683d846bdc2c500db5f9332dc53cfcf45c40a8a57e2c310772e73960",
+   "thumbnailSha256": "3f4f2493fdcd66fe9efcb045d832fdb6244ce33b21b11f17206abedcb49c2acc"
+  },
+  "hakuki": {
+   "generalId": 159,
+   "assetId": 232,
+   "rarity": "LG",
+   "designNo": 138,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8798, 312.34, 438.43],
+    "scene": [0.8798, 312.34, 438.43]
+   },
+   "replaced": "626x880",
+   "sha256": "67c4715d7def56b4758b92f1d2b5e4cd6a4c69b1e1702fd4140f6a70bf82e64b",
+   "thumbnailSha256": "976e47422bb130fe8987a917a9541e0964a255b1fefa185aed6a3af2dc71c582"
+  },
+  "hakukisei": {
+   "generalId": 21,
+   "assetId": 21,
+   "rarity": "N",
+   "designNo": 65,
+   "image": 1,
+   "nameNo": 1,
+   "sha256": "7439a2ec4e64c007e692a1adddd29d868ba9545a350a706478a8574b107ba6ee",
+   "thumbnailSha256": "4887fc288a315236ca5ad8a04f45f20763d1af68890e6c68a98f4fb58491e91a"
+  },
+  "hakurei": {
+   "generalId": 333,
+   "assetId": 437,
+   "rarity": "LG",
+   "designNo": 162,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.8771, 312.72, 438.61],
+    "scene": [0.8736, 313.25, 439.01]
+   },
+   "replaced": "626x880",
+   "sha256": "c6631a54897151087e3d5d39235de21064076498d01c06add2c8f55e3b9208a7",
+   "thumbnailSha256": "6f4e6c959fcbd3e890cef7a0a22caf1ce5582cae28ac3fbf554ccb996f0dc492"
+  },
+  "hakusui": {
+   "generalId": 304,
+   "assetId": 407,
+   "rarity": "LG",
+   "designNo": 185,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8775, 313.09, 438.33],
+    "scene": [0.8775, 313.09, 438.33]
+   },
+   "replaced": "626x880",
+   "sha256": "8e2a6d16493244751e0c9edb2910cae9f4e2d152c105acc1045cf777c7a9d83f",
+   "thumbnailSha256": "d18815abe712b59817dc945fe61592e6fa1781b1706c50b69bfdf5575770d1bb"
+  },
+  "hamui": {
+   "generalId": 473,
+   "assetId": 577,
+   "rarity": "LG",
+   "designNo": 211,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8784, 312.75, 437.91],
+    "scene": [0.8763, 311.62, 437.28]
+   },
+   "replaced": "626x880",
+   "sha256": "3b4260b1c1eebeeead1d38e981768c2738e4c1679e43dca98830319d0b74819c",
+   "thumbnailSha256": "c406303a91d568cc2ee2582bbd06f382ac293d0ac815d8cc414455caf6eb1461"
+  },
+  "hanoki": {
+   "generalId": 336,
+   "assetId": 440,
+   "rarity": "LG",
+   "designNo": 182,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.877, 312.56, 438.93],
+    "scene": [0.8766, 311.89, 437.31]
+   },
+   "replaced": "626x880",
+   "sha256": "b19196ca75bcf6a1a78241aebc37893a55776f919ed97b4768b8426304103287",
+   "thumbnailSha256": "996c1fc7056f7045128cb1d13c948a2b4e98ab7f1219fed29310c1984b510239"
+  },
+  "hanroki": {
+   "generalId": 351,
+   "assetId": 455,
+   "rarity": "LG",
+   "designNo": 181,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.877, 312.44, 438.97],
+    "scene": [0.8771, 311.74, 437.38]
+   },
+   "replaced": "626x880",
+   "sha256": "16af14f4a80aaa529c63ae7f47b9f350b432f4ad3dd2aff9a0797a13f98a9071",
+   "thumbnailSha256": "3de8e21b4bfa823593d0f341f9ba9b870a84d96f91b03d96e2527514f0864046"
+  },
+  "heirai": {
+   "generalId": 555,
+   "assetId": 659,
+   "rarity": "UR",
+   "designNo": 83,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8603, 314.52, 423.22],
+    "scene": [0.8604, 313.19, 423.79]
+   },
+   "replaced": "213x300",
+   "sha256": "c9e14c90a3472c9cd1a7f40283cc9446ea2a47af73ebf607a173afaf8cb829c8",
+   "thumbnailSha256": "6b98415d85c9f3287d62bf354001427cc35d9e3cf6fea490d31ef36951805b54"
+  },
+  "heki": {
+   "generalId": 288,
+   "assetId": 391,
+   "rarity": "LG",
+   "designNo": 4,
+   "image": 4,
+   "nameNo": 4,
+   "framing": {
+    "figure": [0.8798, 312.49, 438.76],
+    "scene": [0.8788, 311.62, 438.22]
+   },
+   "replaced": "626x880",
+   "sha256": "57281935a9e099656d9b15f88ca8a11d895f22582115187656cfda4186ffcc8b",
+   "thumbnailSha256": "0eabf3f5bc756ecad4d14009c7d84ef4f2eb36e655f5199ff339d12ef539b8ee"
+  },
+  "hokaku": {
+   "generalId": 471,
+   "assetId": 575,
+   "rarity": "LG",
+   "designNo": 210,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.9387, 312.58, 423.65],
+    "scene": [0.9382, 310.08, 423.2]
+   },
+   "replaced": "626x880",
+   "sha256": "dcc163c7e0176e45884f0fda7f6788bd8f077625b59f3ce6611b27f0e33f635b",
+   "thumbnailSha256": "ae08490a066fb8782b0668ca5de0237c78528cd659cee1a7183c5aa1f62c5f4b"
+  },
+  "hoki": {
+   "generalId": 411,
+   "assetId": 515,
+   "rarity": "LG",
+   "designNo": 10,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.8772, 312.12, 439.26],
+    "scene": [0.8767, 310.48, 437.05]
+   },
+   "replaced": "626x880",
+   "sha256": "cb7a6ae78e86838e1f45e327ab07ca4f1a76591603cc38b606c467057414e9cb",
+   "thumbnailSha256": "3f51b5da0499107ef445152e1bc6a6b47c981d4d41026d63f7611f6d64a20ea8"
+  },
+  "houken": {
+   "generalId": 128,
+   "assetId": 124,
+   "rarity": "LG",
+   "designNo": 8,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8792, 312.22, 438.29],
+    "scene": [0.8792, 312.22, 438.29]
+   },
+   "replaced": "626x880",
+   "sha256": "48963533c94901508f644179412b1b311a82862961f20533b66a767fda59f0b8",
+   "thumbnailSha256": "217708bbfbf66c3a0460d2fd7b2203998d91373a0d01a269f2a8b3d37cacf2c6"
+  },
+  "hyou": {
+   "generalId": 70,
+   "assetId": 70,
+   "rarity": "SR",
+   "designNo": 125,
+   "image": 1,
+   "nameNo": 2,
+   "sharedScene": 35,
+   "sha256": "8a44ab3826060b4aaaee1cf1e5b2f1385e72a179776aab4994d6aa2ec1f68ae4",
+   "thumbnailSha256": "7993da2291bf0a813db89d5eb6c25620727618f47957b2b4d3ccb35b4596d5c1"
+  },
+  "hyouki": {
+   "generalId": 419,
+   "assetId": 523,
+   "rarity": "LG",
+   "designNo": 23,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.8782, 312.3, 438.22],
+    "scene": [0.8782, 311.24, 438.13]
+   },
+   "replaced": "626x880",
+   "sha256": "4f3edf4c7ccc319295d1c5cf2e1eec0c029c40f0ac8cc579dc8289d18114ffad",
+   "thumbnailSha256": "adb0827215087edde69760a8f173fa6a684399ebcc1959176a0c25d007119c8b"
+  },
+  "hyoushiga": {
+   "generalId": 302,
+   "assetId": 405,
+   "rarity": "LG",
+   "designNo": 175,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8773, 312.34, 438.43],
+    "scene": [0.8759, 312.83, 437.52]
+   },
+   "replaced": "626x880",
+   "sha256": "b5abc5dbefb2cdc57dc9cba7fc18d8ceab427b84f4d27251e7fc4aca5532c594",
+   "thumbnailSha256": "4fd84097319ea2f977146e95b898fd54458d6da07dc24f102e47124f8658ebaf"
+  },
+  "jinou": {
+   "generalId": 588,
+   "assetId": 692,
+   "rarity": "LG",
+   "designNo": 178,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.9391, 311.83, 424.1],
+    "scene": [0.9389, 310.4, 423.39]
+   },
+   "replaced": "626x880",
+   "sha256": "eb40b817d298e9cc076c7801aac7a59b92cffa7dd2752e0107755f482f2247ba",
+   "thumbnailSha256": "9d4b665bf160beef017987aeea20bf7a87af5521467fdc47f70bae3468af0ac3"
+  },
+  "jiou": {
+   "generalId": 1,
+   "assetId": 1,
+   "rarity": "R",
+   "designNo": 20,
+   "image": 1,
+   "nameNo": 1,
+   "sha256": "67b06874d819278ae87a66633e5f12ecd8676406ae6ead6f8c0ce8693be5df1d",
+   "thumbnailSha256": "8e3990a139d6789a9e759c2b83b2568a37b5e71000745fac748072f0cb7716a3"
+  },
+  "jokan": {
+   "generalId": 12,
+   "assetId": 12,
+   "rarity": "R",
+   "designNo": 58,
+   "image": 1,
+   "nameNo": 1,
+   "sha256": "00f4e29717952db2f13ce84df986734b1204f19e609b846f49acf244b445bd59",
+   "thumbnailSha256": "2f20712b99b02de6e436459e53c87c9888fffedd4645d2d66d044bd3a1054e42"
+  },
+  "junso": {
+   "generalId": 298,
+   "assetId": 401,
+   "rarity": "LG",
+   "designNo": 172,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8784, 312.94, 438.5],
+    "scene": [0.878, 311.57, 437.71]
+   },
+   "replaced": "626x880",
+   "sha256": "b12eb871e5d60175f2dff2361d3f477a3e0fc1c0e542d2c0557c0270a88ac360",
+   "thumbnailSha256": "b84ee07d37fe674d944868389666de9b892a27572d91c9770e40af32a72cbef0"
+  },
+  "ka": {
+   "generalId": 500,
+   "assetId": 604,
+   "rarity": "LG",
+   "designNo": 218,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.9388, 312.68, 422.83],
+    "scene": [0.9387, 311.23, 422.53]
+   },
+   "replaced": "626x880",
+   "sha256": "c351f52a1722c00b64b7c1f2e361d884c9ef360d0ed064c5994a513ce0f11855",
+   "thumbnailSha256": "b41d512b80584071659f2233f5ca24aadaec42a5de2277ceeb722c41afd18801"
+  },
+  "kaen": {
+   "generalId": 371,
+   "assetId": 475,
+   "rarity": "LG",
+   "designNo": 167,
+   "image": 3,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.942, 311.89, 424.06],
+    "scene": [0.942, 311.89, 424.06]
+   },
+   "replaced": "626x880",
+   "sha256": "5e28622e85783b3878219f7ce232f7d679b9954148d5f68a78e0ec61a54a62ce",
+   "thumbnailSha256": "c14f714a0b26c642dbe491cdb5e56013ca91ac49367e2da8f5ee0a617e4466ca"
+  },
+  "kaine": {
+   "generalId": 319,
+   "assetId": 136,
+   "rarity": "LG",
+   "designNo": 115,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.8753, 312.91, 438.43],
+    "scene": [0.8757, 311.52, 436.74]
+   },
+   "replaced": "626x880",
+   "sha256": "d728bc647d53b069791d01549a0ae7a433200e1a720d1b2032455f10dc74f5fa",
+   "thumbnailSha256": "0ad49708f098a3845f044ee3a9e345a37d15d8b854c65d21bac2ff7718903ef3"
+  },
+  "kaioku": {
+   "generalId": 342,
+   "assetId": 446,
+   "rarity": "LG",
+   "designNo": 121,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8805, 312.13, 438.16],
+    "scene": [0.8805, 312.13, 438.16]
+   },
+   "replaced": "626x880",
+   "sha256": "acaddfde95633b555c19c27df1d22abd30581613c5ec9b5cf85064b3c6558c5b",
+   "thumbnailSha256": "48941db53f223c425de87c2f2684e70551795b5fce1e57a6882b2b15b010045b"
+  },
+  "kaishibou": {
+   "generalId": 359,
+   "assetId": 463,
+   "rarity": "LG",
+   "designNo": 135,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.8792, 312.43, 438.36],
+    "scene": [0.8792, 312.43, 438.36]
+   },
+   "replaced": "626x880",
+   "sha256": "9aca60416f928cde97e9acee2f82d95cdc29ef3b98a0aba8b4d153af4c4ad4e0",
+   "thumbnailSha256": "9ea5d0cf0b63d5508110f78ef85d40965f6ad4a6bf2ab7b5b713dc1ddb7b00f8"
+  },
+  "kakubi": {
+   "generalId": 417,
+   "assetId": 521,
+   "rarity": "LG",
+   "designNo": 120,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.8762, 311.61, 437.16],
+    "scene": [0.8762, 311.61, 437.16]
+   },
+   "replaced": "626x880",
+   "sha256": "ae1d0027ece055f55b384bb3e1d6c242771b4f8d7b16871ac37387c326c609f7",
+   "thumbnailSha256": "f9e57350bd90aba8080af0f71b0d19b2e3d7bfd93ecf910ef596dc6c0cb57277"
+  },
+  "kakukai": {
+   "generalId": 493,
+   "assetId": 597,
+   "rarity": "LG",
+   "designNo": 53,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.9393, 312.8, 424.62],
+    "scene": [0.9357, 312.03, 424.41]
+   },
+   "replaced": "626x880",
+   "sha256": "8c0aed57063424c1d9834eac97a5b1d92996bc6e53f4c1afa3be73f587cedfbc",
+   "thumbnailSha256": "0441f24cc5a54ba0d893d01395548e122744bf497ac6b7fda33e35b1e242f510"
+  },
+  "kakuun": {
+   "generalId": 437,
+   "assetId": 541,
+   "rarity": "LG",
+   "designNo": 204,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.878, 313.13, 438.82],
+    "scene": [0.8767, 311.82, 436.61]
+   },
+   "replaced": "626x880",
+   "sha256": "1b76771cf04861198edb7eeb44c2c34ce23fcca96cadcabe61bd6dd435917fae",
+   "thumbnailSha256": "eeff9229e0c596e06cff2a16079974fc7e6149c01c7f8e5823668bca682acff9"
+  },
+  "kanjou": {
+   "generalId": 296,
+   "assetId": 399,
+   "rarity": "LG",
+   "designNo": 77,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8779, 312.9, 437.84],
+    "scene": [0.8761, 311.95, 435.64]
+   },
+   "replaced": "626x880",
+   "sha256": "9f415ef4fb67584a8d5a81633af91c7e35cc991956487e2c86093e4c2517eb8d",
+   "thumbnailSha256": "8532d03a231cc7d6919e4edcf5acefe5ea0b45c21d07bc16494c6688cf89709c"
+  },
+  "kanki": {
+   "generalId": 131,
+   "assetId": 127,
+   "rarity": "LG",
+   "designNo": 3,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8799, 312.5, 438.41],
+    "scene": [0.8798, 311.81, 437.16]
+   },
+   "replaced": "626x880",
+   "sha256": "27c815c9e6ec5aa247db49b98a0ac41f28e96d76a3536755c45d35ecd5b2206a",
+   "thumbnailSha256": "b4207a213ed73793c7f2fe1eea1a877760d24a56cb2a353993a5c8fb5f1700a2"
+  },
+  "kanmei": {
+   "generalId": 307,
+   "assetId": 410,
+   "rarity": "LG",
+   "designNo": 155,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8798, 312.48, 438.46],
+    "scene": [0.8798, 312.48, 438.46]
+   },
+   "replaced": "626x880",
+   "sha256": "a40900a83e4085bd075f1f9a642ef78c98d5886427725589a0439c2a6f72e9df",
+   "thumbnailSha256": "8d471121f7e010978734379798ce7774568bbeb1699a9978ff6de6fb7a6542fd"
+  },
+  "kanou": {
+   "generalId": 477,
+   "assetId": 581,
+   "rarity": "LG",
+   "designNo": 108,
+   "image": 4,
+   "nameNo": 4,
+   "framing": {
+    "figure": [0.8771, 312.24, 438.78],
+    "scene": [0.8738, 312.6, 438.93]
+   },
+   "replaced": "626x880",
+   "sha256": "c5ed769151dffd19d1846f99ba39bc95db0b15aca2cb859d4a4c33d6c262461a",
+   "thumbnailSha256": "475db14cc3e00495f4826b8b14aff605bd9bb848b0963275d7efd0b600475be1"
+  },
+  "kanto": {
+   "generalId": 552,
+   "assetId": 656,
+   "rarity": "UR",
+   "designNo": 78,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8604, 314.67, 422.55],
+    "scene": [0.8594, 312.18, 421.52]
+   },
+   "replaced": "213x300",
+   "sha256": "503a4d26bcc97033e5d441fb818e4cd557e020197b4178beb7604eb48c1e6e3f",
+   "thumbnailSha256": "a5511d18958a7c3796e27b28be9ead5e6fab0305f2444c82681915a101d49754"
+  },
+  "karin": {
+   "generalId": 589,
+   "assetId": 693,
+   "rarity": "LG",
+   "designNo": 154,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.9386, 311.79, 423.52],
+    "scene": [0.9389, 310.48, 423.37]
+   },
+   "replaced": "626x880",
+   "sha256": "812f673d2598127827478bbec00bf6c947fcef040f09b979b56bbae10f0a4e12",
+   "thumbnailSha256": "b62dbe4a88a4b69ef8f9039e9a93fdb86c869f9858c286ee8a78ad9370c3bc0d"
+  },
+  "karyoten": {
+   "generalId": 122,
+   "assetId": 118,
+   "rarity": "LG",
+   "designNo": 16,
+   "image": 3,
+   "nameNo": 4,
+   "framing": {
+    "figure": [0.8781, 311.55, 438.35],
+    "scene": [0.8763, 312.21, 436.92]
+   },
+   "replaced": "626x880",
+   "sha256": "fcc8e4b643d7e83e1d17a40f592c0bed2df8b080d6eccabaceda009af795d419",
+   "thumbnailSha256": "514e03a07b9d3c075874bd8c76ad18d18fa2905cdab0816181e647fe54376f1c"
+  },
+  "katari": {
+   "generalId": 511,
+   "assetId": 615,
+   "rarity": "LG",
+   "designNo": 220,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.9384, 311.85, 424.46],
+    "scene": [0.9384, 311.85, 424.46]
+   },
+   "replaced": "626x880",
+   "sha256": "4de706d9c6894aac83c1c66b9a7fa049e4aac987aad1d2dde60d7535cc8b2867",
+   "thumbnailSha256": "d9d91da6895475650ff6e81211788c2cf4ea8da81b7d0982bd600be76c83df95"
+  },
+  "kei": {
+   "generalId": 23,
+   "assetId": 23,
+   "rarity": "N",
+   "designNo": 47,
+   "image": 1,
+   "nameNo": 1,
+   "sha256": "19197cf0bda71003452c6d8cb649035ec5061774e3dba29542ba53e97b8572f5",
+   "thumbnailSha256": "220ef13fa19d1cf5e71e918f78b398434ea78fc527cf5ce3c508729488c21b34"
+  },
+  "keibin": {
+   "generalId": 327,
+   "assetId": 431,
+   "rarity": "LG",
+   "designNo": 149,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8784, 312.88, 439.13],
+    "scene": [0.8778, 312.75, 437.16]
+   },
+   "replaced": "626x880",
+   "sha256": "0ef88dcc46d7aaaa61bd6e4bfcb3518702f727c4f5b08b97dc636ba32113f6c5",
+   "thumbnailSha256": "eeaddaf7f68fff7d2c8d559dea2f48a103cf41ed9c80488ecd0cea749114365d"
+  },
+  "keisha": {
+   "generalId": 313,
+   "assetId": 416,
+   "rarity": "LG",
+   "designNo": 158,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8794, 312.6, 438.52],
+    "scene": [0.8777, 311.57, 439.13]
+   },
+   "replaced": "626x880",
+   "sha256": "0bcc6836617231ddcb2af4235981431578e8fd130a8706a4a35d6d5993bcf7f0",
+   "thumbnailSha256": "a7e98ef02685efd29acd71b207bce05e67810c9bfee5b02b6e620cc9a9a11d3a"
+  },
+  "kesshi": {
+   "generalId": 10,
+   "assetId": 10,
+   "rarity": "N",
+   "designNo": 52,
+   "image": 1,
+   "nameNo": 1,
+   "sha256": "f05b852a98803e6e4c58b708b59de22bb6d84fada947a16dd7dbe16196650ceb",
+   "thumbnailSha256": "0d97b42d3d2c49633ef89600602a41ff9976e03d878542cf4f65c6d05dbfa8dc"
+  },
+  "kinmou": {
+   "generalId": 386,
+   "assetId": 490,
+   "rarity": "LG",
+   "designNo": 194,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8774, 312.18, 437.95],
+    "scene": [0.8771, 312.53, 436.49]
+   },
+   "replaced": "626x880",
+   "sha256": "8d9fbe3ef7fd1ef557a8cf71e0620c53cfd6e206bb8cda6b4fe2808d0c4c8cd7",
+   "thumbnailSha256": "5b0551d89ddd01176f3f4eb300fcd40b553626d8ccd8647d00bf27a281c19ca3"
+  },
+  "kishou": {
+   "generalId": 400,
+   "assetId": 504,
+   "rarity": "LG",
+   "designNo": 197,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8796, 312.65, 438.54],
+    "scene": [0.8796, 312.76, 438.86]
+   },
+   "replaced": "626x880",
+   "sha256": "3b25cb3c198608d699a49ded250da0a9dd512c39904f7024d7dd5133577b9475",
+   "thumbnailSha256": "bd75037fc219e2b10f9c33c3c6ab8f42bf8a63aad92201088d7b10db12d761dd"
+  },
+  "kisui": {
+   "generalId": 370,
+   "assetId": 474,
+   "rarity": "LG",
+   "designNo": 186,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8793, 312.37, 438.26],
+    "scene": [0.8795, 310.7, 437.3]
+   },
+   "replaced": "626x880",
+   "sha256": "09748f0b90b348929bcf766aff66f6b7908768375a79aecb0277f008154fe212",
+   "thumbnailSha256": "85a57e540417ba86c9bcedbe14472fc73eb02bd60bd780f4fbcf7724387e407f"
+  },
+  "kitari": {
+   "generalId": 482,
+   "assetId": 586,
+   "rarity": "LG",
+   "designNo": 213,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.9415, 312.27, 423.81],
+    "scene": [0.9412, 311.65, 424.33]
+   },
+   "replaced": "626x880",
+   "sha256": "0a8c693f61d7159a5fde41e86e1d7a42a3814738c3a9a92e41d9476aa7bd844b",
+   "thumbnailSha256": "27c16749c8590bd9ba69323b10b2a14aad08256ea221d13f94dba697fa7f7b16"
+  },
+  "kokuou": {
+   "generalId": 372,
+   "assetId": 476,
+   "rarity": "LG",
+   "designNo": 103,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.8769, 311.9, 438.98],
+    "scene": [0.8769, 312.08, 437.33]
+   },
+   "replaced": "626x880",
+   "sha256": "eb9fd221e57c92512d4ef5d306d2f3780f7a7618652dd968d034854699e2c416",
+   "thumbnailSha256": "e1843259a92b392fa81efd6516032c7525eeb77f08831fa3e2c6189f9a325548"
+  },
+  "koreki": {
+   "generalId": 563,
+   "assetId": 667,
+   "rarity": "UR",
+   "designNo": 233,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8764, 312.93, 430.09],
+    "scene": [0.873, 312.9, 428.81]
+   },
+   "replaced": "313x440",
+   "sha256": "c4006abdf0d39cee6a7a71a897d3bdbe760d6ae7910e6e95688349662aaec201",
+   "thumbnailSha256": "a25c3f212112f8ea42f159a902d1114097bfa2d6b85c798192ec453c6c59e525"
+  },
+  "koshou": {
+   "generalId": 161,
+   "assetId": 234,
+   "rarity": "LG",
+   "designNo": 140,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8785, 312.31, 437.43],
+    "scene": [0.8798, 311.68, 437.81]
+   },
+   "replaced": "626x880",
+   "sha256": "03d5aac97c2eee3602f416cc870b6aec8b606c0bbbfc6d4275c778237e9a93bf",
+   "thumbnailSha256": "f26c0082e7ccbb7e4c98e25e7bfedec6b51cc0bb65d405454e0338aae6416c6a"
+  },
+  "koshuu": {
+   "generalId": 560,
+   "assetId": 664,
+   "rarity": "UR",
+   "designNo": 232,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8764, 312.59, 430.33],
+    "scene": [0.8731, 312.98, 430.15]
+   },
+   "replaced": "313x440",
+   "sha256": "bb09f2ad86b86a8a6bf0482cd305eb753d72baac078208b9e7909cf8d1cb131e",
+   "thumbnailSha256": "2321a43a03f5b70264d3dedcba0727d729218cbf903f23a4f382b5dea9db0099"
+  },
+  "kou": {
+   "generalId": 338,
+   "assetId": 442,
+   "rarity": "LG",
+   "designNo": 17,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8771, 312.81, 438.88],
+    "scene": [0.8766, 314.73, 436.3]
+   },
+   "replaced": "626x880",
+   "sha256": "cf4570b65407ae8784b25fdddbf3fc52b51935562e9934cfcc552d20ee6f1c51",
+   "thumbnailSha256": "54b62aba53d4685a0fc5719be70e426acafd2014c3ced8aee9f36215efaa7c0d"
+  },
+  "kou2": {
+   "generalId": 18,
+   "assetId": 18,
+   "rarity": "N",
+   "designNo": 46,
+   "image": 1,
+   "nameNo": 1,
+   "sha256": "95bb9a14e5c6a1a4d22b452c318b794374434595adb191bf7466a7530e2eb803",
+   "thumbnailSha256": "c856ec5c721de8622446aa47ac82facd9ee963340fea6bee61723c7bb9e770ee"
+  },
+  "koujyun": {
+   "generalId": 540,
+   "assetId": 644,
+   "rarity": "LG",
+   "designNo": 229,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.8795, 312.21, 438.15],
+    "scene": [0.8795, 312.21, 438.15]
+   },
+   "replaced": "313x440",
+   "sha256": "ce9b5f7ccd376ee94f0eb2a66a4a69fdeeed555a08c8aa8f24af6baf8d10f3c5",
+   "thumbnailSha256": "599ca33156e6fc3f7024c8d5c02e9946980bb4a7f2a3806885864641b755a801"
+  },
+  "kouretsu": {
+   "generalId": 344,
+   "assetId": 448,
+   "rarity": "LG",
+   "designNo": 184,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8782, 312.85, 438.63],
+    "scene": [0.8789, 311.41, 438.61]
+   },
+   "replaced": "626x880",
+   "sha256": "eecd195ef580cbf6617ea6ee80af95c777aab577884b432fbca4a94f18c5e8d6",
+   "thumbnailSha256": "b9452f9d022640b165c15b952341c388eb37dc3d6db6c876d6dbe1479621efab"
+  },
+  "kourigen": {
+   "generalId": 414,
+   "assetId": 518,
+   "rarity": "LG",
+   "designNo": 64,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.8773, 312.87, 437.98],
+    "scene": [0.8736, 312.17, 436.51]
+   },
+   "replaced": "626x880",
+   "sha256": "cb64d60ba4ff8ac0a097831de675d10566bb9ccdd00de7a23083a8b2283ac86f",
+   "thumbnailSha256": "34de8de90ae0fcb9c60edc5460137c81f0c92b3a3ee8d277287837521bf78272"
+  },
+  "kousonryu": {
+   "generalId": 422,
+   "assetId": 526,
+   "rarity": "LG",
+   "designNo": 116,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.8776, 312.85, 438.03],
+    "scene": [0.8773, 310.93, 437.27]
+   },
+   "replaced": "626x880",
+   "sha256": "cf1613550536e1799432cb3f166502b75008350c9e8f0a6840a721ec19a74281",
+   "thumbnailSha256": "650776bc054f6eed8d58993839388cf7fe0eb572daa33f61f7c1040ab1fbbc8b"
+  },
+  "kouyoku": {
+   "generalId": 332,
+   "assetId": 436,
+   "rarity": "LG",
+   "designNo": 161,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.8737, 312.37, 437.13],
+    "scene": [0.8765, 312.65, 437.2]
+   },
+   "replaced": "626x880",
+   "sha256": "349024555b26911925cd41dce6e6480deb925465afa48c82ba514a3747aa98af",
+   "thumbnailSha256": "16e270056877d71c463ac66e4ba4baf63222821dc75a1c84995ba4a316a4b08c"
+  },
+  "kuzen": {
+   "generalId": 269,
+   "assetId": 373,
+   "rarity": "UR",
+   "designNo": 144,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8771, 312.31, 437.86],
+    "scene": [0.8771, 312.31, 437.86]
+   },
+   "replaced": "626x880",
+   "sha256": "1a6a1a6f9dac8a32721573f7aa7cfb84ce19b5b5337444d3c8af4f577302be98",
+   "thumbnailSha256": "80197c41e00c3e41d099e923a0045d7c44959b0cc6ad9f70dceb007446c97c55"
+  },
+  "kyomei": {
+   "generalId": 380,
+   "assetId": 484,
+   "rarity": "LG",
+   "designNo": 99,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.8771, 312.59, 438.86],
+    "scene": [0.8769, 311.74, 437.17]
+   },
+   "replaced": "626x880",
+   "sha256": "bbd137da1257376d72b4e361ce5e5a85e9e55e360986e68bf604fb938506eb48",
+   "thumbnailSha256": "a0b82d736ac052c632cbdcdfb76dd2177b3f5265877e45bfaaf964e22fe3fafc"
+  },
+  "kyou": {
+   "generalId": 127,
+   "assetId": 123,
+   "rarity": "LG",
+   "designNo": 112,
+   "image": 2,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.8796, 312.21, 438.44],
+    "scene": [0.8793, 312.73, 439.04]
+   },
+   "replaced": "626x880",
+   "sha256": "3a3583c4ca63d32ec577eac089c779f606247da8eecf3457d115841c4ee5bf54",
+   "thumbnailSha256": "efa3df87dc9206452ab10152990ec9e1ec9285b539c7c8d3337545c31b7790b3"
+  },
+  "kyoubou": {
+   "generalId": 525,
+   "assetId": 629,
+   "rarity": "LG",
+   "designNo": 222,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.942, 313.67, 423.43],
+    "scene": [0.9413, 310.74, 421.57]
+   },
+   "replaced": "626x880",
+   "sha256": "48313675db139e6483b32898ff8d72b8d762a58f194acc50d3ac1b22d924201a",
+   "thumbnailSha256": "e1e123eb3f4a872aec53974d7b04bbaa3c46d0007da805a248606e5891c05765"
+  },
+  "kyouen": {
+   "generalId": 278,
+   "assetId": 381,
+   "rarity": "LG",
+   "designNo": 134,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.8797, 312.41, 438.35],
+    "scene": [0.8797, 312.41, 438.35]
+   },
+   "replaced": "626x880",
+   "sha256": "cec2bf38aa35b3fe0297e621f9263b1467466b87e045895452744a5c2514b762",
+   "thumbnailSha256": "f01f4e8d239912f512c4ffc856e674cc3a917eaeaa58dd355e6250cbcf6d56b3"
+  },
+  "kyougai": {
+   "generalId": 435,
+   "assetId": 539,
+   "rarity": "LG",
+   "designNo": 84,
+   "image": 4,
+   "nameNo": 4,
+   "framing": {
+    "figure": [0.8771, 312.42, 438.71],
+    "scene": [0.8777, 313.16, 437.93]
+   },
+   "replaced": "626x880",
+   "sha256": "657997e3f41b25be4d3718cbf6b32468eea33ea26c3a7ee0412e09996dad47ab",
+   "thumbnailSha256": "d2f25b5bd761bfa42fd1a63d8345fad0d4a772008057904e760955d102368649"
+  },
+  "kyoukai": {
+   "generalId": 133,
+   "assetId": 129,
+   "rarity": "LG",
+   "designNo": 2,
+   "image": 4,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.8796, 312.25, 438.89],
+    "scene": [0.8793, 311.65, 438.01]
+   },
+   "replaced": "626x880",
+   "sha256": "a4c66d8aeb4c15810bb2869fb123ff95b5902b3f0aaa2aa840589e2c1bc137d7",
+   "thumbnailSha256": "d511c7fdcf0695c90ab8fe8e08144ce3686ac711f196b0a8f14d792c9ae59279"
+  },
+  "kyourei": {
+   "generalId": 468,
+   "assetId": 572,
+   "rarity": "LG",
+   "designNo": 209,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.9392, 313.19, 424.03],
+    "scene": [0.9382, 309.97, 424.07]
+   },
+   "replaced": "626x880",
+   "sha256": "3fb5b403bbec616e22468566118b5ec652f9d0628f2cdcfebbf2b1446c22a976",
+   "thumbnailSha256": "45dc1a959c10d8a11cf624aeea2a54cac8b2b802e1d616730f1bbc16835892a5"
+  },
+  "kyoushou": {
+   "generalId": 305,
+   "assetId": 408,
+   "rarity": "LG",
+   "designNo": 100,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.8778, 312.77, 437.99],
+    "scene": [0.878, 311.86, 438.65]
+   },
+   "replaced": "626x880",
+   "sha256": "f1e6019b14d331ff7f2e9b2ada33e476e61c02c48960b2ea7dfdf15b1f869d49",
+   "thumbnailSha256": "b299653ba3563cb10f3ae81a5c6b8fb9773edc7c8543ecd5a90c5654a94599ad"
+  },
+  "kyuukou": {
+   "generalId": 405,
+   "assetId": 509,
+   "rarity": "LG",
+   "designNo": 198,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.8768, 311.83, 438.06],
+    "scene": [0.8773, 311.13, 437.56]
+   },
+   "replaced": "626x880",
+   "sha256": "c90122f9885a80a2b4e80ac158982f2d2a82d723f55c51ebbafa52686da5f75f",
+   "thumbnailSha256": "9bbcfe9d6e89810d0d8e75c51e554710ad1198710ef778f829b1853d3d98d373"
+  },
+  "maikou": {
+   "generalId": 575,
+   "assetId": 679,
+   "rarity": "UR",
+   "designNo": 234,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8797, 312.18, 438.12],
+    "scene": [0.8797, 312.18, 438.12]
+   },
+   "replaced": "313x440",
+   "sha256": "62ed14abb8b9230d3e912addb7fedc2855aacaa0d9f21b4f07df9a78a6682d9d",
+   "thumbnailSha256": "ae0bb52aacf3aad0a72a2b7f0431035ec2bd8882dc7d73514b9a478dc3dae5f7"
+  },
+  "maki": {
+   "generalId": 15,
+   "assetId": 15,
+   "rarity": "N",
+   "designNo": 67,
+   "image": 1,
+   "nameNo": 1,
+   "sha256": "6d016e0d37130a2322f9ff89604537b31bcbe0f8494a3dc598f728c55a97a4df",
+   "thumbnailSha256": "c32c180b546d53ebb7fafba4c088d3c1cc803d61a8b37ac2e25c63f2e44d8e9a"
+  },
+  "makou": {
+   "generalId": 534,
+   "assetId": 638,
+   "rarity": "LG",
+   "designNo": 224,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.9189, 316.06, 400.51],
+    "scene": [0.9189, 316.06, 400.51]
+   },
+   "replaced": "626x880",
+   "sha256": "e5af88d963baf426f220f596e595cbd4ce35201a5931b27444dd5ed6f77415a1",
+   "thumbnailSha256": "a257c25bd8ea2b6c0ae49fa1f7f2de3462dabdd1ee507933086655c877140880"
+  },
+  "mangoku": {
+   "generalId": 310,
+   "assetId": 413,
+   "rarity": "LG",
+   "designNo": 104,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.877, 312.24, 438.97],
+    "scene": [0.8767, 310.85, 436.86]
+   },
+   "replaced": "626x880",
+   "sha256": "4c4e723afe48aa0a2276125789cb4093d0679f015a4dda685d0a194f5d06b24e",
+   "thumbnailSha256": "1f6e44053bb1531f9ae1fcc4e5dc697eda010d22db80f8e07076c6d03788308e"
+  },
+  "maron": {
+   "generalId": 349,
+   "assetId": 453,
+   "rarity": "LG",
+   "designNo": 147,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.8767, 313.26, 438.87],
+    "scene": [0.8769, 312.94, 437.35]
+   },
+   "replaced": "626x880",
+   "sha256": "82ee1d7225f6d7aa4dfa7230aef276a975869bd88473a9311d10d21ca4111137",
+   "thumbnailSha256": "3978bc1ab4283e59d2308457cc816d894f90181263d7fc396b4a61f4b407ea83"
+  },
+  "miyamoto": {
+   "generalId": 19,
+   "assetId": 19,
+   "rarity": "N",
+   "designNo": 97,
+   "image": 1,
+   "nameNo": 1,
+   "sha256": "cddfd2c99e1c9cb54ce47daa0f45a71874d5356e0b5ff79a996f014f0c0a4c92",
+   "thumbnailSha256": "4b1e70f8acd8edb8be7eaf28f992f95889886e02dd8cd5028a9d819ed347b0e3"
+  },
+  "moubu": {
+   "generalId": 126,
+   "assetId": 122,
+   "rarity": "LG",
+   "designNo": 7,
+   "image": 3,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8762, 312.29, 438.04],
+    "scene": [0.8762, 312.29, 438.04]
+   },
+   "replaced": "626x880",
+   "sha256": "73f044d843abcf1976b087379b25e57f67c51b45cb9551c0c5ab2f01b978460c",
+   "thumbnailSha256": "fc7757f6903c39303db0c88f442442c263a4a57b3b03d25cdf4b1548a4603b8b"
+  },
+  "mougou": {
+   "generalId": 119,
+   "assetId": 115,
+   "rarity": "LG",
+   "designNo": 6,
+   "image": 3,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8764, 312.22, 439.13],
+    "scene": [0.8764, 312.22, 439.13]
+   },
+   "replaced": "626x880",
+   "sha256": "6b2870ef75ef78dd1d5e0216c4b896140f6c2a7eb6fb94433be81d0423caee39",
+   "thumbnailSha256": "6e8e7cc5a303e79d621e1a4cd725c24168a0ff52fa90f11e542f8e30efc0ea04"
+  },
+  "mouki": {
+   "generalId": 474,
+   "assetId": 578,
+   "rarity": "LG",
+   "designNo": 102,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.8768, 313.52, 437.91],
+    "scene": [0.8763, 311.76, 436.76]
+   },
+   "replaced": "626x880",
+   "sha256": "24803170356cbdf7d2386e3d1cd9546216628204c3ec445b6226cdaac6b73504",
+   "thumbnailSha256": "19681df38f21d3a9eb586e8dd7ded2777a98669076b2b02d0e89c6316d7ef3bd"
+  },
+  "mouten": {
+   "generalId": 121,
+   "assetId": 117,
+   "rarity": "LG",
+   "designNo": 118,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.8761, 313.74, 439.43],
+    "scene": [0.8794, 312.11, 437.68]
+   },
+   "replaced": "626x880",
+   "sha256": "b385c1ef66745de9f973d0708f1a86ab05900c5e5e97686788770e00b2c39a06",
+   "thumbnailSha256": "623ddae935b872e5efc73bc54d033bace4a51d10277d4c3c2c2743440c2ec6bf"
+  },
+  "muta": {
+   "generalId": 451,
+   "assetId": 555,
+   "rarity": "LG",
+   "designNo": 60,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.8766, 311.26, 437.27],
+    "scene": [0.876, 311.26, 436.17]
+   },
+   "replaced": "626x880",
+   "sha256": "995f114f9450adff8e82b27af9df7cf776724ec2edec722b571bea26aa65edb0",
+   "thumbnailSha256": "e4abe96bb8fe5e54e3cab3120a444392d76ed11bb1431b9b624ba63c4c2e62fc"
+  },
+  "naki": {
+   "generalId": 364,
+   "assetId": 468,
+   "rarity": "LG",
+   "designNo": 87,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8771, 313.3, 438.11],
+    "scene": [0.8766, 311.08, 436.33]
+   },
+   "replaced": "626x880",
+   "sha256": "3d1af23dbe4e31b5892b734dd7e2cd3bd894a8971d72f5e7ebd4b0214b450f2a",
+   "thumbnailSha256": "7a5aba9d218fe85c671a2c3f2b8451ee22be20597b9781f81c94938ac53a9938"
+  },
+  "nakon": {
+   "generalId": 454,
+   "assetId": 558,
+   "rarity": "LG",
+   "designNo": 206,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.8772, 312.88, 438.95],
+    "scene": [0.8771, 312.7, 437.08]
+   },
+   "replaced": "626x880",
+   "sha256": "1ec0a4514427d368a3af298abc37e425cdce900522b381a098b9ec7d7dfbe54d",
+   "thumbnailSha256": "9491474c0d44ec17df08d273173317191d67c9b672ac2fc05fa8024d2b5d2412"
+  },
+  "ogiko": {
+   "generalId": 425,
+   "assetId": 529,
+   "rarity": "LG",
+   "designNo": 122,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.879, 312.25, 438.57],
+    "scene": [0.8769, 311.75, 438.82]
+   },
+   "replaced": "626x880",
+   "sha256": "d2ba8e0e6e107820a76deddad94e3cbb1ba2bc0968c61549868cf929e28ef802",
+   "thumbnailSha256": "2dab303abfdb2c635950e972c812feb6724d5e6bb23d2e27344600f58c93eda5"
+  },
+  "ordo": {
+   "generalId": 317,
+   "assetId": 420,
+   "rarity": "LG",
+   "designNo": 159,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8769, 312.57, 438.3],
+    "scene": [0.8775, 312.93, 438.13]
+   },
+   "replaced": "626x880",
+   "sha256": "042b5a945041299c8f470ebf59e3300dbb72091969bd0f6a47bd8ee7adf26fa8",
+   "thumbnailSha256": "b297d3792c9cf2801cd5975c1729688228be4f1ed3c50311872d635ec3196abe"
+  },
+  "otaji": {
+   "generalId": 462,
+   "assetId": 566,
+   "rarity": "LG",
+   "designNo": 166,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.9383, 312.81, 424.44],
+    "scene": [0.9386, 311.65, 422.5]
+   },
+   "replaced": "626x880",
+   "sha256": "a753e5a1ba1674d377b38fb5b38211156906a7bef3b70dfcbfb4db8bd1ee18d4",
+   "thumbnailSha256": "169427ad6399afee28ef291776f4b8220cd7d5c4f32625cd926f09c2fb233179"
+  },
+  "ouhon": {
+   "generalId": 116,
+   "assetId": 112,
+   "rarity": "LG",
+   "designNo": 15,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.8793, 312.54, 438.56],
+    "scene": [0.8793, 312.54, 438.56]
+   },
+   "replaced": "626x880",
+   "sha256": "42a40b5f5d7cb665879b98b118a26486473e168367b0649c1e726538a7908dd6",
+   "thumbnailSha256": "f075190c45f7f0479ee8000961efd1dce36e0e2fd3a63aa0d06a7d7399e37376"
+  },
+  "ouken": {
+   "generalId": 348,
+   "assetId": 452,
+   "rarity": "LG",
+   "designNo": 151,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8771, 312.25, 438.36],
+    "scene": [0.8771, 311.83, 437.28]
+   },
+   "replaced": "626x880",
+   "sha256": "661d7345011e8b734f96d4d89ae76c11331fbabba2aad9f847a261dc67abe7b9",
+   "thumbnailSha256": "04f9e20bd2414469ea4f309d5bc045e38432c83ee232b606a955ccbdbb9a66f5"
+  },
+  "ouki": {
+   "generalId": 125,
+   "assetId": 121,
+   "rarity": "LG",
+   "designNo": 5,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.8791, 312.24, 438.77],
+    "scene": [0.8788, 311.45, 437.58]
+   },
+   "replaced": "626x880",
+   "sha256": "6b32e1bc298e9444bcff118267c503bfba63ac0085a560959babdcf874972b05",
+   "thumbnailSha256": "54db3fbf0084a7d5d57384d73cf68433c1daf335e05bc8ddb20267f9b328f04f"
+  },
+  "oukotsu": {
+   "generalId": 160,
+   "assetId": 233,
+   "rarity": "LG",
+   "designNo": 139,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8799, 311.84, 438.39],
+    "scene": [0.8785, 312.39, 439.21]
+   },
+   "replaced": "626x880",
+   "sha256": "faeca57e50c4a8662eeabe0e5da9e323afbd2484f9bfd6daea5a0ce62c60447d",
+   "thumbnailSha256": "66502d1bb6597dc77a4e7e99a5d86d74fe2572e261cd7ed60c117de848f303c9"
+  },
+  "ousen": {
+   "generalId": 120,
+   "assetId": 116,
+   "rarity": "LG",
+   "designNo": 131,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8772, 313.03, 438.92],
+    "scene": [0.874, 311.92, 437.23]
+   },
+   "replaced": "626x880",
+   "sha256": "e5efba54333fa59fb8808cab661ea70c03aaee4f4fdc4bcab1cf4dbdb64add80",
+   "thumbnailSha256": "05995b23f99c9b986ad95a3a2f37b7e666f19c4279fc97c58d31d8a4022ae9a5"
+  },
+  "pam": {
+   "generalId": 503,
+   "assetId": 607,
+   "rarity": "LG",
+   "designNo": 226,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.8741, 312.14, 438.42],
+    "scene": [0.8741, 310.44, 438.93]
+   },
+   "replaced": "313x440",
+   "sha256": "65098f76046b701222dd1160086b4be1cdd91e6a927590969bc2de374ffd302d",
+   "thumbnailSha256": "1ad80f937b15c454456cf6f951ad9d462cfacbf81fcbc5632f59f745de0ece8b"
+  },
+  "queen_biki": {
+   "generalId": 174,
+   "assetId": 244,
+   "rarity": "LG",
+   "designNo": 143,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8787, 311.98, 438.44],
+    "scene": [0.8787, 311.98, 438.44]
+   },
+   "replaced": "626x880",
+   "sha256": "4fb09a8bb79431c1923bdf136a8d496debb6cc5f642aba952bee81b0d8b73ea7",
+   "thumbnailSha256": "beb9bd29b854c1defad54d163aca85d60cb25026f00796b2c88a035027efa5f6"
+  },
+  "raido": {
+   "generalId": 377,
+   "assetId": 481,
+   "rarity": "LG",
+   "designNo": 123,
+   "image": 4,
+   "nameNo": 4,
+   "framing": {
+    "figure": [0.8799, 312.16, 438.45],
+    "scene": [0.8786, 313.06, 438.54]
+   },
+   "replaced": "626x880",
+   "sha256": "196743104e2f8614d7896060de3005bc562fa628f27d83cdf25459499a360382",
+   "thumbnailSha256": "fed566fa1c173ed1677eb1df71a52a0dc8fcaad20e6dfb3ac4ec1aa3f10fede3"
+  },
+  "raiki": {
+   "generalId": 595,
+   "assetId": 699,
+   "rarity": "LG",
+   "designNo": 25,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.8941, 315.85, 401.61],
+    "scene": [0.8942, 314.25, 401.43]
+   },
+   "replaced": "313x440",
+   "sha256": "07ab14ac1272eb0e4347a228989b8c1d3bd822948a8367241d3b3b08eec4ea14",
+   "thumbnailSha256": "751797da74d3a499d102beae23057ce6a46993606953ac4b921487451ef37611"
+  },
+  "ramauji": {
+   "generalId": 484,
+   "assetId": 588,
+   "rarity": "LG",
+   "designNo": 50,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.8773, 311.43, 439.33],
+    "scene": [0.8774, 310.62, 437.63]
+   },
+   "replaced": "626x880",
+   "sha256": "259326016b17766868f307a7e6f4c209d874c090c18cf3388f7bee0f3450dc04",
+   "thumbnailSha256": "387b8e890480d156f342efa040d570a3dde4688c7681354c44b610c54e53acb4"
+  },
+  "ranbihaku": {
+   "generalId": 294,
+   "assetId": 397,
+   "rarity": "LG",
+   "designNo": 171,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8794, 312.34, 438.54],
+    "scene": [0.8785, 313.07, 438.1]
+   },
+   "replaced": "626x880",
+   "sha256": "c2cd5bb20389f1709f5df013af4ad75577a8384ce36846bee804bf96800d2373",
+   "thumbnailSha256": "a598115c493a925b26bf28ea43c869ca4970de0beee1b9f2b38be772ec063a18"
+  },
+  "rankai": {
+   "generalId": 165,
+   "assetId": 238,
+   "rarity": "LG",
+   "designNo": 92,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.877, 312.47, 438.84],
+    "scene": [0.877, 312.47, 438.84]
+   },
+   "replaced": "626x880",
+   "sha256": "ea8a1c784c641e33879e3b8bd7f00168747faef299d99ee36f6fd973222e9273",
+   "thumbnailSha256": "58d9dc66f736a89a829b946c0529b21e96ac08eff9a1e5ab841442e55aeae957"
+  },
+  "reiou": {
+   "generalId": 286,
+   "assetId": 389,
+   "rarity": "LG",
+   "designNo": 169,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8761, 311.88, 438.44],
+    "scene": [0.8695, 310.88, 435.41]
+   },
+   "replaced": "626x880",
+   "sha256": "f62c5a2cbece020398092faf61e06e30047ceb348aaf55ffea1c323135119fc2",
+   "thumbnailSha256": "1f58718ee29744080ce947ee2138799148038315fc2ed84de9799445f62d4e8a"
+  },
+  "renpa": {
+   "generalId": 132,
+   "assetId": 128,
+   "rarity": "LG",
+   "designNo": 132,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8797, 312.5, 438.69],
+    "scene": [0.8797, 312.5, 438.69]
+   },
+   "replaced": "626x880",
+   "sha256": "e35b7673d373137880c3fb77234ee5de332e7c5383acf4c33cf533ce6e4a78af",
+   "thumbnailSha256": "1cf07393e2f760631afd2cbc6879df5571812bf2211a50b43bdf145be0528f28"
+  },
+  "riboku": {
+   "generalId": 130,
+   "assetId": 126,
+   "rarity": "LG",
+   "designNo": 13,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8796, 311.73, 437.96],
+    "scene": [0.8794, 311.86, 438.62]
+   },
+   "replaced": "626x880",
+   "sha256": "731d9cd2d727b294b3f68dddbb45ab00598ae692ecbe41fe0142920e98b6aa4a",
+   "thumbnailSha256": "af27d8e580795e9a38051a31d6ae5947d82dced835f48b1006a2460037acb736"
+  },
+  "rien": {
+   "generalId": 341,
+   "assetId": 445,
+   "rarity": "LG",
+   "designNo": 183,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8792, 312.58, 437.97],
+    "scene": [0.8774, 310.53, 437.09]
+   },
+   "replaced": "626x880",
+   "sha256": "caf0d19593f5d743cad530684c35bf0197768df0baab739138542f320df496e7",
+   "thumbnailSha256": "89d9c650e3f7ba667258b331be5a5ed602a00b4aa52ff81f8496535b1042c757"
+  },
+  "rihaku": {
+   "generalId": 413,
+   "assetId": 517,
+   "rarity": "LG",
+   "designNo": 14,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.8798, 312.63, 438.41],
+    "scene": [0.8794, 312.06, 437.49]
+   },
+   "replaced": "626x880",
+   "sha256": "9b95412823e513811a8a78ccbb7442d9b65db3bdc9329d4461afe29e780ab284",
+   "thumbnailSha256": "57b11759d778f61570cd473276306a023c4ba0d0d7b1c92dda9bda3dbc47041b"
+  },
+  "rikusen": {
+   "generalId": 352,
+   "assetId": 456,
+   "rarity": "LG",
+   "designNo": 146,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8775, 311.9, 438.3],
+    "scene": [0.8763, 312.45, 437.53]
+   },
+   "replaced": "626x880",
+   "sha256": "8f251c6cda47a42431402a35c4e988e5d064023e521fa74db897cacb70281f9b",
+   "thumbnailSha256": "46a554a04d70e9607611553e6f091e6e572c0a77c19d38ba5744ee5de38b2f16"
+  },
+  "rinbou": {
+   "generalId": 476,
+   "assetId": 580,
+   "rarity": "LG",
+   "designNo": 107,
+   "image": 4,
+   "nameNo": 4,
+   "framing": {
+    "figure": [0.8761, 311.44, 437.82],
+    "scene": [0.8757, 311.58, 436.73]
+   },
+   "replaced": "626x880",
+   "sha256": "122f6183e55e0a6491f5ddcd140c137022dbf252d91848beac99505be50ccffb",
+   "thumbnailSha256": "89a839327122a67e1194224e81b0137956bf67c32b46ed5c1998df327958041b"
+  },
+  "rinbukun": {
+   "generalId": 308,
+   "assetId": 411,
+   "rarity": "LG",
+   "designNo": 156,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8773, 311.85, 438.06],
+    "scene": [0.8773, 311.85, 438.06]
+   },
+   "replaced": "626x880",
+   "sha256": "da2940ed09676d0277ec67591d4d7348f26bfde1e39204b75fd33fc158435b35",
+   "thumbnailSha256": "89805f87346157915793ba3722b945a12d6b9b769ab3e83e44f00fef6a858701"
+  },
+  "ringyoku": {
+   "generalId": 375,
+   "assetId": 479,
+   "rarity": "LG",
+   "designNo": 88,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.877, 312.36, 438.99],
+    "scene": [0.8766, 311.48, 437.87]
+   },
+   "replaced": "626x880",
+   "sha256": "b44e9f2473a39330fa614ee87e170e3399083024c948a2b75e3b633c5734bf2e",
+   "thumbnailSha256": "6eb95fb3a65f37011c8718a7e9b7b994dba8529d87ce9f922d5d14977318668e"
+  },
+  "rinko": {
+   "generalId": 134,
+   "assetId": 130,
+   "rarity": "LG",
+   "designNo": 119,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8795, 312.49, 438.47],
+    "scene": [0.8788, 313.06, 437.83]
+   },
+   "replaced": "626x880",
+   "sha256": "c6b06077f3ac62bfa03885dc3e63371b63dc0bf14255f447b2b9a7019a031b68",
+   "thumbnailSha256": "81da72a2d8aedaa84100af11e556b8aaf66cb1212abb4cc5f7faaae89303a3bf"
+  },
+  "rishi": {
+   "generalId": 496,
+   "assetId": 600,
+   "rarity": "LG",
+   "designNo": 124,
+   "image": 4,
+   "nameNo": 4,
+   "framing": {
+    "figure": [0.9386, 312.36, 424.99],
+    "scene": [0.9384, 311.46, 423.7]
+   },
+   "replaced": "626x880",
+   "sha256": "386c278418e4ae60f20a258e49764a60a02d436ced66cc10639e35ada8177b9f",
+   "thumbnailSha256": "84a129ee35e3b2b0ee2f01f42e0e76881d7c252ab7ceddbd47b2b4148df00cd2"
+  },
+  "robin": {
+   "generalId": 439,
+   "assetId": 543,
+   "rarity": "LG",
+   "designNo": 68,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8763, 312.44, 438.6],
+    "scene": [0.8757, 311.99, 436.92]
+   },
+   "replaced": "626x880",
+   "sha256": "49a8bff065d686249d712aa4a70fe2d652e12361632065268f3418e534dca816",
+   "thumbnailSha256": "9a8049ebc8d02378f83236b800b9d0fbfb121c70c64eaf68bf8796defa51f260"
+  },
+  "roen": {
+   "generalId": 608,
+   "assetId": 712,
+   "rarity": "LG",
+   "designNo": 33,
+   "image": 4,
+   "nameNo": 4,
+   "framing": {
+    "figure": [0.8798, 312.47, 438.5],
+    "scene": [0.8798, 312.47, 438.5]
+   },
+   "replaced": "313x440",
+   "sha256": "017a43720853f346a701470e325d5b03f036c82cd14fbaf3da9c7de9a4c7c0f9",
+   "thumbnailSha256": "7467da79337a2bac7b28d44de918e8fa27c489a853442c5c8924efd5d7bac73b"
+  },
+  "rokin": {
+   "generalId": 518,
+   "assetId": 622,
+   "rarity": "LG",
+   "designNo": 216,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.8771, 312.94, 438.81],
+    "scene": [0.8797, 311.53, 438.21]
+   },
+   "replaced": "426x600",
+   "sha256": "a7a93b09264ee3fd825cf04e4c86ae70596d4488bd216b70a6b34f47f5e0a413",
+   "thumbnailSha256": "1335152152384e955eb76c8c4dbb0dcb56a238fb6cb5f9a7f3ef0e41ff206af9"
+  },
+  "rokuomi": {
+   "generalId": 384,
+   "assetId": 488,
+   "rarity": "LG",
+   "designNo": 105,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.8757, 312.28, 436.93],
+    "scene": [0.8758, 311.79, 436.07]
+   },
+   "replaced": "626x880",
+   "sha256": "9991473a5dfe75f0dfa57d14293245ea372110d37385b05a470b3b7bebf7f7ad",
+   "thumbnailSha256": "1b3f1c3160d2932684274069957ee7217b2a7e4cbd4626c76f8b1778511ca383"
+  },
+  "rouai": {
+   "generalId": 347,
+   "assetId": 451,
+   "rarity": "LG",
+   "designNo": 177,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.877, 312.64, 437.42],
+    "scene": [0.8766, 312.22, 436.77]
+   },
+   "replaced": "626x880",
+   "sha256": "19d9e36813aa2450aad6f0e04769d12875bc8836c1d092df2c3015c1cc509ed8",
+   "thumbnailSha256": "8e723ea2fc893af1954d9f717a5601f0c41e57000a7d3d57850876ecd7015929"
+  },
+  "rui": {
+   "generalId": 282,
+   "assetId": 385,
+   "rarity": "LG",
+   "designNo": 111,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8801, 312.51, 438.09],
+    "scene": [0.8782, 312.95, 438.29]
+   },
+   "replaced": "626x880",
+   "sha256": "9306612271e517b24a6957632383b4b155ce26bf1b8a9026f46a790738421342",
+   "thumbnailSha256": "9de8a469d3b13a18bab001b2f4899ed6832c6f72781abc8112f3ee06814428c3"
+  },
+  "ryofui": {
+   "generalId": 136,
+   "assetId": 132,
+   "rarity": "LG",
+   "designNo": 117,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8795, 312.33, 438.51],
+    "scene": [0.8795, 312.33, 438.51]
+   },
+   "replaced": "626x880",
+   "sha256": "978b23e933ca3ba48670b80c85a2439c42cea79d2479d639eaa51e0eff6f2fa5",
+   "thumbnailSha256": "2bce7e6f80982b59adc1bb158d559bb75ba554db081d93f440466b05432f501d"
+  },
+  "ryuukoku": {
+   "generalId": 475,
+   "assetId": 579,
+   "rarity": "LG",
+   "designNo": 106,
+   "image": 4,
+   "nameNo": 4,
+   "framing": {
+    "figure": [0.8761, 311.52, 437.4],
+    "scene": [0.876, 310.67, 436.92]
+   },
+   "replaced": "626x880",
+   "sha256": "54bca36b4457019358b2170625dd95331eb296393c28eae47ff8c6bb2af7bb0b",
+   "thumbnailSha256": "20119b5c88bb71f3931be62fc217702727c85ec3b45769c4e21c58f9b35b7f76"
+  },
+  "ryuusen": {
+   "generalId": 373,
+   "assetId": 477,
+   "rarity": "LG",
+   "designNo": 41,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.8716, 312.21, 438.22],
+    "scene": [0.8785, 310.46, 438.11]
+   },
+   "replaced": "626x880",
+   "sha256": "cc424f8510eb2e6970dff63b1d72e9ff52b8dddcc778a94019d0eaf1c688663f",
+   "thumbnailSha256": "003384c2c07036385b27f94528afa929e0e1307c5c4e6ee0f5d28612a74bf88b"
+  },
+  "ryuuto": {
+   "generalId": 390,
+   "assetId": 494,
+   "rarity": "LG",
+   "designNo": 191,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8798, 312.78, 438.4],
+    "scene": [0.8789, 312.24, 438.82]
+   },
+   "replaced": "626x880",
+   "sha256": "03ff3ff2a87332f5fbea6d1b16ef47a077be5cc11be5f132180635fa97a90276",
+   "thumbnailSha256": "cb875c74298a2cf6d9a1234de8d8b44812948ff0fe93d7575d81888254c9a9b8"
+  },
+  "ryuyu": {
+   "generalId": 32,
+   "assetId": 430,
+   "rarity": "SR",
+   "designNo": 86,
+   "image": 1,
+   "nameNo": 1,
+   "sharedScene": 34,
+   "framing": {
+    "figure": [0.8731, 315.16, 438.76],
+    "scene": [0.9, 312.75, 440.61]
+   },
+   "replaced": "626x880",
+   "sha256": "6d9c65cb14a0986189c4794a1e6eb679a61d0a9a6f236f6061af011b5f83eac9",
+   "thumbnailSha256": "702057e79fe00969e4ec2434c4728c82634ddca123cf202a287d65f29624cc3f"
+  },
+  "saizatsu": {
+   "generalId": 46,
+   "assetId": 46,
+   "rarity": "R",
+   "designNo": 113,
+   "image": 1,
+   "nameNo": 1,
+   "sha256": "54982cfc58a49e2f37e77ec5a3412e40c91de56d2c6ef2cb9b1242d6a7cbb01e",
+   "thumbnailSha256": "c0214f8dd68d6965b86ba45d111932ef054246b65b58a7a08dff6b2ffa065158"
+  },
+  "saji": {
+   "generalId": 34,
+   "assetId": 34,
+   "rarity": "R",
+   "designNo": 94,
+   "image": 1,
+   "nameNo": 1,
+   "sha256": "a0389e69285bf3f0ccec1db3d7ad9abe407057810b36308d5bd5a4780786e7c8",
+   "thumbnailSha256": "33ce184ae7be8678d739ca1b4b0b079536637eeb70c14dfb134a2180518727eb"
+  },
+  "seikai": {
+   "generalId": 312,
+   "assetId": 415,
+   "rarity": "LG",
+   "designNo": 152,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8781, 312.29, 438.25],
+    "scene": [0.8783, 312.16, 437.6]
+   },
+   "replaced": "626x880",
+   "sha256": "14d3709f929a18382c4ef76d873b7f26a43145d36415ba119549bddafbbf5d55",
+   "thumbnailSha256": "31a077de991318f8ecfc2debb3b74ea14025a72f1cf72887325bd6431be8f178"
+  },
+  "seikyou": {
+   "generalId": 287,
+   "assetId": 390,
+   "rarity": "UR",
+   "designNo": 59,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.8778, 312.55, 438.85],
+    "scene": [0.8801, 310.95, 437.0]
+   },
+   "replaced": "626x880",
+   "sha256": "ad3e1a63aa5e516c7a2fed24625b6ff406dede60160562d15cb52ac40d0a593f",
+   "thumbnailSha256": "2f4510d4793a16dba3fccfb1b6725620374319866aaa77dae31e0dba1103d246"
+  },
+  "seki": {
+   "generalId": 591,
+   "assetId": 695,
+   "rarity": "LG",
+   "designNo": 45,
+   "image": 4,
+   "nameNo": 4,
+   "framing": {
+    "figure": [0.9188, 315.84, 399.75],
+    "scene": [0.9188, 315.84, 399.75]
+   },
+   "replaced": "313x440",
+   "sha256": "9ca5f13c1752329c748d38a79e5dd75781424a6207357218be21adede85510ae",
+   "thumbnailSha256": "3c71b999d45a620e754d362e5be752b9c0455e24d746e544b1f6c5b79bb5597a"
+  },
+  "shibasaku": {
+   "generalId": 162,
+   "assetId": 235,
+   "rarity": "LG",
+   "designNo": 141,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8785, 312.45, 438.6],
+    "scene": [0.8785, 312.45, 438.6]
+   },
+   "replaced": "626x880",
+   "sha256": "f4dbf7e445e523cc10a7324f1c2d05867c4eee897bc15b3f9131169021958035",
+   "thumbnailSha256": "ff862d4b73f07c9de9e71a86847fcb4792eee42626123345266a381c2770dc5d"
+  },
+  "shihaku": {
+   "generalId": 290,
+   "assetId": 393,
+   "rarity": "LG",
+   "designNo": 170,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8798, 312.44, 438.28],
+    "scene": [0.8761, 313.26, 438.17]
+   },
+   "replaced": "626x880",
+   "sha256": "d3e546d7d4d2b18ad79f9af2b749d968e3c52f7b6bdbdc5c0a8997241e7df177",
+   "thumbnailSha256": "9c9efd195dbb53fb7adfdce140c5bfa9cb09c9a0739bf6e3323acfa745aae66a"
+  },
+  "shika": {
+   "generalId": 345,
+   "assetId": 449,
+   "rarity": "LG",
+   "designNo": 129,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.877, 313.22, 437.92],
+    "scene": [0.877, 313.22, 437.92]
+   },
+   "replaced": "626x880",
+   "sha256": "1476dfa5f7b812b48812eb3c44fc9025f6ecf824ea25825d0337d6caf720095a",
+   "thumbnailSha256": "027086f590625b2d4c7392382a1d6945e56aec9cf4374d3f0898e2692a35b0ac"
+  },
+  "shikika": {
+   "generalId": 300,
+   "assetId": 403,
+   "rarity": "LG",
+   "designNo": 173,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8787, 312.44, 438.37],
+    "scene": [0.878, 313.67, 439.35]
+   },
+   "replaced": "626x880",
+   "sha256": "6446f6fc93835d6468cc9c9eca9142361c7964e46859c44a4cd5d6c4dcf7866a",
+   "thumbnailSha256": "83197dcaad838a3f6202434a8abd13b37b82a9953b2662c423ad083348f24dc8"
+  },
+  "shin": {
+   "generalId": 135,
+   "assetId": 131,
+   "rarity": "LG",
+   "designNo": 1,
+   "image": 4,
+   "nameNo": 4,
+   "framing": {
+    "figure": [0.8796, 312.25, 438.06],
+    "scene": [0.8794, 311.51, 437.42]
+   },
+   "replaced": "626x880",
+   "sha256": "4f0f84bf265f44e9a98058434dfec6edd4a841338a5b40b3741b2f2ac877e68d",
+   "thumbnailSha256": "207598ac3781b5af9279a1c16f879e81e71521c31800540ed4ce1748c9f159e8"
+  },
+  "shinseijou": {
+   "generalId": 320,
+   "assetId": 423,
+   "rarity": "LG",
+   "designNo": 153,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8778, 312.9, 438.2],
+    "scene": [0.877, 311.94, 437.39]
+   },
+   "replaced": "626x880",
+   "sha256": "f458e802e69c8fbc5810650d34c3785bad9a7f2dd7c65cf76cf0a5dd514f9835",
+   "thumbnailSha256": "4deedb44a13bcecaaba81e1523be56550fa0dc3cee2650e6835782a94e6887b4"
+  },
+  "shishi": {
+   "generalId": 20,
+   "assetId": 20,
+   "rarity": "R",
+   "designNo": 61,
+   "image": 1,
+   "nameNo": 1,
+   "sha256": "8dafc8bc890031709ab5dc7ecdcf13607888d34c676aee8b49c79eca2d254591",
+   "thumbnailSha256": "6cfbb8520b4eb5851c79f23d91aa7e3b5059f0b7a5eb30a790f20dd8487da08d"
+  },
+  "sho": {
+   "generalId": 279,
+   "assetId": 382,
+   "rarity": "LG",
+   "designNo": 189,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.8781, 312.39, 438.31],
+    "scene": [0.8779, 311.25, 439.0]
+   },
+   "replaced": "626x880",
+   "sha256": "0f1c90f719513fbc2c3ca033f46251e18f5724e8a6799c3b036d541f99170a56",
+   "thumbnailSha256": "8d0cb4e0a7854465776f44d66346bbe03e0dee820138ce22e8556e78b53ec56b"
+  },
+  "shoubunkun": {
+   "generalId": 138,
+   "assetId": 134,
+   "rarity": "LG",
+   "designNo": 91,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8798, 312.63, 438.24],
+    "scene": [0.8798, 312.63, 438.24]
+   },
+   "replaced": "626x880",
+   "sha256": "358c20d0013e3ecbdcf6229f4ec1d95d2256eab136c0f3c663f9e014f1bd711b",
+   "thumbnailSha256": "abe977ec1c195d452e629cfbe24c4326e63491e69da44f6ec8aa23b2b93a1b5e"
+  },
+  "shouheikun": {
+   "generalId": 137,
+   "assetId": 133,
+   "rarity": "LG",
+   "designNo": 114,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8801, 312.95, 438.19],
+    "scene": [0.8765, 311.76, 437.55]
+   },
+   "replaced": "626x880",
+   "sha256": "bf5051ac1250076abf0815bd15dbeeb8a47b9725a03db90bf4b972d36a8d36db",
+   "thumbnailSha256": "c459fd1786e87d8c81c5688857d364c78142680b4d266524ed429dadeef48ab1"
+  },
+  "shoukaku": {
+   "generalId": 443,
+   "assetId": 547,
+   "rarity": "LG",
+   "designNo": 96,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.8787, 312.18, 437.94],
+    "scene": [0.8782, 312.01, 436.51]
+   },
+   "replaced": "626x880",
+   "sha256": "3fbcf1c0172bb755b47cd2686db82671521d9b33866dcf0dbb65af6934375475",
+   "thumbnailSha256": "84a073b4f99f2dd78bab2fbad6c9ab5ed593dcfc8f41236c9dd721480722661d"
+  },
+  "shoumou": {
+   "generalId": 360,
+   "assetId": 464,
+   "rarity": "LG",
+   "designNo": 12,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.8798, 312.3, 438.45],
+    "scene": [0.8798, 312.3, 438.45]
+   },
+   "replaced": "626x880",
+   "sha256": "5f2f639630530f9e1f2f225ca93635319a0a23d540960e3cbf5c3256082ecea1",
+   "thumbnailSha256": "ca5a0e277dfba35bce58b3aca4faddd3637099cd5053a0a7bd36ec23e894dd09"
+  },
+  "shousa": {
+   "generalId": 314,
+   "assetId": 417,
+   "rarity": "LG",
+   "designNo": 35,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.8757, 312.72, 438.92],
+    "scene": [0.8746, 311.68, 437.16]
+   },
+   "replaced": "626x880",
+   "sha256": "2b785a243431ea7b886d764eb8c04c70cc8bf25ea4c02ec2da78960e756c110a",
+   "thumbnailSha256": "f313ecd41e1a519e41b89adad63acdb09660f7d491ce4a056c96b0b9dbc4b0a2"
+  },
+  "shoutaku": {
+   "generalId": 408,
+   "assetId": 512,
+   "rarity": "LG",
+   "designNo": 199,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.8776, 311.89, 438.77],
+    "scene": [0.876, 311.34, 438.38]
+   },
+   "replaced": "626x880",
+   "sha256": "73813ca66d437d37b1a763443b1a3ed1a288e5dbcddfd44a5879dafe7bea757e",
+   "thumbnailSha256": "5a7a601810a15a876cda130c2a13a42c9d167e1e0b382f7169cd263dc4747c97"
+  },
+  "shuki": {
+   "generalId": 14,
+   "assetId": 14,
+   "rarity": "N",
+   "designNo": 66,
+   "image": 1,
+   "nameNo": 1,
+   "sha256": "668f585592cf27398c555142d9fcda90d52e63b082445ca757d0e2fd37d801cd",
+   "thumbnailSha256": "755ce22725e662fa90670bf71d69c545f3035c31a09b49f7cacabab0921da7ee"
+  },
+  "shunmen": {
+   "generalId": 486,
+   "assetId": 590,
+   "rarity": "LG",
+   "designNo": 63,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.9394, 312.63, 424.63],
+    "scene": [0.9392, 310.67, 422.74]
+   },
+   "replaced": "626x880",
+   "sha256": "073f56e81492bcc3fcf7e24d9dce2590cfcf346a6472916d2caa0be3713297e3",
+   "thumbnailSha256": "cad3ce0ce78dc82f2242d8a428a10802dc0466890d2bb2bf5e1ae7d8c067f31b"
+  },
+  "shunpeikun": {
+   "generalId": 427,
+   "assetId": 531,
+   "rarity": "LG",
+   "designNo": 54,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8766, 312.49, 437.63],
+    "scene": [0.8755, 311.19, 436.14]
+   },
+   "replaced": "626x880",
+   "sha256": "cbf2eb46b6d533547deffd25845d3ae5344a35a108d4d89c5002a39ef843001d",
+   "thumbnailSha256": "ef0ee79303b2458a16a313557252c756c1dee119aa4d5990006aabd904988a0b"
+  },
+  "shunshinkun": {
+   "generalId": 274,
+   "assetId": 242,
+   "rarity": "LG",
+   "designNo": 145,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8782, 312.64, 438.33],
+    "scene": [0.8787, 311.77, 437.72]
+   },
+   "replaced": "626x880",
+   "sha256": "5c170b333837dc2c507eee77541a3e0da8e951fa1912f40837a9a723abdbfa53",
+   "thumbnailSha256": "df528eb6fc784ae1a6a3225ea4db06a2301fd6d8ee788164e245e836a21c1cff"
+  },
+  "shunsuiju": {
+   "generalId": 388,
+   "assetId": 492,
+   "rarity": "LG",
+   "designNo": 188,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8799, 312.34, 438.4],
+    "scene": [0.8775, 312.49, 437.68]
+   },
+   "replaced": "626x880",
+   "sha256": "f7a3d5589d5d8dbe4e9f7149668792591eeb14fcc9fe31ed2a36feb7666767be",
+   "thumbnailSha256": "af4a4efe650feb0be08f866e0189c3723c9d38d0336fae494448926c6ae21ea7"
+  },
+  "sosui": {
+   "generalId": 311,
+   "assetId": 414,
+   "rarity": "LG",
+   "designNo": 80,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.8787, 312.48, 438.21],
+    "scene": [0.8795, 312.38, 437.59]
+   },
+   "replaced": "626x880",
+   "sha256": "fb17e12efd5f2238477780c8e063c3ea38e083098e676231259e753e79f087c0",
+   "thumbnailSha256": "0ce31f151aa01d287ea2fe03c789417a7d180bf9ea58e8db19f262d92bfddf89"
+  },
+  "sougen": {
+   "generalId": 558,
+   "assetId": 662,
+   "rarity": "LG",
+   "designNo": 225,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.9195, 315.4, 400.88],
+    "scene": [0.9189, 314.08, 399.57]
+   },
+   "replaced": "426x600",
+   "sha256": "a602a97a3fb2e33c12d95ce0a87ddc692f593209abaf786a2c065e0fe4e53a00",
+   "thumbnailSha256": "49e04d0d9bab6eac9e8e88ee262e80dad46b1ffcec2e862ea6773f5908c74c82"
+  },
+  "soujin": {
+   "generalId": 550,
+   "assetId": 654,
+   "rarity": "LG",
+   "designNo": 230,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.9317, 312.38, 400.23],
+    "scene": [0.9317, 312.38, 400.23]
+   },
+   "replaced": "213x300",
+   "sha256": "ce894b6ee33619869b4fff539bc389592fafee0e479fe6161a1542d31850a860",
+   "thumbnailSha256": "19d7eb6ba921bef1efca520556420431d6630b6c91b4f28605562c2129e4d549"
+  },
+  "soutan": {
+   "generalId": 542,
+   "assetId": 646,
+   "rarity": "LG",
+   "designNo": 231,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8913, 315.75, 415.47],
+    "scene": [0.8904, 314.72, 413.79]
+   },
+   "replaced": "213x300",
+   "sha256": "c58b96206d2fe6f2273b5c8e0acd2c634e520bc3ef1cd4b439c2b11f1f1ce9b9",
+   "thumbnailSha256": "f9c7ad33b92e882fbc41d67fd02ace19562fecd29bf16e064918682e7ede5593"
+  },
+  "suugen": {
+   "generalId": 415,
+   "assetId": 519,
+   "rarity": "LG",
+   "designNo": 30,
+   "image": 4,
+   "nameNo": 4,
+   "framing": {
+    "figure": [0.8756, 312.02, 438.16],
+    "scene": [0.8752, 312.38, 436.76]
+   },
+   "replaced": "626x880",
+   "sha256": "6f413bde834ad701e7de2527382db580a7c8ead584f305c5785b376c7241014c",
+   "thumbnailSha256": "466ddc32d9877c0d74d7e3120b0df786ab7ed8438dcf5af296830723936e257d"
+  },
+  "taijifu": {
+   "generalId": 485,
+   "assetId": 589,
+   "rarity": "LG",
+   "designNo": 93,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.939, 311.61, 424.58],
+    "scene": [0.9384, 311.46, 422.53]
+   },
+   "replaced": "626x880",
+   "sha256": "33e7d61f47838f8b7f127d67c6aad434184166704efd59841edae22c6875b89e",
+   "thumbnailSha256": "84f3827b1c133a6e541a85461aa7368d24bf7b4d31fc1dd84f6c4e0dab8e1e94"
+  },
+  "tairoji": {
+   "generalId": 366,
+   "assetId": 470,
+   "rarity": "LG",
+   "designNo": 176,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8772, 313.06, 438.88],
+    "scene": [0.8785, 311.44, 437.96]
+   },
+   "replaced": "626x880",
+   "sha256": "f830d176ee6d7a02eb3a64a4e407605532ab6819c553f1fa2c6e53a5e2942fbc",
+   "thumbnailSha256": "663f9d0c7780bb0a4f28d79912d86d6c0b1df6c15f583dc95798ff668a769982"
+  },
+  "takukei": {
+   "generalId": 441,
+   "assetId": 545,
+   "rarity": "LG",
+   "designNo": 85,
+   "image": 4,
+   "nameNo": 4,
+   "framing": {
+    "figure": [0.8762, 312.0, 437.84],
+    "scene": [0.8759, 311.45, 436.91]
+   },
+   "replaced": "626x880",
+   "sha256": "bd12d58d6d4a4d867e4e463b3dae235b50394592fdd5cb49efb4457e16dc81a4",
+   "thumbnailSha256": "0d2fe5858434850285a42223bf5ce6fd92d5279bd1a189b27edd4c3b48955247"
+  },
+  "toji": {
+   "generalId": 488,
+   "assetId": 592,
+   "rarity": "LG",
+   "designNo": 48,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.9196, 314.09, 400.85],
+    "scene": [0.9186, 312.4, 399.61]
+   },
+   "replaced": "313x440",
+   "sha256": "bd66a9d2eb9d95ac7807badc695062f26964062045b214e4c6bc46b14afbee06",
+   "thumbnailSha256": "1e174dbd48c3cd1ecaafe1455cb0efd4a96503900804b66e096f26260c004ee4"
+  },
+  "tonkaku": {
+   "generalId": 545,
+   "assetId": 649,
+   "rarity": "LG",
+   "designNo": 81,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.9392, 312.61, 402.66],
+    "scene": [0.9386, 312.2, 402.01]
+   },
+   "replaced": "313x440",
+   "sha256": "e3a783abe984c216df06fbc17d1c0c65b6e331ddc335d50c56d070e219787d1f",
+   "thumbnailSha256": "cdc3a87ee6058630ad44b739fe7f866cb4e7ee59eb3d3388478e7c9570b60c6b"
+  },
+  "tonkoku": {
+   "generalId": 548,
+   "assetId": 652,
+   "rarity": "LG",
+   "designNo": 82,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.9416, 312.34, 410.32],
+    "scene": [0.9413, 311.78, 408.45]
+   },
+   "replaced": "313x440",
+   "sha256": "b9a11708bef41a758ea858985cfe6d41db16d7bfba1c8c44e595e955c14c462b",
+   "thumbnailSha256": "19b95a3a850150f21e32f9c272ae652fdea28e2cd76fdb4360ed9af3d8e2f563"
+  },
+  "tou": {
+   "generalId": 129,
+   "assetId": 125,
+   "rarity": "LG",
+   "designNo": 98,
+   "image": 3,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8801, 312.25, 438.39],
+    "scene": [0.8781, 312.06, 438.66]
+   },
+   "replaced": "626x880",
+   "sha256": "afe41114eacc00d3942b0eba5518d99dd1f55c666391a01cfc3b5064f66218c7",
+   "thumbnailSha256": "6436d88cf5e47948bf41674412f057db1d0b077a2b133797ee5263989dd05052"
+  },
+  "toujouou": {
+   "generalId": 429,
+   "assetId": 533,
+   "rarity": "LG",
+   "designNo": 201,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8892, 312.67, 414.33],
+    "scene": [0.8892, 312.67, 414.33]
+   },
+   "replaced": "626x880",
+   "sha256": "65c8d61b0e89ab4bf64dbe549586fe47d92990bcbca37561367cf133986ded5c",
+   "thumbnailSha256": "085a8ba3b88d5f08c4d069a1d84c8d2c05cc948a057ead5af4a940dacd3027ed"
+  },
+  "toumi": {
+   "generalId": 398,
+   "assetId": 502,
+   "rarity": "LG",
+   "designNo": 196,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8764, 313.16, 437.9],
+    "scene": [0.8758, 310.14, 435.86]
+   },
+   "replaced": "626x880",
+   "sha256": "fb83b70240d51c08977097b4cb4c8d20b45078a399b22bbc8ffc4e9fe8840ac0",
+   "thumbnailSha256": "0e793bbdd7529e9eeb2e0ece383d1607de035c4ba00bd61d4e27eccbdd803e1a"
+  },
+  "wategi": {
+   "generalId": 323,
+   "assetId": 426,
+   "rarity": "LG",
+   "designNo": 174,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8778, 312.37, 438.55],
+    "scene": [0.8781, 311.78, 439.48]
+   },
+   "replaced": "626x880",
+   "sha256": "5149476d6e29ce0da46d19f29a6b7de11bc89a258bb0e9778d8d33e90e0bf13d",
+   "thumbnailSha256": "437339ecf7acfd07289d3cb9fb7d648ced99306cafabea890c919d401fafecc8"
+  },
+  "yotanwa": {
+   "generalId": 117,
+   "assetId": 113,
+   "rarity": "LG",
+   "designNo": 126,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.8794, 312.54, 438.4],
+    "scene": [0.8794, 312.54, 438.4]
+   },
+   "replaced": "626x880",
+   "sha256": "dec1c5a87dccfdd3966cdd7fbe13292a491217272fd2537126f0d20f0f63c485",
+   "thumbnailSha256": "37a6ba0c0a1e63c8f0fe6671a487cbc8b7d4b99b047b277f6ced5f34dc406338"
+  },
+  "you": {
+   "generalId": 339,
+   "assetId": 443,
+   "rarity": "LG",
+   "designNo": 18,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.88, 312.73, 437.91],
+    "scene": [0.8767, 310.65, 437.23]
+   },
+   "replaced": "626x880",
+   "sha256": "891dff9ee535a760c305f2ead6c795f15a504064c344bf16830e6b934063e211",
+   "thumbnailSha256": "d8928e83990e3b3526f53a8625933c6d1f72b9edd86802e43db5608b99551321"
+  },
+  "youka": {
+   "generalId": 492,
+   "assetId": 596,
+   "rarity": "LG",
+   "designNo": 214,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.9389, 313.01, 423.97],
+    "scene": [0.9354, 314.76, 424.52]
+   },
+   "replaced": "626x880",
+   "sha256": "9912db3724da1e4c61dd2fbaff2a2281261d3f787bd175966fc029b35c5b9dbe",
+   "thumbnailSha256": "5c8f291a153737142654d6e1996423907c02ab54d394b3906e1b204480e30823"
+  },
+  "yugi": {
+   "generalId": 209,
+   "assetId": 286,
+   "rarity": "SR",
+   "designNo": 32,
+   "image": 1,
+   "nameNo": 1,
+   "sharedScene": 34,
+   "framing": {
+    "figure": [0.8693, 313.54, 439.81],
+    "scene": [0.9, 313, 440]
+   },
+   "replaced": "313x440",
+   "sha256": "1925a7bb3365cd323200d9afd3ccf09ac40b8147d1c41c5521968d1990f11cea",
+   "thumbnailSha256": "ed545707899feac91f4f9587d630f5adf6663c1e1f4c5a4155f8250f803d8108"
+  },
+  "yukii": {
+   "generalId": 362,
+   "assetId": 466,
+   "rarity": "LG",
+   "designNo": 165,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8768, 312.48, 438.76],
+    "scene": [0.8767, 312.7, 438.15]
+   },
+   "replaced": "626x880",
+   "sha256": "d4e9da2698f89088c45151820afb9a7421cefe6164dc11121903a9729e81f820",
+   "thumbnailSha256": "6c43c9d78d838d80669e0af0dbc582997cd691fad805b047f78036586a33f0ef"
+  },
+  "yuri": {
+   "generalId": 445,
+   "assetId": 549,
+   "rarity": "LG",
+   "designNo": 205,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8762, 311.58, 437.77],
+    "scene": [0.8763, 310.75, 438.59]
+   },
+   "replaced": "626x880",
+   "sha256": "193959504aca0b408e49d449901ff8a391181968bba6fd7be6da8bc88ffe69fc",
+   "thumbnailSha256": "a9d25414a7ccf01a988383665567cfdb5822a4af9e3f8680ba903385baaee607"
+  },
+  "yuuren": {
+   "generalId": 421,
+   "assetId": 525,
+   "rarity": "LG",
+   "designNo": 130,
+   "image": 3,
+   "nameNo": 3,
+   "framing": {
+    "figure": [0.8771, 312.45, 439.22],
+    "scene": [0.8769, 311.89, 437.98]
+   },
+   "replaced": "626x880",
+   "sha256": "07ecab5ee88377e0a11781e082eb9f99f4abf86ef2b3ff3370528df7e675096b",
+   "thumbnailSha256": "f145141aebdc88e505a784d39ec6ac9eeb964ac9f1c1bcb4bc254f73ba05e50b"
+  },
+  "zenou": {
+   "generalId": 368,
+   "assetId": 472,
+   "rarity": "LG",
+   "designNo": 187,
+   "image": 2,
+   "nameNo": 2,
+   "framing": {
+    "figure": [0.8774, 312.83, 438.82],
+    "scene": [0.8774, 312.83, 438.82]
+   },
+   "replaced": "626x880",
+   "sha256": "a7a7e118a7a45ec02e2aa2c79d7ad8043def31d7b7eda8ed14a964a4c7d5507b",
+   "thumbnailSha256": "c05d8e978feca0ccd304e571f0efcdb0d631eaf1d6a581350e2911b926020253"
+  }
+ }
+}

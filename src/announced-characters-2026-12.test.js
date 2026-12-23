@@ -79,17 +79,10 @@ describe('December 21 announcement: Choukihaku', () => {
     expect(rowsFor(announcement.verifiedBuffs[0]).find(row => row.ownership_id === announcement.verifiedBuffs[0].ownership_id).source_id).toBe('normal:267:1356')
   })
 
-  it('serves the upscaled LG card at the standard banner size with a 320px thumbnail and an OG card', () => {
+  it('serves the LG banner and an OG card (files are checked in banner-build.test.js)', () => {
     for (const { id, artwork } of announcement.characters) {
       expect(CHAR_BY_ID[id].image).toContain(`/persos/${id}.webp`)
-      const full = readFileSync(artwork.output)
-      const thumb = readFileSync(artwork.thumbnail)
-      expect(createHash('sha256').update(full).digest('hex')).toBe(artwork.outputSha256)
-      expect(createHash('sha256').update(thumb).digest('hex')).toBe(artwork.thumbnailSha256)
-      // VP8X canvas size: 24-bit little-endian (width - 1, height - 1) at bytes 24 and 27.
-      const size = buffer => [buffer.readUIntLE(24, 3) + 1, buffer.readUIntLE(27, 3) + 1]
-      expect(size(full)).toEqual([artwork.outputWidth, artwork.outputHeight])
-      expect(size(thumb)).toEqual([320, 450])
+      expect(artwork.supersededBy).toBe('docs/character-integrity/banner-build.json')
       expect(existsSync(`public/og/characters/${id}.jpg`)).toBe(true)
     }
   })

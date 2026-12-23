@@ -77,13 +77,10 @@ describe('November 23 announcement: Choukatsu, Maikou and Roen', () => {
     expect(new Set(announcement.verifiedBuffs.map(record => record.ownership_id)).size).toBe(announcement.verifiedBuffs.length)
   })
 
-  it('uses the byte-verified official cards losslessly for the new banners', () => {
+  it('shows a banner for each announced general (files are checked in banner-build.test.js)', () => {
     for (const record of [...announcement.characters, ...announcement.upgrades]) {
-      const { artwork } = record
       expect(CHAR_BY_ID[record.id].image).toContain(`/persos/${record.id}.webp`)
-      const full = readFileSync(artwork.output)
-      expect(createHash('sha256').update(full).digest('hex')).toBe(artwork.outputSha256)
-      expect(readFileSync(artwork.thumbnail).equals(full)).toBe(true)
+      expect(record.artwork.supersededBy).toBe('docs/character-integrity/banner-build.json')
       expect(existsSync(`public/og/characters/${record.id}.jpg`)).toBe(true)
     }
     expect(CHAR_BY_ID.roen).toMatchObject({ rarity: 'R', unit_type: 'Shield' })

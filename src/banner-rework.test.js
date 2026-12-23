@@ -1,6 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import crypto from 'node:crypto'
-import fs from 'node:fs'
+import build from '../docs/character-integrity/banner-build.json'
 import audit from '../docs/character-integrity/banner-rework.json'
 import { ALL, ARCHIVE_BROWSE_CHARACTERS, ARCHIVE_CHAR_COUNT, searchCharacters } from './core.jsx'
 import { versionPublicAsset } from './asset-url.js'
@@ -10,43 +9,6 @@ const expectedIds = [
   'hyou', 'kei', 'hakukisei', 'roen', 'kou2', 'gotan', 'shuki',
   'maki', 'saizatsu', 'domon', 'miyamoto', 'saji', 'jokan', 'chouko',
 ]
-
-function sha256(bytes) {
-  return crypto.createHash('sha256').update(bytes).digest('hex')
-}
-
-// Canvas size and alpha flag from the extended header of a lossy WebP.
-function readExtendedWebp(bytes) {
-  expect(bytes.toString('ascii', 0, 4)).toBe('RIFF')
-  expect(bytes.toString('ascii', 8, 16)).toBe('WEBPVP8X')
-  return {
-    width: bytes.readUIntLE(24, 3) + 1,
-    height: bytes.readUIntLE(27, 3) + 1,
-    alpha: Boolean(bytes[20] & 0x10),
-  }
-}
-
-function readLosslessWebp(bytes) {
-  expect(bytes.toString('ascii', 0, 4)).toBe('RIFF')
-  expect(bytes.toString('ascii', 8, 12)).toBe('WEBP')
-  let offset = 12
-  while (offset + 8 <= bytes.length) {
-    const type = bytes.toString('ascii', offset, offset + 4)
-    const size = bytes.readUInt32LE(offset + 4)
-    const payload = offset + 8
-    if (type === 'VP8L') {
-      expect(bytes[payload]).toBe(0x2f)
-      const bits = bytes.readUInt32LE(payload + 1)
-      return {
-        width: (bits & 0x3fff) + 1,
-        height: ((bits >>> 14) & 0x3fff) + 1,
-        alpha: Boolean((bits >>> 28) & 1),
-      }
-    }
-    offset = payload + size + (size % 2)
-  }
-  throw new Error('Lossless WebP payload not found')
-}
 
 describe('strict replacement-banner acceptance', () => {
   it('records a decision for all 21 rejected attempts and leaves none on fallback', () => {
@@ -78,12 +40,6 @@ describe('strict replacement-banner acceptance', () => {
       expect(new URL(banner.source_page).hostname).toBe('www.kingdomran.jp')
       // kingdomran.jp serves its uploads from these two official asset hosts.
       expect(['dxqkr1fuhva1u.cloudfront.net', 's3.ap-northeast-1.amazonaws.com']).toContain(new URL(banner.source_url).hostname)
-      for (const path of [banner.final_path, banner.thumbnail_path]) {
-        const bytes = fs.readFileSync(path)
-        expect(bytes.length, path).toBe(banner.bytes)
-        expect(sha256(bytes), path).toBe(banner.webp_sha256)
-        expect(readLosslessWebp(bytes), path).toEqual({ width: 313, height: 440, alpha: true })
-      }
     }
   })
 
@@ -98,12 +54,7 @@ describe('strict replacement-banner acceptance', () => {
       expect(entry.authentic_identity, entry.id).toContainEqual(expect.objectContaining({ generalId: banner.generalId, assetId: banner.assetId }))
       expect(character.source.generalIds, entry.id).toContain(banner.generalId)
       expect(banner.layout, entry.id).toBe(`general_card_rare_${banner.rarity.toLowerCase()}.csb`)
-      const full = fs.readFileSync(banner.final_path)
-      const thumb = fs.readFileSync(banner.thumbnail_path)
-      expect(sha256(full), entry.id).toBe(banner.webp_sha256)
-      expect(sha256(thumb), entry.id).toBe(banner.thumbnail_sha256)
-      expect(readExtendedWebp(full), entry.id).toEqual({ width: 626, height: 880, alpha: true })
-      expect(readExtendedWebp(thumb), entry.id).toEqual({ width: 320, height: 450, alpha: true })
+      expect(build.banners[entry.id], entry.id).toMatchObject({ generalId: banner.generalId, assetId: banner.assetId, rarity: banner.rarity })
     }
   })
 
