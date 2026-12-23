@@ -1,5 +1,5 @@
 {
-  "snapshot": "v8.9.0_20261125_61c98a09",
+  "snapshot": "v8.10.0_20261223_a9cfa135",
   "source": "mstUnionConquestGenerals.chiefGeneralSkillId / tacticianSkillId",
   "skills": [
     {
@@ -955,6 +955,138 @@
             "target": "Ally Kanmei Army",
             "effect": "HP Recovery 20%",
             "duration": null
+          }
+        ]
+      }
+    },
+    {
+      "owner_id": "seikai",
+      "characterId": 147,
+      "ownerName": "Seikai",
+      "ownerNameJp": "成恢",
+      "ownerIcon": "/icons/Seikai.webp",
+      "role": "Leader",
+      "role_jp": "総大将",
+      "sourceField": "chiefGeneralSkillId",
+      "unlockSkillGroupId": 1,
+      "skill": {
+        "cwId": 917,
+        "textId": 916,
+        "name_en": "Crisis Aversion",
+        "name_jp": "危機回避",
+        "type": "Leader",
+        "roleSkill": true,
+        "mp": 2000,
+        "skillType": 2,
+        "timing": 1,
+        "mainIconId": 405,
+        "subIconIds": [
+          148,
+          3,
+          188,
+          160
+        ],
+        "effectIds": [
+          3721,
+          3447,
+          3722,
+          3128,
+          3723
+        ],
+        "effects": [
+          {
+            "condition": null,
+            "target": "Other ally [Han]",
+            "effect": "Provoke",
+            "duration": "12 turns"
+          },
+          {
+            "condition": null,
+            "target": "Ally [Han]",
+            "effect": "DEF Up 80%",
+            "duration": null
+          },
+          {
+            "condition": null,
+            "target": "Ally [Han]",
+            "effect": "DEF Penetration Resistance Up 40%",
+            "duration": null
+          }
+        ]
+      }
+    },
+    {
+      "owner_id": "denrimi",
+      "characterId": 250,
+      "ownerName": "Denrimi",
+      "ownerNameJp": "田里弥",
+      "ownerIcon": "/icons/Denrimi.webp",
+      "role": "Strategist",
+      "role_jp": "軍師",
+      "sourceField": "tacticianSkillId",
+      "unlockSkillGroupId": 2,
+      "skill": {
+        "cwId": 918,
+        "textId": 917,
+        "name_en": "Unity of Hard and Soft",
+        "name_jp": "剛柔一体",
+        "type": "Strategist",
+        "roleSkill": true,
+        "mp": 1000,
+        "skillType": 2,
+        "timing": 1,
+        "mainIconId": 404,
+        "subIconIds": [
+          147,
+          2,
+          231,
+          3,
+          4,
+          7,
+          109
+        ],
+        "effectIds": [
+          1713,
+          1019,
+          3724,
+          1020,
+          3274,
+          3725,
+          3726,
+          3727,
+          3728,
+          3729
+        ],
+        "effects": [
+          {
+            "condition": null,
+            "target": "Self",
+            "effect": "Less Likely to be Targeted",
+            "duration": null
+          },
+          {
+            "condition": null,
+            "target": "Ally Ousen Army",
+            "effect": "ATK Up, DEF Up 20%",
+            "duration": null
+          },
+          {
+            "condition": null,
+            "target": "Ally Ousen Army",
+            "effect": "Continuous HP Recovery 10%",
+            "duration": "6 turns"
+          },
+          {
+            "condition": null,
+            "target": "Ally Ousen Army",
+            "effect": "Continuous Morale Recovery 5%",
+            "duration": "6 turns"
+          },
+          {
+            "condition": null,
+            "target": "All enemy [General]",
+            "effect": "HP Seal 100%",
+            "duration": "6 turns"
           }
         ]
       }

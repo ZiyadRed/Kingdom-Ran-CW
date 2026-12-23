@@ -28,9 +28,11 @@ simulator uses the UR fallback (`stats_fallback_rarity: "UR"`).
 
 ## CW skills
 
-All three CW skills are **pending_source**: null canonical IDs, names and
-descriptions copied verbatim from the announcement, and effect rows written in
-the site's existing shapes:
+Names and descriptions were copied verbatim from the announcement, with effect
+rows in the site's existing shapes. The rows started as `pending_source`; the
+Ver8.10.0 master (`v8.10.0_20261223_a9cfa135`) assigns character 267 skills 906,
+907 and 389 (text IDs 905, 906, 389) with identical text, so all three are now
+**exact**:
 
 | Slot | Skill | Type | Rows |
 |---:|---|---|---|
@@ -38,10 +40,8 @@ the site's existing shapes:
 | 2 | 豊衣足食 Well Fed and Clothed | Strategy | Surviving Ally [Zhao] HP Recovery 30%; Ally [Zhao] "Poison" Resistance 50%; Ally [Zhao] Status Effect Immunity (excl. Provoke), 1 time |
 | 3 | 体力強化・特大改【盾兵】 | Internal Affairs | Ally [Shield] Max HP Up 22.8% in CW, even when not deployed |
 
-Slot 3 is word-for-word canonical skill 389 (Ouken, Keibin), but the master does
-not yet assign it to character 267, so it stays unassigned like the other two.
-No new effect shape was needed: every row already renders in JA/AR/FR. Promote
-the three rows to `exact` once the Ver8.10.0 data is acquired.
+Slot 3 is the shared canonical skill 389 (Ouken, Keibin). No new effect shape was
+needed: every row already renders in JA/AR/FR.
 
 ## Buff Tracker
 
@@ -56,9 +56,13 @@ is listed: generals 565/566 have no `mstUnitSecondSkillGenerals` binding yet.
 ## Artwork
 
 The banner is the official **LG** card (313×440 PNG from the announcement, SHA-256
-recorded), the highest form, as for Roen, Chouyou and Koujun. Design 235 is not in
-the December 9 acquisition, so there is no native icon or game-file card art; the
-portrait fallback uses the card.
+recorded), the highest form, as for Roen, Chouyou and Koujun.
+
+The icon is the native LG icon from the Ver8.10.0 data (`v8.10.0_20261223_a9cfa135`):
+LG general 566 -> asset 670 -> design 235, image 2 -> `character/icon/cg235_i02.png`,
+converted losslessly to `public/icons/Choukihaku.webp` (120×120, RGBA pixels
+identical). Before December 23 design 235 was not in the data, so the portrait used
+the card.
 
 Owner request: upscale to the standard banner size. Most banners are 626×880, so
 the card was upscaled ×4 with Real-ESRGAN `realesrgan-x4plus-anime` (RGB, with

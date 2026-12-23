@@ -53,14 +53,14 @@ except ImportError:  # pragma: no cover - environment guard
 # "<name>:<UPPERCASE_SHA256>\n" for masters_001..005, in order.
 MASTER_FILES = [f"masters_00{i}.bin" for i in range(1, 6)]
 EXPECTED_MASTER_SHA256 = {
-    "masters_001.bin": "B9D01724191CDE6C9F3D7E25E9FEE432A1DA87D1A9B372538C6C525C1E83FD63",
-    "masters_002.bin": "FC74517FE58062AD2FD4B01C18EDEF12F9F684229622DBB5E8B833E8574E4772",
-    "masters_003.bin": "DC421DD7F24E392E6418127B7888C3E1534795604DC5681792911783FF2795E4",
-    "masters_004.bin": "4EA06A2BB1B1399B7C8A98EFD0FCF9454818B2D1D2DEC9ED0F4B36C8385163BD",
-    "masters_005.bin": "A493419ED998DE8ED9F068E67878177EFA1A6C432369F4A74C5C6AAE674377C8",
+    "masters_001.bin": "8830B6ACF3FE73DBD292F943A9B5402BABBC7FC225216766E3E2D103013FE5BA",
+    "masters_002.bin": "36263A678152AD0563EF456F4E77B2F73C36EDF44D983C522F97C5F4D5FCA517",
+    "masters_003.bin": "2402EBA19E173507B075276B8E23011D8065ADA2DEAD5A26AC70CF4534886641",
+    "masters_004.bin": "005121AF3B14BED52386F6EF72085822B6AC41C7EC4D6CDC355BB1FCF15AD7A7",
+    "masters_005.bin": "ECBFD07F424A9616ECC0011770023B04F7D0EE9520491EAF6564279EA4378D4F",
 }
 EXPECTED_SNAPSHOT_SHA256 = (
-    "4D1E929F87D54FD0D977A76F65F787C9D527555FDB22475C2F4F45E52B968F93"
+    "09F0359BDCED9AD6D4E22C83BF07102E4933ABB729A723916CF74879EAE13B65"
 )
 EXPECTED_MANIFEST_BYTES = 405
 
@@ -69,8 +69,8 @@ EXPECTED_MANIFEST_BYTES = 405
 # is hashed independently and its hash recorded in the artifact and provenance.
 STBL_TABLES = [
     # (stbl filename, output artifact, expected entry count)
-    ("MsgUnionConquestSkillName.stbl", "skill_name.raw.json", 905),
-    ("MsgUnionConquestSkillDesc.stbl", "skill_desc.raw.json", 905),
+    ("MsgUnionConquestSkillName.stbl", "skill_name.raw.json", 918),
+    ("MsgUnionConquestSkillDesc.stbl", "skill_desc.raw.json", 918),
     ("MsgUnitGeneralRubyName.stbl", "general_ruby.raw.json", 654),
     ("MsgUnitGeneralName.stbl", "general_name.raw.json", 654),
     ("MsgUnionConquestSkillEffectDesc.stbl", "skill_effect_desc.raw.json", 1020),
@@ -387,8 +387,8 @@ def update_provenance(snapshot: dict, stbl_meta: list[dict], decrypted_dir: Path
     prov = json.loads(path.read_text(encoding="utf-8"))
 
     prov["sourceSnapshot"]["manifestSha256"] = snapshot["snapshot"]
-    prov["sourceSnapshot"]["snapshotLabel"] = "v8.9.0_20261125_61c98a09"
-    prov["sourceSnapshot"]["snapshotDate"] = "2026-11-25"
+    prov["sourceSnapshot"]["snapshotLabel"] = "v8.10.0_20261223_a9cfa135"
+    prov["sourceSnapshot"]["snapshotDate"] = "2026-12-23"
     prov["sourceSnapshot"]["sourceRoot"] = str(decrypted_dir)
     prov["sourceSnapshot"]["decoder"] = DECODER_METADATA
     prov["sourceSnapshot"]["masterFiles"] = snapshot["files"]
@@ -523,8 +523,8 @@ def main() -> int:
     provenance_path = REPO_ROOT / "data/source/_provenance.json"
     expected_provenance = json.loads(provenance_path.read_text(encoding="utf-8"))
     expected_provenance["sourceSnapshot"]["manifestSha256"] = snapshot["snapshot"]
-    expected_provenance["sourceSnapshot"]["snapshotLabel"] = "v8.9.0_20261125_61c98a09"
-    expected_provenance["sourceSnapshot"]["snapshotDate"] = "2026-11-25"
+    expected_provenance["sourceSnapshot"]["snapshotLabel"] = "v8.10.0_20261223_a9cfa135"
+    expected_provenance["sourceSnapshot"]["snapshotDate"] = "2026-12-23"
     expected_provenance["sourceSnapshot"]["sourceRoot"] = str(decrypted)
     expected_provenance["sourceSnapshot"]["decoder"] = DECODER_METADATA
     expected_provenance["sourceSnapshot"]["masterFiles"] = snapshot["files"]

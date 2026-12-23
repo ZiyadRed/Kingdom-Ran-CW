@@ -67,7 +67,15 @@
           "sourceSha256": "81FC6C6D58CBD711C0CD28A6D8A40DA09735C4C9626CB1AE6F7905C84DAFD650",
           "note": "Not used: the banner shows the highest form (LG), as for Roen, Chouyou and Koujun."
         },
-        "iconNote": "Native icon unavailable: design 235 (assets 669/670) is not in the December 9 acquisition. The portrait fallback uses the card."
+        "icon": {
+          "source": "character/icon/cg235_i02.png",
+          "snapshot": "v8.10.0_20261223_a9cfa135",
+          "sourceSha256": "2490B8ADAC7C3905AAF38562DF564A4F29F1713864F6899591EEE278716C4B8C",
+          "output": "public/icons/Choukihaku.webp",
+          "outputSha256": "d71610d30ddbfab581508493fd08e5cd32c072cf17f9d1a3306b135a8d5e55a1",
+          "lossless": true,
+          "note": "LG general 566 -> asset 670 -> design 235, image 2. Native 120x120 icon converted to lossless WebP; RGBA pixels identical. The December 9 acquisition had no design 235."
+        }
       },
       "cwSkills": [
         {

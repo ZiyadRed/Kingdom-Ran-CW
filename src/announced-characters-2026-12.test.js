@@ -31,14 +31,18 @@ describe('December 21 announcement: Choukihaku', () => {
     }
   })
 
-  it('keeps the announced CW kit pending_source until the Ver8.10.0 master assigns it', () => {
+  it('maps the announced CW kit to the Ver8.10.0 master IDs, whose text matches the announcement verbatim', () => {
+    const exactIds = { choukihaku: [[906, 905], [907, 906], [389, 389]] }
     for (const source of announcement.characters) {
       const character = CHAR_BY_ID[source.id]
       expect(character.skills.map(skill => skill.name_jp)).toEqual(source.cwSkills.map(skill => skill.nameJp))
       for (const [index, skill] of source.cwSkills.entries()) {
+        const [skillId, textId] = exactIds[source.id][index]
         expect(sourceMap.skills[`${source.id}#${index}`]).toMatchObject({
-          status: 'pending_source', characterId: source.characterId, skillId: null, textId: null, sourceSlot: index + 1, sourceNameJp: skill.nameJp,
+          status: 'exact', characterId: source.characterId, skillId, textId, sourceSlot: index + 1, sourceNameJp: skill.nameJp,
         })
+        expect(rawSkillNames.values[textId]).toBe(skill.nameJp)
+        expect(rawSkillDescs.values[textId]).toBe(skill.descriptionJp)
       }
     }
     // The shared shield-HP passive is word-for-word canonical skill 389, already carried by Ouken and Keibin.
@@ -87,6 +91,13 @@ describe('December 21 announcement: Choukihaku', () => {
       expect(size(full)).toEqual([artwork.outputWidth, artwork.outputHeight])
       expect(size(thumb)).toEqual([320, 450])
       expect(existsSync(`public/og/characters/${id}.jpg`)).toBe(true)
+    }
+  })
+
+  it('serves the native LG game icon', () => {
+    for (const { id, artwork } of announcement.characters) {
+      expect(CHAR_BY_ID[id].icon).toContain('/icons/Choukihaku.webp')
+      expect(createHash('sha256').update(readFileSync(artwork.icon.output)).digest('hex')).toBe(artwork.icon.outputSha256)
     }
   })
 })

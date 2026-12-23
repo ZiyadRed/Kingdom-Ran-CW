@@ -6,6 +6,7 @@
     "country": "zhao",
     "rarity": "UR",
     "image": "/persos/choukihaku.webp",
+    "icon": "/icons/Choukihaku.webp",
     "skills": [
       {
         "name_en": "HP Recovery [Red Elephant]",

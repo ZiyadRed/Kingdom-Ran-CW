@@ -45,13 +45,13 @@ const AMBIGUOUS_KEYS = []
 // `coveredProjectRows` counts the deterministic project rows they serve.
 const EXPECTED = {
   skills: 682,
-  deterministic: 679,
-  canonicalSkills: 617,
+  deterministic: 682,
+  canonicalSkills: 619,
   ambiguous: 0,
   // Rows for characters announced before their master data ships stay
-  // pending_source with null canonical IDs. Choukihaku's three December 21
-  // announcement rows wait for the Ver8.10.0 master.
-  pending: 3,
+  // pending_source with null canonical IDs. Choukihaku was promoted with the
+  // Ver8.10.0 (2026-12-23) master, so none remain.
+  pending: 0,
   characters: 215,
   readingsAvailable: 194,
   readingsMissing: 21,

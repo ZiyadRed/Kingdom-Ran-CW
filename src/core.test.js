@@ -229,6 +229,47 @@ describe('Souha Leader / Strategist staging', () => {
     expect(calcCharBuffs(kanmei,team,[],false,true)['HP Recovery']?.up).toBe(20)
     expect(calcCharBuffs(shin,team,[],false,true)['Critical Damage']).toBeUndefined()
   })
+  it('applies Seikai Han DEF and DEF Penetration Resistance, provoking with every other Han general', () => {
+    const seikai = applyMask(findCharByName('Seikai'), {n:0, s6:false, role:true})
+    const strip = name => ({...findCharByName(name), skills:[], roleSkill:null})
+    const chouin = strip('Chouin')
+    const shin = strip('Shin')
+    const team = [seikai, chouin, shin]
+    expect(seikai.roleSkill).toMatchObject({cwId:917, textId:916, type:'Leader'})
+    for(const member of [seikai, chouin]){
+      const buffs = calcCharBuffs(member,team,[],false,true)
+      expect(buffs.DEF?.up).toBe(80)
+      expect(buffs['DEF Penetration Resistance']?.up).toBe(40)
+    }
+    // 自身以外の味方韓国武将: Seikai never provokes himself.
+    expect(calcCharBuffs(chouin,team,[],false,true).Provoke?.up).toBe(1)
+    expect(calcCharBuffs(seikai,team,[],false,true).Provoke).toBeUndefined()
+    for(const stat of ['DEF','DEF Penetration Resistance','Provoke']) expect(calcCharBuffs(shin,team,[],false,true)[stat]).toBeUndefined()
+  })
+  it('applies Denrimi Ousen Army buffs and recovery, his own low targeting and the enemy healing block', () => {
+    const denrimi = applyMask(findCharByName('Denrimi'), {n:0, s6:false, role:true})
+    const strip = name => ({...findCharByName(name), skills:[], roleSkill:null})
+    const ousen = strip('Ousen')
+    const shin = strip('Shin')
+    const team = [denrimi, ousen, shin]
+    expect(denrimi.roleSkill).toMatchObject({cwId:918, textId:917, type:'Strategist'})
+    for(const member of [denrimi, ousen]){
+      const buffs = calcCharBuffs(member,team,[],false,true)
+      expect(buffs.ATK?.up).toBe(20)
+      expect(buffs.DEF?.up).toBe(20)
+      expect(buffs['Continuous HP Recovery']?.up).toBe(10)
+      expect(buffs['Continuous Morale Recovery']?.up).toBe(5)
+    }
+    expect(calcCharBuffs(denrimi,team,[],false,true)['Less Likely to be Targeted']?.up).toBe(1)
+    expect(calcCharBuffs(ousen,team,[],false,true)['Less Likely to be Targeted']).toBeUndefined()
+    for(const stat of ['ATK','DEF','Continuous HP Recovery','Continuous Morale Recovery']) expect(calcCharBuffs(shin,team,[],false,true)[stat]).toBeUndefined()
+    // A chance to apply a status is listed as conditional, never added to enemy totals.
+    const enemy = calcTeamEnemyDebuffs(team)
+    expect(enemy['All enemies']).toBeUndefined()
+    expect(enemy.meta.conditionalEffects).toEqual([
+      expect.objectContaining({stat:'HP Recovery Nullification',valueMeaning:{kind:'chance',rate:100}}),
+    ])
+  })
 })
 
 // Enemy debuffs (the "↓ Enemy …" rows) must honour the same conditions the

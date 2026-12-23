@@ -27,8 +27,8 @@ const readings = J('data/generated/ja/character_readings.json')
 const provenance = J('data/source/_provenance.json')
 const skillMap = J('data/source/cw_skills.map.json')
 const deterministicRows = Object.values(skillMap.skills).filter(entry => ['exact', 'resolved'].includes(entry.status))
-// Choukihaku: announcement-only until the Ver8.10.0 master data is acquired.
-const pendingKeys = ['choukihaku#0', 'choukihaku#1', 'choukihaku#2']
+// Choukihaku was promoted to exact from the Ver8.10.0 (2026-12-23) master.
+const pendingKeys = []
 
 const characters = []
 for (const f of readdirSync(join(root, 'data/characters'))) {
@@ -38,8 +38,8 @@ for (const f of readdirSync(join(root, 'data/characters'))) {
 
 describe('raw STBL snapshots', () => {
   it.each([
-    ['skill name', skillName, 'MsgUnionConquestSkillName.stbl', 905],
-    ['skill desc', skillDesc, 'MsgUnionConquestSkillDesc.stbl', 905],
+    ['skill name', skillName, 'MsgUnionConquestSkillName.stbl', 918],
+    ['skill desc', skillDesc, 'MsgUnionConquestSkillDesc.stbl', 918],
     ['general ruby', generalRuby, 'MsgUnitGeneralRubyName.stbl', 654],
     ['effect desc', effectDesc, 'MsgUnionConquestSkillEffectDesc.stbl', 1020],
   ])('%s is a verbatim table of the expected size', (_label, doc, table, count) => {

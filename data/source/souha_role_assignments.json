@@ -1,6 +1,6 @@
 {
-  "snapshot": "v8.9.0_20261125_61c98a09",
-  "manifestSha256": "4D1E929F87D54FD0D977A76F65F787C9D527555FDB22475C2F4F45E52B968F93",
+  "snapshot": "v8.10.0_20261223_a9cfa135",
+  "manifestSha256": "09F0359BDCED9AD6D4E22C83BF07102E4933ABB729A723916CF74879EAE13B65",
   "assignments": [
     {
       "characterId": 16,
@@ -43,6 +43,12 @@
       "sourceField": "chiefGeneralSkillId",
       "skillId": 890,
       "textId": 889
+    },
+    {
+      "characterId": 147,
+      "sourceField": "chiefGeneralSkillId",
+      "skillId": 917,
+      "textId": 916
     },
     {
       "characterId": 149,
@@ -97,6 +103,12 @@
       "sourceField": "tacticianSkillId",
       "skillId": 860,
       "textId": 859
+    },
+    {
+      "characterId": 250,
+      "sourceField": "tacticianSkillId",
+      "skillId": 918,
+      "textId": 917
     }
   ],
   "profiles": [
@@ -336,6 +348,40 @@
       "skill9id": 0,
       "skill10id": 0,
       "chiefGeneralSkillId": 890,
+      "tacticianSkillId": 0
+    },
+    {
+      "id": 147,
+      "characterId": 147,
+      "defPenetrateRate": 0,
+      "maxMp": 2880,
+      "criticalRate": 500,
+      "criticalDamageRate": 15000,
+      "hitRate": 10000,
+      "dodgeRate": 0,
+      "adAttributeSlay": 13000,
+      "daAttributeSlay": 7000,
+      "generalExpGroupId": 1,
+      "chiefGeneralUnlockSkillGroupId": 1,
+      "tacticianUnlockSkillGroupId": 0,
+      "generalUpgradeGroupId": 1,
+      "generalUpgradeExclusiveGroupIds": "0",
+      "generalGrowthGroupId": 10,
+      "generalKillDecayId": 4,
+      "maxUpgradeLv": 3,
+      "advancedMaxUpgradeLv": 3,
+      "advancedMaxUpgradeLvPublicTime": -1,
+      "skill1id": 61,
+      "skill2id": 357,
+      "skill3id": 358,
+      "skill4id": 0,
+      "skill5id": 0,
+      "skill6id": 0,
+      "skill7id": 0,
+      "skill8id": 0,
+      "skill9id": 0,
+      "skill10id": 0,
+      "chiefGeneralSkillId": 917,
       "tacticianSkillId": 0
     },
     {
@@ -677,6 +723,40 @@
       "skill10id": 0,
       "chiefGeneralSkillId": 0,
       "tacticianSkillId": 0
+    },
+    {
+      "id": 250,
+      "characterId": 250,
+      "defPenetrateRate": 0,
+      "maxMp": 2880,
+      "criticalRate": 500,
+      "criticalDamageRate": 15000,
+      "hitRate": 10000,
+      "dodgeRate": 0,
+      "adAttributeSlay": 13000,
+      "daAttributeSlay": 7000,
+      "generalExpGroupId": 1,
+      "chiefGeneralUnlockSkillGroupId": 0,
+      "tacticianUnlockSkillGroupId": 2,
+      "generalUpgradeGroupId": 1,
+      "generalUpgradeExclusiveGroupIds": "0",
+      "generalGrowthGroupId": 6,
+      "generalKillDecayId": 4,
+      "maxUpgradeLv": 3,
+      "advancedMaxUpgradeLv": 3,
+      "advancedMaxUpgradeLvPublicTime": -1,
+      "skill1id": 745,
+      "skill2id": 746,
+      "skill3id": 747,
+      "skill4id": 0,
+      "skill5id": 0,
+      "skill6id": 0,
+      "skill7id": 0,
+      "skill8id": 0,
+      "skill9id": 0,
+      "skill10id": 0,
+      "chiefGeneralSkillId": 0,
+      "tacticianSkillId": 918
     }
   ]
 }

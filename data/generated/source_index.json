@@ -117,16 +117,16 @@
       "skillId": 897
     },
     "choukihaku#0": {
-      "status": "pending_source",
-      "skillId": null
+      "status": "exact",
+      "skillId": 906
     },
     "choukihaku#1": {
-      "status": "pending_source",
-      "skillId": null
+      "status": "exact",
+      "skillId": 907
     },
     "choukihaku#2": {
-      "status": "pending_source",
-      "skillId": null
+      "status": "exact",
+      "skillId": 389
     },
     "jinou#0": {
       "status": "exact",

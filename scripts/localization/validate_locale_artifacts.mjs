@@ -26,21 +26,21 @@ const has = (p) => existsSync(join(root, p))
 
 // Multiple deterministic project rows can share a canonical CW skillId.
 // Assert project coverage and distinct canonical entries independently.
-const PENDING_KEYS = ['choukihaku#0', 'choukihaku#1', 'choukihaku#2']
+const PENDING_KEYS = []
 const EXPECTED_PROJECT_SKILLS = 682
-const EXPECTED_DETERMINISTIC = 679
-const EXPECTED_CANONICAL_SKILLS = 617
+const EXPECTED_DETERMINISTIC = 682
+const EXPECTED_CANONICAL_SKILLS = 619
 const EXPECTED_AMBIGUOUS = 0
-// Choukihaku: announcement-only until the Ver8.10.0 master data is acquired.
-const EXPECTED_PENDING = 3
+// Choukihaku was promoted to exact from the Ver8.10.0 (2026-12-23) master.
+const EXPECTED_PENDING = 0
 const EXPECTED_CHARACTERS = 215
 const EXPECTED_READINGS_AVAILABLE = 194
 const EXPECTED_READINGS_MISSING = 21
 const AMBIGUOUS_KEYS = []
 
 const RAW_TABLES = [
-  ['skill_name.raw.json', 'MsgUnionConquestSkillName.stbl', 905],
-  ['skill_desc.raw.json', 'MsgUnionConquestSkillDesc.stbl', 905],
+  ['skill_name.raw.json', 'MsgUnionConquestSkillName.stbl', 918],
+  ['skill_desc.raw.json', 'MsgUnionConquestSkillDesc.stbl', 918],
   ['general_ruby.raw.json', 'MsgUnitGeneralRubyName.stbl', 654],
   ['general_name.raw.json', 'MsgUnitGeneralName.stbl', 654],
   ['skill_effect_desc.raw.json', 'MsgUnionConquestSkillEffectDesc.stbl', 1020],

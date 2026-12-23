@@ -23,7 +23,7 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..', '..')
 const J = (p) => JSON.parse(readFileSync(join(root, p), 'utf-8'))
 
 // ── Phase 1 character expectations ───────────────────────────────────────────
-const PENDING_KEYS = ['choukihaku#0', 'choukihaku#1', 'choukihaku#2']
+const PENDING_KEYS = []
 const EXPECTED_TOTAL = 215
 const EXPECTED_EXACT = 204
 const EXPECTED_RESOLVED = 11
@@ -31,15 +31,14 @@ const EXPECTED_RESOLVED = 11
 // ── Phase 2 CW-skill expectations ────────────────────────────────────────────
 const EXPECTED_SKILLS = 682
 const EXPECTED_SKILL_AMBIGUOUS = 0
-const EXPECTED_SKILL_DETERMINISTIC = 679
+const EXPECTED_SKILL_DETERMINISTIC = 682
 const EXPECTED_BASE = 645
 const EXPECTED_SCENE_CARD_RANK = 37
 const AMBIGUOUS_KEYS = []
 
-// Choukihaku (267) CW kit comes from the December 21 announcement: the
-// December 9 acquisition still assigns him generic skill 1, so these three rows
-// stay pending_source with null canonical IDs until the Ver8.10.0 data lands.
-const EXPECTED_SKILL_PENDING = 3
+// Choukihaku (267) was promoted to exact from the Ver8.10.0 (2026-12-23) master;
+// no announcement-only rows remain.
+const EXPECTED_SKILL_PENDING = 0
 const roleSource = J('data/source/souha_role_assignments.json')
 const EXPECTED_ROLE_SKILLS = roleSource.assignments.length
 
