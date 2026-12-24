@@ -143,7 +143,24 @@ test('Japanese basics uses the official Japanese FAQ images', async ({ page, pat
   test.skip(locale !== 'ja')
   await page.goto(path('/'))
   await settle(page)
-  await expect(page.locator('.home-guide-map-ja img')).toHaveAttribute('src', '/guide/basics-map-ja.png')
+  // Home shows a lighter copy of the same official picture.
+  await expect(page.locator('.home-guide-map-ja img')).toHaveAttribute('src', '/guide/previews/basics-map-ja.webp')
+  const difference = await page.evaluate(async sources => {
+    const [original, preview] = await Promise.all(sources.map(async src => {
+      const image = new Image()
+      image.src = src
+      await image.decode()
+      const canvas = Object.assign(document.createElement('canvas'), { width: image.naturalWidth, height: image.naturalHeight })
+      const context = canvas.getContext('2d')
+      context.drawImage(image, 0, 0)
+      return { size: `${canvas.width}x${canvas.height}`, data: context.getImageData(0, 0, canvas.width, canvas.height).data }
+    }))
+    if (original.size !== preview.size) return `${original.size} vs ${preview.size}`
+    let total = 0
+    for (let i = 0; i < original.data.length; i += 1) total += Math.abs(original.data[i] - preview.data[i])
+    return total / original.data.length
+  }, ['/guide/basics-map-ja.png', '/guide/previews/basics-map-ja.webp'])
+  expect(difference).toBeLessThan(6)
 
   await page.goto(path('/guide/basics'))
   await settle(page)

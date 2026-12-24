@@ -559,6 +559,18 @@
           "source_id": "ura:227:10378",
           "ownership_id": "buff_cdd6ad66065b43c6a23e8a385d7f55a5",
           "skill_layer": "ura"
+        },
+        {
+          "name": "Youka",
+          "name_jp": "姚賈",
+          "character_id": "youka",
+          "characterId": 238,
+          "faction": "qin",
+          "type": "UR",
+          "value": 5.0,
+          "skill_layer": "ura",
+          "source_id": "ura:238:10378",
+          "ownership_id": "buff_0729f178a0334d8783058f0c27466cc4"
         }
       ],
       "Defense": [

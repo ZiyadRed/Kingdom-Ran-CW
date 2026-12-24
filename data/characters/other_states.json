@@ -690,7 +690,7 @@
         "type": "Combat",
         "effects": [
           {
-            "condition": "Enemy with highest DEF",
+            "condition": "Enemy [General] with highest DEF",
             "target": "1 enemy [General]",
             "effect": "150% Damage",
             "duration": null
@@ -740,7 +740,7 @@
         "type": "Combat",
         "effects": [
           {
-            "condition": "Enemy with highest DEF",
+            "condition": "Enemy [General] with highest DEF",
             "target": "1 enemy [General]",
             "effect": "170% Damage",
             "duration": null
@@ -789,7 +789,7 @@
             "duration": null
           },
           {
-            "condition": "Enemy with highest ATK",
+            "condition": "Enemy [General] with highest ATK",
             "target": "1 enemy [General]",
             "effect": "150% Damage",
             "duration": null
@@ -845,7 +845,7 @@
             "duration": null
           },
           {
-            "condition": "Enemy with highest ATK",
+            "condition": "Enemy [General] with highest ATK",
             "target": "1 enemy [General]",
             "effect": "170% Damage",
             "duration": null

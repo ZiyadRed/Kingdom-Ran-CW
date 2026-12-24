@@ -144,3 +144,11 @@ html[dir="rtl"] .guide-contents-toggle { text-align: right; }
 /* Direction-bearing arrow icons point toward the reading direction. */
 html[dir="rtl"] .ui-icon-arrow { transform: scaleX(-1); }
 html[dir="rtl"] .home-task-links a:hover .ui-icon-arrow { transform: translateX(-3px) scaleX(-1); }
+
+/* Arabic letters reach higher and lower than Latin capitals, so the hero's
+   tight line spacing made the title lines touch. */
+html[lang="ar"] .home-hero h1 { line-height: 1.32; }
+html[dir="rtl"] .fac-active { box-shadow: inset -3px 0 var(--terra); }
+
+/* レアリティ is one word: keep it on one line in the cost table. */
+html[lang="ja"] .tc-cost-table th:first-child { width: 22%; white-space: nowrap; }

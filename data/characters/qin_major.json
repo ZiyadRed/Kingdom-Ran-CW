@@ -1515,7 +1515,7 @@
           {
             "condition": "When repairing CW [Siege Weapon]",
             "target": "[Siege Weapon] repair",
-            "effect": "[Siege Weapon] repair Coin Consumption Down 7.4%",
+            "effect": "Currency Cost Down 7.4%",
             "duration": null
           }
         ]

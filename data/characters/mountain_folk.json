@@ -808,8 +808,8 @@
         "effects": [
           {
             "condition": "When repairing CW [Siege Weapon]",
-            "target": "Self",
-            "effect": "[Siege Weapon] repair Ore Consumption Down 2.7%",
+            "target": "[Siege Weapon] repair",
+            "effect": "Ore Cost Down 2.7%",
             "duration": null
           }
         ]
@@ -966,8 +966,8 @@
         "effects": [
           {
             "condition": "When repairing CW [Siege Weapon]",
-            "target": "Self",
-            "effect": "[Siege Weapon] repair Material Consumption Down 5.5%",
+            "target": "[Siege Weapon] repair",
+            "effect": "Material Cost Down 5.5%",
             "duration": null
           }
         ]

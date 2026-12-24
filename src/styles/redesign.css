@@ -563,6 +563,8 @@ textarea {
 .side-lbl { min-height: 48px; padding: 10px 14px; background: var(--sur); }
 .slot-filled,
 .slot-empty { min-height: 58px; border-radius: 0; border-inline: 0; border-bottom: 1px solid var(--bdr); background: transparent; }
+.slot-filled,
+.slot-empty { margin-bottom: 0; border-top: 0; }
 .slot-filled:last-child,
 .slot-empty:last-child { border-bottom: 0; }
 .slot-filled { padding: 9px 12px; }
@@ -699,7 +701,7 @@ textarea {
 .tc-summary,
 .cwstats-team,
 .castle-points-card { border-radius: var(--radius-md); box-shadow: none; }
-.tc-summary { border-left-width: 3px; }
+.tc-summary { border-inline-start-width: 3px; }
 .cwstats-page-head,
 .tc-head { margin-bottom: 24px; }
 .cwstats-team { overflow: visible; }
@@ -728,7 +730,7 @@ textarea {
   border-radius: 7px;
   background: var(--sur);
   color: var(--navy);
-  text-align: left;
+  text-align: start;
 }
 .cwstats-roster-slot {
   display: grid;
@@ -747,7 +749,7 @@ textarea {
 .cwstats-roster-index {
   position: absolute;
   top: 5px;
-  right: 7px;
+  inset-inline-end: 7px;
   color: var(--txt3);
   font-size: 9px;
   font-weight: 900;
@@ -792,7 +794,7 @@ textarea {
   align-items: center;
   gap: 7px;
   border-style: dashed;
-  text-align: left;
+  text-align: start;
 }
 .cwstats-roster .cwstats-empty-mark { width: 28px; height: 28px; font-size: 17px; }
 .cwstats-roster .cwstats-empty-slot strong { font-size: 11px; }
@@ -945,7 +947,7 @@ textarea {
   .home-guide-preview { width: calc(100% - 32px); margin-top: 36px; padding: 22px; border-radius: var(--radius-md); }
   .home-guide-list { grid-template-columns: 1fr; }
   .home-guide-list a { display: grid; grid-template-columns: 116px minmax(0, 1fr); align-items: center; }
-  .home-guide-list img { height: 74px; aspect-ratio: auto; border: 0; border-right: 1px solid var(--bdr); }
+  .home-guide-list img { height: 74px; aspect-ratio: auto; border: 0; border-inline-end: 1px solid var(--bdr); }
 
   .main-page,
   .buffs-page,
@@ -1031,7 +1033,7 @@ textarea {
     border-radius: 6px;
     background: transparent;
     color: var(--navy);
-    text-align: left;
+    text-align: start;
   }
   .builder-buff-toggle > span:first-child { display: grid; gap: 1px; }
   .builder-buff-toggle strong { font-size: 12px; }
@@ -1124,7 +1126,7 @@ textarea {
     gap: 3px;
     text-align: center;
   }
-  .cwstats-roster-index { top: 3px; right: 4px; font-size: 8px; }
+  .cwstats-roster-index { top: 3px; inset-inline-end: 4px; font-size: 8px; }
   .cwstats-roster-avatar { width: 34px !important; height: 34px !important; }
   .cwstats-roster-copy { display: block; width: 100%; align-self: auto; }
   .cwstats-roster-copy strong { display: block; font-size: 9.5px; }

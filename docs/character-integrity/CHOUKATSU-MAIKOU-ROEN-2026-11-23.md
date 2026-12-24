@@ -81,3 +81,10 @@ asset 676 -> design 137, image 2 (`character/icon/cg137_i02.png`), and general
 November 18 data still mapped both assets to placeholder design 216, so until
 December 23 the portrait used the card. Their LG forms (573, 576) keep the 2030
 placeholder date, so UR is the highest released form.
+
+## Follow-up, 2026-12-24
+
+Youka's 裏スキル is now in the game data, so the buff left out above was added:
+characterId 238 (generals 491/492) → `mstUnitSecondSkillGenerals` second skill
+10378 → field ability 189 争覇攻撃力強化【秦】, ATK +5% for 秦. It is stored in
+`data/cw_team_buffs.json` as `ura:238:10378` (338 → 339 team-buff sources).

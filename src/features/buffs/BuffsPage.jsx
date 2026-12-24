@@ -256,7 +256,7 @@ export function BuffsPage(){
                     value={e.value}
                     color={terrain.color}
                     cost={unlockCost}
-                    icon="/icons/Red_Crystal.webp"
+                    icon="/icons/controls/red_crystal.webp"
                     iconLabel={t('teamCost.buffs.redCrystal')}
                     iconTitle={t('teamCost.buffs.redCrystal')}
                     fontSize="1.05rem"
@@ -332,7 +332,7 @@ export function BuffsPage(){
             const displayName=buffEntryDisplayName(e)
             const fc=CC[e.faction]||'#888'
             const isTop=i<3
-            const unlockIcon=e.special_icon|| (e.value===5?'/icons/Shard.webp':'/icons/Red_Crystal.webp')
+            const unlockIcon=e.special_icon|| (e.value===5?'/icons/Shard.webp':'/icons/controls/red_crystal.webp')
              const unlockLabel=unlockLabelFor(e)
              const unlockTitle=unlockLabel
             const sourceId=buffSourceId(activeKind,activeKey,activeStat,e,i)
@@ -385,7 +385,7 @@ export function BuffsPage(){
                     <span style={{color:'var(--txt3)',fontWeight:800,fontSize:'.9rem'}}>+</span>
                     <span className="buff-value-crystal-group" style={{display:'inline-flex',alignItems:'center',gap:'8px',opacity:owned?1:.55}}>
                       <RedCrystalCostChip cost={unlockCost} value={e.value}/>
-                      <span style={{fontWeight:900,fontSize:'1.1rem',color:sc,minWidth:'52px',textAlign:'right',fontVariantNumeric:'tabular-nums'}}>+{formatFixedNumber(e.value,locale)}%</span>
+                      <span style={{fontWeight:900,fontSize:'1.1rem',color:sc,minWidth:'52px',textAlign:'end',fontVariantNumeric:'tabular-nums'}}>+{formatFixedNumber(e.value,locale)}%</span>
                       <OwnedToggle
                         owned={owned}
                         onToggle={()=>tracker.toggleOwned('buffSources',sourceId)}
@@ -627,7 +627,7 @@ export function BuffsPage(){
                 </span>
               </summary>
               <div className="buff-scene-card-grid" style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,116px)',justifyContent:'center',gap:'12px',padding:'12px'}}>
-                {visibleCards.map((card,i)=>(
+                {visibleCards.map(card=>(
                   (()=>{const star=sceneCardStar(card);const ownerName=localizedCharacterName(locale.code==='ja'?(card.ownerNameJp||card.ownerName):card.ownerName,locale);return(
                   <div key={card.id} data-scene-card={card.id} style={{
                     border:'1px solid var(--bdr)',borderRadius:'8px',overflow:'hidden',
@@ -635,7 +635,7 @@ export function BuffsPage(){
                     boxShadow:'0 2px 10px rgba(0,0,0,.06)',
                     }}>
                     <div style={{position:'relative',aspectRatio:'1 / 1',background:'var(--bg2)',overflow:'hidden'}}>
-                      <img src={card.thumb||card.image} alt={`${ownerName} — ${m.label} — ${t('buffs.sceneCards')}`} title={`${ownerName} — ${m.label} — ${t('buffs.sceneCards')}`} loading={i<4?'eager':'lazy'} decoding="async" style={{width:'100%',height:'100%',objectFit:'contain',display:'block'}}/>
+                      <img src={card.thumb||card.image} alt={`${ownerName} — ${m.label} — ${t('buffs.sceneCards')}`} title={`${ownerName} — ${m.label} — ${t('buffs.sceneCards')}`} loading="lazy" decoding="async" style={{width:'100%',height:'100%',objectFit:'contain',display:'block'}}/>
                       {card.image&&<ViewArtButton onClick={e=>{e.stopPropagation();setArtSrc(card.image)}}/>}
                       <div data-scene-value dir="ltr" style={{
                         position:'absolute',left:7,bottom:7,padding:'3px 7px',borderRadius:'6px',
@@ -678,7 +678,7 @@ export function BuffsPage(){
           <input type="search" value={buffSearch} onChange={event=>setBuffSearch(event.target.value)} placeholder={t('buffs.search')}/>
         </label>
         <div className="buffs-legend">
-          <span style={{display:'inline-flex',alignItems:'center',gap:'5px'}}><img src="/icons/Red_Crystal.webp" alt="" style={{width:15,height:15,objectFit:'contain'}}/>{t('buffs.redCrystal')}</span>
+          <span style={{display:'inline-flex',alignItems:'center',gap:'5px'}}><img src="/icons/controls/red_crystal.webp" alt="" style={{width:15,height:15,objectFit:'contain'}}/>{t('buffs.redCrystal')}</span>
           <span style={{display:'inline-flex',alignItems:'center',gap:'5px'}}><img src="/icons/Shard.webp" alt="" style={{width:15,height:15,objectFit:'contain'}}/>{t('buffs.shard')}</span>
         </div>
       </header>

@@ -46,12 +46,12 @@
   opacity: .42;
   cursor: default;
 }
-/* Preserve the accepted physical dividers and inherited RTL grid order. */
+/* Dividers sit between each button and the field, in either direction. */
 .cp-stepper button:first-child {
-  border-right: 1px solid var(--bdr);
+  border-inline-end: 1px solid var(--bdr);
 }
 .cp-stepper button:last-child {
-  border-left: 1px solid var(--bdr);
+  border-inline-start: 1px solid var(--bdr);
 }
 .cp-stepper input {
   width: 100%;
@@ -81,13 +81,15 @@
 @media (max-width: 620px) {
   .cp-castle-cell {
     display: grid;
+    align-content: end;
     gap: .2rem;
   }
   .cp-mobile-cell-label {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: .16rem;
+    flex-wrap: wrap;
+    gap: 0 .16rem;
     min-width: 0;
     color: var(--navy);
     font-size: .68rem;
@@ -95,6 +97,7 @@
     line-height: 1.1;
     white-space: nowrap;
   }
+  .cp-mobile-cell-label small { margin-inline: 0; }
   .cp-mobile-cell-label img {
     width: 18px;
     height: 18px;

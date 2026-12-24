@@ -914,7 +914,7 @@ function renderComparison(text) {
     if (stat) return `${capitalize(bare(stat.le))} de l’unité ${match[2]} ${value}`
   }
 
-  // "Enemy [General]'s HP" / "Other ally [Qin] [General]' HP"
+  // "Enemy [General]'s HP" / "Other ally [Qin] [General]'s HP"
   const possessive = /^(.+?)['’]s?\s+(.+)$/.exec(operand)
   if (possessive) {
     const stat = lookupStat(possessive[2])

@@ -434,7 +434,7 @@ img[data-skel]:not([data-loaded]),
   min-width: 18px; height: 18px; padding: 0 5px; border-radius: 999px; box-sizing: border-box;
   display: inline-grid; place-items: center; background: var(--terra); color: #fff; font-size: .66rem; line-height: 1;
 }
-.effect-filter-caret { width: 6px; height: 6px; border-inline-end: 2px solid currentColor; border-block-end: 2px solid currentColor; transform: translateY(-2px) rotate(45deg); transition: transform .15s ease; }
+.effect-filter-caret { width: 6px; height: 6px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: translateY(-2px) rotate(45deg); transition: transform .15s ease; }
 .effect-filter-toggle[aria-expanded="true"] .effect-filter-caret { transform: translateY(1px) rotate(225deg); }
 .effect-filter-pills { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; min-width: 0; }
 .effect-pill {

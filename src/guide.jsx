@@ -411,7 +411,7 @@ const GUIDE_COPY = {
         'تستمر تأثيرات خفض الهجوم في التطبيق على الهجمات الحرجة.',
         'تُجمع الإضعافات المتعددة قبل طرح المقاومة.',
       ],
-      formula: 'نسبة الإضعاف النهائية = max(0, إجمالي نسبة الإضعاف - إجمالي نسبة المقاومة)',
+      formula: 'نسبة الإضعاف النهائية = إجمالي نسبة الإضعاف − إجمالي نسبة المقاومة (ولا تقل عن 0%)',
       examples: [
         'مثال 1: خفض هجوم 40% أمام مقاومة خفض هجوم 50% يصبح 0%.',
         'مثال 2: خفض هجوم 40% + خفض هجوم 30% أمام مقاومة 50% يصبح 20%.',
@@ -783,7 +783,7 @@ export function GuideCard({title,children,accent='var(--terra)'}) {
 
 export function GuideList({items}) {
   return (
-    <ul style={{margin:'.25rem 0 0 1.05rem',padding:0}}>
+    <ul style={{marginBlock:'.25rem 0',marginInline:'1.05rem 0',padding:0}}>
       {items.map((item,i)=><li key={i} style={{marginBottom:'.32rem'}}>{item}</li>)}
     </ul>
   )
@@ -1627,7 +1627,7 @@ export function EffectInteractionsSection(){
           return(
             <div key={rule.type} style={{
               borderRadius:'12px',background:'var(--sur)',
-              border:'1px solid var(--bdr)',borderLeft:`3px solid ${accent}`,
+              border:'1px solid var(--bdr)',borderInlineStart:`3px solid ${accent}`,
               padding:'1rem',
             }}>
               <div style={{display:'flex',alignItems:'center',gap:'.5rem',marginBottom:'.35rem'}}>
@@ -1731,7 +1731,7 @@ export function TargetingRulesSection(){
           const bullets = localized.bullets || r.bullets
           return <div key={i} style={{
             borderRadius:'12px',background:'var(--sur)',
-            border:'1px solid var(--bdr)',borderLeft:'3px solid #2980b9',
+            border:'1px solid var(--bdr)',borderInlineStart:'3px solid #2980b9',
             padding:'1rem',
           }}>
             <div style={{display:'flex',alignItems:'center',gap:'.5rem',marginBottom:'.4rem'}}>
@@ -1740,12 +1740,12 @@ export function TargetingRulesSection(){
             </div>
             {body && <p style={{fontSize:'.82rem',color:'var(--txt2)',margin:'0 0 .5rem',lineHeight:1.5}}>{body}</p>}
             {list &&(
-              <ol style={{margin:'.25rem 0 0 1.1rem',padding:0,fontSize:'.82rem',color:'var(--txt2)',lineHeight:1.6}}>
+              <ol style={{marginBlock:'.25rem 0',marginInline:'1.1rem 0',padding:0,fontSize:'.82rem',color:'var(--txt2)',lineHeight:1.6}}>
                 {list.map((item,j)=><li key={j} style={{marginBottom:'.2rem'}}>{item}</li>)}
               </ol>
             )}
             {bullets &&(
-              <ul style={{margin:'.25rem 0 0 1.1rem',padding:0,fontSize:'.82rem',color:'var(--txt2)',lineHeight:1.6}}>
+              <ul style={{marginBlock:'.25rem 0',marginInline:'1.1rem 0',padding:0,fontSize:'.82rem',color:'var(--txt2)',lineHeight:1.6}}>
                 {bullets.map((b,j)=><li key={j} style={{marginBottom:'.2rem'}}>{b}</li>)}
               </ul>
             )}
@@ -1767,7 +1767,7 @@ export function EffectCard({entry,accent}){
       display:'flex',gap:'.75rem',alignItems:'flex-start',
       padding:'.75rem',borderRadius:'12px',
       background:'var(--sur)',border:'1px solid var(--bdr)',
-      borderLeft:`3px solid ${accent}`,
+      borderInlineStart:`3px solid ${accent}`,
     }}>
       <img src={entry.icon} alt="" style={{width:36,height:36,flexShrink:0,imageRendering:'auto'}}/>
       <div style={{minWidth:0,flex:1}}>

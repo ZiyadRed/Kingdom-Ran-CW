@@ -365,10 +365,10 @@ export default function App(){
           </div>
           <div className="foot-legal">
             <span>{t('footer.unofficial')}</span>
-            {locale.code!=='ja'&&<span>© Yasuhisa Hara / Shueisha・Kingdom Production Committee ©でらゲー</span>}
+            {locale.code!=='ja'&&<span dir="ltr">© Yasuhisa Hara / Shueisha・Kingdom Production Committee ©でらゲー</span>}
             {/* The Japanese rights notice is shown in every locale. On /ja the
                 disclaimer sentence is already rendered above, so it is not repeated. */}
-            <span lang="ja">{locale.code==='ja' ? '© 原泰久／集英社・キングダム製作委員会 ©でらゲー' : '非公式ファンサイト・営利目的ではありません。 © 原泰久／集英社・キングダム製作委員会 ©でらゲー'}</span>
+            <span lang="ja" dir="ltr">{locale.code==='ja' ? '© 原泰久／集英社・キングダム製作委員会 ©でらゲー' : '非公式ファンサイト・営利目的ではありません。 © 原泰久／集英社・キングダム製作委員会 ©でらゲー'}</span>
           </div>
         </div>
       </footer>
@@ -498,7 +498,7 @@ function HomePage(){
           {guideLinks.map(item=>(
             <Link key={item.route} to={item.route}>
               {locale.code==='ja'&&item.route==='/guide/basics'
-                ? <div className="home-guide-map-ja"><img src="/guide/basics-map-ja.png" alt="" loading="lazy" decoding="async"/></div>
+                ? <div className="home-guide-map-ja"><img src="/guide/previews/basics-map-ja.webp" alt="" loading="lazy" decoding="async"/></div>
                 : <img src={item.image} alt="" loading="lazy" decoding="async"/>}
               <span>{item.label}</span>
             </Link>

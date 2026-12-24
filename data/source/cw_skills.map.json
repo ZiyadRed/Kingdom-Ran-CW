@@ -518,7 +518,7 @@
       "sourceNameJp": "鉄壁一閃【緑虎】",
       "fingerprint": {
         "name_jp": "鉄壁一閃【緑虎】",
-        "effectsHash": "5d6215cdc7a0a9f355f7a9bc014cfb8fe9479cefcaa1c468b3539261eb21b503"
+        "effectsHash": "9cb6e5b880c85f010ec6e123a688676a7b399c32fb9a2ddda10458c07dd9ea2f"
       }
     },
     "budai#1": {
@@ -544,7 +544,7 @@
       "sourceNameJp": "残火",
       "fingerprint": {
         "name_jp": "残火",
-        "effectsHash": "6cf244f2a2fbb83d8497c089f98566f0c635123f37e812c8b449b6a682fd816d"
+        "effectsHash": "6a661b7cc410651b4a028fdefb26f4eeeee6c759841bdc671322950cf03a20ea"
       }
     },
     "chouin#0": {
@@ -882,7 +882,7 @@
       "sourceNameJp": "修理鉱石減少・大",
       "fingerprint": {
         "name_jp": "修理鉱石減少・大",
-        "effectsHash": "6389474cd979032a0468ac484362dc0dbbfedd86cb9b182e43c6a9b10b0122fe"
+        "effectsHash": "c3ce111eb105200096701e99ddc6ccfa808e2a6884bba3f287eae9a1cc2fe61f"
       }
     },
     "denei#2": {
@@ -1064,7 +1064,7 @@
       "sourceNameJp": "剛将一閃【赤羊】",
       "fingerprint": {
         "name_jp": "剛将一閃【赤羊】",
-        "effectsHash": "4e62f0127dd8862faca392f9640478f4fd8352cd9a7fd122ff5d80ba37bcb120"
+        "effectsHash": "8137c2fe117c4a6f193354c6ddbd3833788739f48bf08d547d311b02bcf6717f"
       }
     },
     "doukin#1": {
@@ -1817,7 +1817,7 @@
       "sourceNameJp": "修理貨幣減少・大",
       "fingerprint": {
         "name_jp": "修理貨幣減少・大",
-        "effectsHash": "a640fe9ad82df9b84a0875c01e2b02e47402d0f7a7a74ed82e20c77ed7c7743f"
+        "effectsHash": "9a502870161481f6e2d50ad1e2b4b9bf7056281c3ff1ae0a90dc282ba0eb7616"
       }
     },
     "gika#2": {
@@ -1983,7 +1983,7 @@
       "sourceNameJp": "修理資材減少・中改",
       "fingerprint": {
         "name_jp": "修理資材減少・中改",
-        "effectsHash": "fa90804c94f911ff7043c4b714a6f13506b8af6d49b2d68e9ee26e87a1aa8b8f"
+        "effectsHash": "f93ae1e8057775b79d801f27e99938cbed71db6a29f3bcd40173b0fe90842b70"
       }
     },
     "goumasho#0": {
@@ -2100,7 +2100,7 @@
       "sourceNameJp": "修理貨幣減少・大改",
       "fingerprint": {
         "name_jp": "修理貨幣減少・大改",
-        "effectsHash": "76585733640573d7c1f9b8b6e7d914f84d624ea782814185e7a817fb5f2cdf68"
+        "effectsHash": "a7cbb8a622eb21e394f63b45dcc6f317c8d0a4c3b6be17a1b4a8cf4a8ae4f477"
       }
     },
     "hakuki#0": {
@@ -2183,7 +2183,7 @@
       "sourceNameJp": "修理資材減少・小",
       "fingerprint": {
         "name_jp": "修理資材減少・小",
-        "effectsHash": "3a69f0bad010ad37500fb3acf91892acd4973e9db48b504531d278cfd50f6b72"
+        "effectsHash": "a3c6ceda0d534ced0aee7dec2b0823ac2fc38b5ba9e2ceb0f52d8a063377bd8c"
       }
     },
     "hakukisei#2": {
@@ -2196,7 +2196,7 @@
       "sourceNameJp": "修理鉱石減少・小改",
       "fingerprint": {
         "name_jp": "修理鉱石減少・小改",
-        "effectsHash": "5670eafd1bdb65bd7fb39fdf2c85d98ad30596f14e9ca431c6e796dc99a95979"
+        "effectsHash": "2a7dd43874102fbb1ec38b998f6ca7d87020d3e4ff46cbadd52a2aeaeb15cad4"
       }
     },
     "hakurei#0": {
@@ -2287,7 +2287,7 @@
       "sourceNameJp": "猛将一閃【灰牛】",
       "fingerprint": {
         "name_jp": "猛将一閃【灰牛】",
-        "effectsHash": "24d8c2b36a75abb4bff322f9e1306fbc607a160513ad4b839aae62db19c38b62"
+        "effectsHash": "e41428a1cd3704bd16b5a544da5c9505ce5eecd4e177a2c73df208fbc44c0002"
       }
     },
     "hamui#1": {
@@ -2313,7 +2313,7 @@
       "sourceNameJp": "遊撃突貫",
       "fingerprint": {
         "name_jp": "遊撃突貫",
-        "effectsHash": "32f119a91d1b900610f876d82ab5dd8eb9b9dd493944dc25fc86ff38d2116b6a"
+        "effectsHash": "80e2b4d88a85ae1d5fc20c513d1bb456f80953bcf4a75847a0ef9c3a450db922"
       }
     },
     "hanoki#0": {
@@ -2521,7 +2521,7 @@
       "sourceNameJp": "猛将一閃【青羊】",
       "fingerprint": {
         "name_jp": "猛将一閃【青羊】",
-        "effectsHash": "f17ebaa4cb0ceaff4a3d60752dca6b0ef1b2ca61779739b7b7dfc0d3145d0e1d"
+        "effectsHash": "8c1ee72931005851f26ae6ad17f3e502e0a20b2bd1a3dd81ffc5156ca936a3ae"
       }
     },
     "hoki#1": {
@@ -2682,7 +2682,7 @@
       "sourceNameJp": "修理資材減少・大改",
       "fingerprint": {
         "name_jp": "修理資材減少・大改",
-        "effectsHash": "60f946c3b6b04f89d53cefd402b6da6625b47e646329f6c87005762f5e4e38c7"
+        "effectsHash": "d488fe58a3dee93388974d372aee6a89a55e40083b6c1357ee2660d268507af5"
       }
     },
     "hyoushiga#0": {
@@ -3034,7 +3034,7 @@
       "sourceNameJp": "大局観",
       "fingerprint": {
         "name_jp": "大局観",
-        "effectsHash": "0376cf9851b135874842ff103abcd14c41a4cac1a49d6e19a2c96434ea547f08"
+        "effectsHash": "e2164d795abc2f4cc8da564e4ac3589435bdf5478e674aed8f169e7bc485fabe"
       }
     },
     "kaishibou#0": {
@@ -3401,7 +3401,7 @@
       "sourceNameJp": "修理速度強化・中改",
       "fingerprint": {
         "name_jp": "修理速度強化・中改",
-        "effectsHash": "61115e5d5e99612d881b17b5221cfe4bf26ef44fa0b9c71bb7000b2a7445cf6e"
+        "effectsHash": "d0d150101b41d571d0bd7538b0859d087f81352b0b2a757b165eb6d4b6370c78"
       }
     },
     "kanto#0": {
@@ -3523,7 +3523,7 @@
       "sourceNameJp": "修理速度強化・大",
       "fingerprint": {
         "name_jp": "修理速度強化・大",
-        "effectsHash": "6f6dcdefccafb32e3056e541b5441ee2c57bde59a687c4a8f955158aceff6762"
+        "effectsHash": "5123589d59e72a25aecec279f75590cf4d2aadf0092929049801051d4d5cabb6"
       }
     },
     "karyoten#2": {
@@ -4139,7 +4139,7 @@
       "sourceNameJp": "修理鉱石減少・大改",
       "fingerprint": {
         "name_jp": "修理鉱石減少・大改",
-        "effectsHash": "fc9c04494701e66b117a0df004fb4c36d6fd46a12ff82de899b9de246b6f8521"
+        "effectsHash": "797a2f08cda3eb9fe8415f28ac4f9aad6080602f9518fa7f18f4aec7d6557eb2"
       }
     },
     "kousonryu#0": {
@@ -4414,7 +4414,7 @@
       "sourceNameJp": "修理貨幣減少・大改",
       "fingerprint": {
         "name_jp": "修理貨幣減少・大改",
-        "effectsHash": "76585733640573d7c1f9b8b6e7d914f84d624ea782814185e7a817fb5f2cdf68"
+        "effectsHash": "a7cbb8a622eb21e394f63b45dcc6f317c8d0a4c3b6be17a1b4a8cf4a8ae4f477"
       }
     },
     "kyouen#3": {
@@ -4794,7 +4794,7 @@
       "sourceNameJp": "急所一閃【橙羊】",
       "fingerprint": {
         "name_jp": "急所一閃【橙羊】",
-        "effectsHash": "193e9ae5f5789ffde3ffd7821d5552a81d5f3315e8a9df00823dc32e9d381823"
+        "effectsHash": "7061b7927681e8a2c17ad7af49be92ecf6445dfa12ff51ed685e8f4809908cc8"
       }
     },
     "maron#1": {
@@ -4846,7 +4846,7 @@
       "sourceNameJp": "修理速度強化・小",
       "fingerprint": {
         "name_jp": "修理速度強化・小",
-        "effectsHash": "8c9886c1923f78c0afc16ef077e11bbd5c33ec7796f43305d64471a03ef2e7db"
+        "effectsHash": "01c2b7ccce167f8ffe41a2fb00a97d14b47d6d20271711bb611dd7e1e5bc0ff6"
       }
     },
     "miyamoto#2": {
@@ -4859,7 +4859,7 @@
       "sourceNameJp": "修理貨幣減少・小改",
       "fingerprint": {
         "name_jp": "修理貨幣減少・小改",
-        "effectsHash": "187aaa58f5cdb9e2cd13840077202627ee6ee09da763fd70fd77db76b26dced6"
+        "effectsHash": "bcdc5a0e18053b994daceea282c8cc7c67670be46790babbefc59112cb78268a"
       }
     },
     "moubu#0": {
@@ -5028,7 +5028,7 @@
       "sourceNameJp": "重追撃【赤羊】",
       "fingerprint": {
         "name_jp": "重追撃【赤羊】",
-        "effectsHash": "189096203f7d014e93fcd91c2131607234489bcc0f2d05dc771b521c01000971"
+        "effectsHash": "6c347dfe75b805f4f05ca2aa26cd1b153bb6676a83068a747aba9d0f63eb2063"
       }
     },
     "muta#1": {
@@ -5041,7 +5041,7 @@
       "sourceNameJp": "修理鉱石減少・大",
       "fingerprint": {
         "name_jp": "修理鉱石減少・大",
-        "effectsHash": "6389474cd979032a0468ac484362dc0dbbfedd86cb9b182e43c6a9b10b0122fe"
+        "effectsHash": "c3ce111eb105200096701e99ddc6ccfa808e2a6884bba3f287eae9a1cc2fe61f"
       }
     },
     "muta#2": {
@@ -5158,7 +5158,7 @@
       "sourceNameJp": "修理資材減少・大",
       "fingerprint": {
         "name_jp": "修理資材減少・大",
-        "effectsHash": "a623b38c5e79b3e343eb1319a06613c908847ae4ef2514db5a619eb2e82ab2de"
+        "effectsHash": "045bd29d02f47abb9d83469bfff03026e6f6241a69d36bea725f745374fa3b63"
       }
     },
     "ogiko#2": {
@@ -6410,7 +6410,7 @@
       "sourceNameJp": "修理鉱石減少・中",
       "fingerprint": {
         "name_jp": "修理鉱石減少・中",
-        "effectsHash": "adb2e63bcf950e309487762ddc14ef85948c7200c62c927b9d7ce43873091d17"
+        "effectsHash": "9ca09b5f44310c50dd754f253a7d6598fffab709331bfd5dcc3222d901891066"
       }
     },
     "roen#2": {
@@ -6475,7 +6475,7 @@
       "sourceNameJp": "剛将一閃【赤牛】",
       "fingerprint": {
         "name_jp": "剛将一閃【赤牛】",
-        "effectsHash": "eba442f08030d93883b8197b297b2e4e18665ac800a90660c3214badbf5a7607"
+        "effectsHash": "1717bd6b50697cbbd9c6a18b4a71cf8a9d5dc0b4ee354c2cca05cac3f068c608"
       }
     },
     "rokuomi#1": {
@@ -6501,7 +6501,7 @@
       "sourceNameJp": "修理速度強化・大改",
       "fingerprint": {
         "name_jp": "修理速度強化・大改",
-        "effectsHash": "fe9937478bffa105b59af14ba0595ada898de1459ed1e9aad66bb86f80c6b526"
+        "effectsHash": "a834ba92a4eff0b8d7a97d481bdb52162dae7e6d1e49f6a781c71b16d1cd8b24"
       }
     },
     "rouai#0": {
@@ -6631,7 +6631,7 @@
       "sourceNameJp": "剛将一閃【赤象】",
       "fingerprint": {
         "name_jp": "剛将一閃【赤象】",
-        "effectsHash": "daaa01d26e2565ee4dba26ea4112af1ee55aae4c3860cdc9f285e6e4a67563ee"
+        "effectsHash": "00d187c4aae0821a6c6a6b887d26b4f116edb2e130240d15a14102e580cf2d9d"
       }
     },
     "ryuukoku#1": {
@@ -6826,7 +6826,7 @@
       "sourceNameJp": "猛将一閃【黄羊】",
       "fingerprint": {
         "name_jp": "猛将一閃【黄羊】",
-        "effectsHash": "39996cd1704ae988a2b7dbfc89291386b2d494c83da2f8ec8713229574c89c04"
+        "effectsHash": "4e4f4012a0a065e6e7a196e22d86bd532ee96ebf1d59a0414fefad5d368f345a"
       }
     },
     "saji#1": {
@@ -7091,7 +7091,7 @@
       "sourceNameJp": "修理貨幣減少・大",
       "fingerprint": {
         "name_jp": "修理貨幣減少・大",
-        "effectsHash": "a640fe9ad82df9b84a0875c01e2b02e47402d0f7a7a74ed82e20c77ed7c7743f"
+        "effectsHash": "9a502870161481f6e2d50ad1e2b4b9bf7056281c3ff1ae0a90dc282ba0eb7616"
       }
     },
     "shika#2": {
@@ -7221,7 +7221,7 @@
       "sourceNameJp": "老将の献身",
       "fingerprint": {
         "name_jp": "老将の献身",
-        "effectsHash": "07257565360af858c45dcc1135702caf3844ef83d1afe54ab51a5a7a9a4182e2"
+        "effectsHash": "0f3f97d1aac4a0a84760dbcddc8adf697971bb45eb5f67ca19647b6679d1d81d"
       }
     },
     "shinseijou#3": {
@@ -7452,7 +7452,7 @@
       "sourceNameJp": "修理貨幣減少・大改",
       "fingerprint": {
         "name_jp": "修理貨幣減少・大改",
-        "effectsHash": "43bffe8d271799547da2ff62f9287d85ebb218366daef8e0b52ab8836047c56d"
+        "effectsHash": "a7cbb8a622eb21e394f63b45dcc6f317c8d0a4c3b6be17a1b4a8cf4a8ae4f477"
       }
     },
     "shoumou#0": {
@@ -7530,7 +7530,7 @@
       "sourceNameJp": "修理鉱石減少・大改",
       "fingerprint": {
         "name_jp": "修理鉱石減少・大改",
-        "effectsHash": "fc9c04494701e66b117a0df004fb4c36d6fd46a12ff82de899b9de246b6f8521"
+        "effectsHash": "797a2f08cda3eb9fe8415f28ac4f9aad6080602f9518fa7f18f4aec7d6557eb2"
       }
     },
     "shoutaku#0": {
@@ -7839,7 +7839,7 @@
       "sourceNameJp": "修理資材減少・大改",
       "fingerprint": {
         "name_jp": "修理資材減少・大改",
-        "effectsHash": "60f946c3b6b04f89d53cefd402b6da6625b47e646329f6c87005762f5e4e38c7"
+        "effectsHash": "d488fe58a3dee93388974d372aee6a89a55e40083b6c1357ee2660d268507af5"
       }
     },
     "sougen#0": {
@@ -7891,7 +7891,7 @@
       "sourceNameJp": "鉄壁一閃【青象】",
       "fingerprint": {
         "name_jp": "鉄壁一閃【青象】",
-        "effectsHash": "a5500c963276b012add7d170e75c192175fca238ccd60951ba4f0aab8297b2b8"
+        "effectsHash": "05c62fe3eae043976d9493d2142cbfd74cecd0ae582544d9671712ccc3d0274f"
       }
     },
     "soujin#1": {
@@ -8025,7 +8025,7 @@
       "sourceNameJp": "修理鉱石減少・大",
       "fingerprint": {
         "name_jp": "修理鉱石減少・大",
-        "effectsHash": "6389474cd979032a0468ac484362dc0dbbfedd86cb9b182e43c6a9b10b0122fe"
+        "effectsHash": "c3ce111eb105200096701e99ddc6ccfa808e2a6884bba3f287eae9a1cc2fe61f"
       }
     },
     "taijifu#2": {
@@ -8121,7 +8121,7 @@
       "sourceNameJp": "修理資材減少・中",
       "fingerprint": {
         "name_jp": "修理資材減少・中",
-        "effectsHash": "63976f1643f0ce7a3c1a3c08a493805777c49df842e089f16e7a4c3b3d396e98"
+        "effectsHash": "dc84fba3cff3569480c7224062a3b858ff836b4cae8508072356061d653ba04e"
       }
     },
     "takukei#2": {
@@ -8134,7 +8134,7 @@
       "sourceNameJp": "修理鉱石減少・中改",
       "fingerprint": {
         "name_jp": "修理鉱石減少・中改",
-        "effectsHash": "78e155a624bca5d666f4800df329cfa75076309d11d27663e64a4ec815109bbb"
+        "effectsHash": "a95c966ee47bf7cb26a2151cd3aa0456ae96b3bf541f6c2fb809fea6df72c457"
       }
     },
     "toji#0": {
@@ -8495,7 +8495,7 @@
       "sourceNameJp": "防御低下【赤象】",
       "fingerprint": {
         "name_jp": "防御低下【赤象】",
-        "effectsHash": "873d3923bf2d114b0fec807e87b928f58eae7ea561b6361528eab82343a6b017"
+        "effectsHash": "7c8a6e3c6f155112b3e64a57f4c96dbcddbd29f9454c4e63029a4fcf684f2ff9"
       }
     },
     "youka#1": {
@@ -9027,7 +9027,7 @@
       "basis": "November 25 current master (v8.9.0): characterId 270 -> CW profile skill slot -> skill textId.",
       "fingerprint": {
         "name_jp": "勇将一閃【赤羊】",
-        "effectsHash": "84b1e1b4ee13ca8d5beb913e5a54d758cc8bad765ebf44829fb4700c6038492f"
+        "effectsHash": "789a801eb8ad6dea57a6da49fd40676b00559a8acd6c08dbfc2d9e81c780e574"
       }
     },
     "choukatsu#1": {
@@ -9041,7 +9041,7 @@
       "basis": "November 25 current master (v8.9.0): characterId 270 -> CW profile skill slot -> skill textId.",
       "fingerprint": {
         "name_jp": "狙うは大将",
-        "effectsHash": "9110b076225e90145456b0fd4519fd304c5f975b54221309eb40eb2f89294480"
+        "effectsHash": "63fd6a5c89640544010f57e81a6c426b711cfdf8aba374559bd0500f8f16bae7"
       }
     },
     "choukatsu#2": {
@@ -9055,7 +9055,7 @@
       "basis": "November 25 current master (v8.9.0): characterId 270 -> CW profile skill slot -> skill textId.",
       "fingerprint": {
         "name_jp": "拙速な特攻",
-        "effectsHash": "f18513285c03c8558a9daee533c47bbf9e94df49eb5face02e53fa5bb2e9109c"
+        "effectsHash": "67be80d72a42819abf43fa2042e23867485bd7b90009d2bdae10a963e45ffb1d"
       }
     },
     "maikou#0": {

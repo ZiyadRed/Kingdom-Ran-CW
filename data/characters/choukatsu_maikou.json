@@ -14,7 +14,7 @@
         "type": "Combat",
         "effects": [
           {
-            "condition": "Enemy with highest max HP",
+            "condition": "Enemy [General] with highest max HP",
             "target": "1 enemy [General]",
             "effect": "150% Damage",
             "duration": null
@@ -39,7 +39,7 @@
             "duration": null
           },
           {
-            "condition": "Enemy with highest max HP",
+            "condition": "Enemy [General] with highest max HP",
             "target": "1 enemy [General]",
             "effect": "150% Damage",
             "duration": null
@@ -64,7 +64,7 @@
             "duration": "4 turns"
           },
           {
-            "condition": "Enemy with highest max HP",
+            "condition": "Enemy [General] with highest max HP",
             "target": "1 enemy [General]",
             "effect": "150% Damage",
             "duration": null

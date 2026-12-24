@@ -1043,8 +1043,8 @@
         "effects": [
           {
             "condition": "When repairing CW [Siege Weapon]",
-            "target": "Self",
-            "effect": "[Siege Weapon] repair Coin Consumption Down 3.2%",
+            "target": "[Siege Weapon] repair",
+            "effect": "Currency Cost Down 3.2%",
             "duration": null
           }
         ]
@@ -1093,7 +1093,7 @@
             "duration": null
           },
           {
-            "condition": "Per other ally [Infantry]",
+            "condition": "Per ally [Infantry] [General]",
             "target": "Self",
             "effect": "ATK Up 10%",
             "duration": "3 turns"

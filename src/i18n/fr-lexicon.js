@@ -434,8 +434,8 @@ export const PHRASES = {
   '1 enemy [General] earliest in formation order': '1 général ennemi placé en premier dans la formation',
   'When Garrisoning, enemy [Cavalry] [General] last in formation': 'En garnison, cavalier ennemi placé en dernier dans la formation',
   'When Garrisoning, enemy [Cavalry] [General] first in formation': 'En garnison, cavalier ennemi placé en premier dans la formation',
-  'Other ally [Qin] [General]\' HP < 90% and surviving': 'Autre général allié Qin en vie avec moins de 90% de PV',
-  'Other ally [Zhao] [General]\' HP < 90% and surviving': 'Autre général allié Zhao en vie avec moins de 90% de PV',
+  'Other ally [Qin] [General]\'s HP < 90% and surviving': 'Autre général allié Qin en vie avec moins de 90% de PV',
+  'Other ally [Zhao] [General]\'s HP < 90% and surviving': 'Autre général allié Zhao en vie avec moins de 90% de PV',
 }
 
 /**

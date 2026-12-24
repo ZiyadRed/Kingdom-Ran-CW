@@ -541,7 +541,7 @@
         "type": "Combat",
         "effects": [
           {
-            "condition": "Enemy [General] with highest DEF",
+            "condition": "Enemy [General] with lowest DEF",
             "target": "1 enemy [General]",
             "effect": "150% Damage",
             "duration": null
@@ -1025,8 +1025,8 @@
         "effects": [
           {
             "condition": "When repairing CW [Siege Weapon]",
-            "target": "Self",
-            "effect": "[Siege Weapon] repair Material Consumption Down 2.7%",
+            "target": "[Siege Weapon] repair",
+            "effect": "Material Cost Down 2.7%",
             "duration": null
           }
         ]
@@ -1081,7 +1081,7 @@
             "duration": "3 turns"
           },
           {
-            "condition": "Enemy with highest max HP",
+            "condition": "Enemy [General] with highest max HP",
             "target": "1 enemy [General]",
             "effect": "\"Poison\" Infliction 100%",
             "duration": "4 turns"
@@ -1095,8 +1095,8 @@
         "effects": [
           {
             "condition": "When repairing CW [Siege Weapon]",
-            "target": "Self",
-            "effect": "[Siege Weapon] repair Ore Consumption Down 2.7%",
+            "target": "[Siege Weapon] repair",
+            "effect": "Ore Cost Down 2.7%",
             "duration": null
           }
         ]
@@ -1204,7 +1204,7 @@
         "type": "Combat",
         "effects": [
           {
-            "condition": "Enemy with highest max HP",
+            "condition": "Enemy [General] with highest max HP",
             "target": "1 enemy [General]",
             "effect": "150% Damage",
             "duration": null
@@ -1585,8 +1585,8 @@
         "effects": [
           {
             "condition": "When repairing CW [Siege Weapon]",
-            "target": "Self",
-            "effect": "[Siege Weapon] repair Coin Consumption Down 7.4%",
+            "target": "[Siege Weapon] repair",
+            "effect": "Currency Cost Down 7.4%",
             "duration": null
           }
         ]
@@ -1740,8 +1740,8 @@
         "effects": [
           {
             "condition": "When repairing CW [Siege Weapon]",
-            "target": "Self",
-            "effect": "[Siege Weapon] repair Repair Speed Up 4.6%",
+            "target": "[Siege Weapon] repair",
+            "effect": "Repair Speed Up 4.6%",
             "duration": null
           }
         ]
@@ -1867,8 +1867,8 @@
         "effects": [
           {
             "condition": "When repairing CW [Siege Weapon]",
-            "target": "Self",
-            "effect": "[Siege Weapon] repair Ore Consumption Down 6.2%",
+            "target": "[Siege Weapon] repair",
+            "effect": "Ore Cost Down 6.2%",
             "duration": null
           }
         ]
@@ -1925,8 +1925,8 @@
         "effects": [
           {
             "condition": "When repairing CW [Siege Weapon]",
-            "target": "Self",
-            "effect": "[Siege Weapon] repair Material Consumption Down 6.2%",
+            "target": "[Siege Weapon] repair",
+            "effect": "Material Cost Down 6.2%",
             "duration": null
           }
         ]
@@ -1989,8 +1989,8 @@
         "effects": [
           {
             "condition": "When repairing CW [Siege Weapon]",
-            "target": "Self",
-            "effect": "[Siege Weapon] repair Coin Consumption Down 7.4%",
+            "target": "[Siege Weapon] repair",
+            "effect": "Currency Cost Down 7.4%",
             "duration": null
           }
         ]
@@ -2040,8 +2040,8 @@
         "effects": [
           {
             "condition": "When repairing CW [Siege Weapon]",
-            "target": "Self",
-            "effect": "[Siege Weapon] repair Repair Speed Up 2.3%",
+            "target": "[Siege Weapon] repair",
+            "effect": "Repair Speed Up 2.3%",
             "duration": null
           }
         ]
@@ -2169,8 +2169,8 @@
         "effects": [
           {
             "condition": "When repairing CW [Siege Weapon]",
-            "target": "Self",
-            "effect": "[Siege Weapon] repair Material Consumption Down 2.4%",
+            "target": "[Siege Weapon] repair",
+            "effect": "Material Cost Down 2.4%",
             "duration": null
           }
         ]
@@ -2182,8 +2182,8 @@
         "effects": [
           {
             "condition": "When repairing CW [Siege Weapon]",
-            "target": "Self",
-            "effect": "[Siege Weapon] repair Ore Consumption Down 5.5%",
+            "target": "[Siege Weapon] repair",
+            "effect": "Ore Cost Down 5.5%",
             "duration": null
           }
         ]
@@ -2298,8 +2298,8 @@
         "effects": [
           {
             "condition": "When repairing CW [Siege Weapon]",
-            "target": "Self",
-            "effect": "[Siege Weapon] repair Ore Consumption Down 2.7%",
+            "target": "[Siege Weapon] repair",
+            "effect": "Ore Cost Down 2.7%",
             "duration": null
           }
         ]
@@ -2425,8 +2425,8 @@
         "effects": [
           {
             "condition": "When repairing CW [Siege Weapon]",
-            "target": "Self",
-            "effect": "[Siege Weapon] repair Material Consumption Down 2%",
+            "target": "[Siege Weapon] repair",
+            "effect": "Material Cost Down 2%",
             "duration": null
           }
         ]
@@ -2438,8 +2438,8 @@
         "effects": [
           {
             "condition": "When repairing CW [Siege Weapon]",
-            "target": "Self",
-            "effect": "[Siege Weapon] repair Ore Consumption Down 4.6%",
+            "target": "[Siege Weapon] repair",
+            "effect": "Ore Cost Down 4.6%",
             "duration": null
           }
         ]
@@ -2724,7 +2724,7 @@
         "type": "Combat",
         "effects": [
           {
-            "condition": "Enemy with highest max HP",
+            "condition": "Enemy [General] with highest max HP",
             "target": "1 enemy [General]",
             "effect": "150% Damage",
             "duration": null
@@ -2757,8 +2757,8 @@
         "effects": [
           {
             "condition": "When repairing CW [Siege Weapon]",
-            "target": "Self",
-            "effect": "[Siege Weapon] repair Repair Speed Up 5.3%",
+            "target": "[Siege Weapon] repair",
+            "effect": "Repair Speed Up 5.3%",
             "duration": null
           }
         ]
@@ -2788,7 +2788,7 @@
         "type": "Combat",
         "effects": [
           {
-            "condition": "Enemy with highest max HP",
+            "condition": "Enemy [General] with highest max HP",
             "target": "1 enemy [General]",
             "effect": "150% Damage",
             "duration": null
@@ -2874,8 +2874,8 @@
         "effects": [
           {
             "condition": "When repairing CW [Siege Weapon]",
-            "target": "Self",
-            "effect": "[Siege Weapon] repair Ore Consumption Down 2.4%",
+            "target": "[Siege Weapon] repair",
+            "effect": "Ore Cost Down 2.4%",
             "duration": null
           }
         ]

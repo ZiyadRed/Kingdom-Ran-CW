@@ -390,7 +390,7 @@ export function RedCrystalCostChip({cost,value}){
       whiteSpace:'nowrap',
     }}>
       <span>{t('costLabel')}</span>
-      <img src="/icons/Red_Crystal.webp" alt={t('redCrystalAlt')} loading="lazy" decoding="async" style={{width:13,height:13,objectFit:'contain'}}/>
+      <img src="/icons/controls/red_crystal.webp" alt={t('redCrystalAlt')} loading="lazy" decoding="async" style={{width:13,height:13,objectFit:'contain'}}/>
       <span>{formatLocaleNumber(cost,locale)}</span>
     </span>
   )
@@ -408,7 +408,7 @@ export function BuffValueCluster({value,color,cost,icon,iconLabel,iconTitle,font
         style={{width:20,height:20,objectFit:'contain',flexShrink:0}}
       />}
       <RedCrystalCostChip cost={cost} value={value}/>
-      <div style={{fontWeight:900,fontSize,color,minWidth,textAlign:'right',fontVariantNumeric:'tabular-nums'}}>+{formatFixedNumber(value,locale)}%</div>
+      <div style={{fontWeight:900,fontSize,color,minWidth,textAlign:'end',fontVariantNumeric:'tabular-nums'}}>+{formatFixedNumber(value,locale)}%</div>
     </div>
   )
 }
@@ -1372,7 +1372,8 @@ function runtimeFromCondition(cond,presenceRequirements){
 
 function hasUnknownPresenceClause(cond,requirements){
   if(!requirements.length) return false
-  let remainder=cond
+  // "[General]'s HP": the possessive is grammar, not an unknown word.
+  let remainder=cond.replace(/['’]s\b/gi,' ')
   for(const requirement of requirements){
     if(!requirement.raw) continue
     const escaped=requirement.raw.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')
@@ -2084,7 +2085,7 @@ export function FilterChipGroup({label,options,value,onChange,className=''}){
           <button key={option.value} type="button" className={`filter-chip${value===option.value?' is-on':''}`} aria-pressed={value===option.value}
             style={option.color?{'--chip-c':option.color}:undefined}
             onClick={()=>onChange(value===option.value?null:option.value)}>
-            {option.icon&&<img src={option.icon} alt="" aria-hidden="true" className="filter-chip-icon"/>}
+            {option.icon&&<img src={option.icon} alt="" aria-hidden="true" loading="lazy" className="filter-chip-icon"/>}
             {option.label}
           </button>
         ))}

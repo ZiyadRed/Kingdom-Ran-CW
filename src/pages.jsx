@@ -189,7 +189,7 @@ export function CW6SceneCardsPage(){
             <GalleryHeading className="gallery-title">{t('nav.sceneCards')}</GalleryHeading>
             <div style={{fontSize:'.72rem',color:'var(--txt3)',marginTop:'3px'}}>{t('archive.sceneSubtitle')}</div>
           </div>
-          <div style={{display:'flex',alignItems:'center',gap:'9px',flexWrap:'wrap',marginLeft:'auto'}}>
+          <div style={{display:'flex',alignItems:'center',gap:'9px',flexWrap:'wrap',marginInlineStart:'auto'}}>
             <span className="gallery-count">{t('ownedCount',{owned:ownedCount,total:cards.length})}</span>
             <div className="progress-filter-group" aria-label={t('archive.ownershipFilter')}>
               {progressFilterItems.map(item=>(
@@ -341,7 +341,7 @@ export function ArchiveEffectFilter({selected,counts,resultCount,onChange}){
             const filter=ARCHIVE_EFFECT_FILTERS.find(item=>item.id===id)
             return(
               <button key={id} type="button" className="effect-pill" aria-label={t('archive.effectFilter.remove',{name:label(id)})} onClick={()=>toggle(id)}>
-                {filter?.icon&&<img src={filter.icon} alt="" aria-hidden="true" className="effect-pill-icon"/>}
+                {filter?.icon&&<img src={filter.icon} alt="" aria-hidden="true" loading="lazy" className="effect-pill-icon"/>}
                 <span>{label(id)}</span>
                 <span className="effect-pill-x" aria-hidden="true">×</span>
               </button>
@@ -362,7 +362,7 @@ export function ArchiveEffectFilter({selected,counts,resultCount,onChange}){
                 return(
                   <button key={filter.id} type="button" className={`filter-chip effect-chip${on?' is-on':''}`} data-effect-filter={filter.id} aria-pressed={on}
                     disabled={!on&&(!count||full)} onClick={()=>toggle(filter.id)}>
-                    {filter.icon&&<img src={filter.icon} alt="" aria-hidden="true" className="filter-chip-icon"/>}
+                    {filter.icon&&<img src={filter.icon} alt="" aria-hidden="true" loading="lazy" className="filter-chip-icon"/>}
                     <span>{label(filter.id)}</span>
                     <span className="effect-chip-n">{formatLocaleNumber(count,locale)}</span>
                   </button>
@@ -645,7 +645,7 @@ export function ArchiveFactStrip({character}){
     facts.rarity&&{key:'rarity',label:t('teamCost.rarity'),value:<span className="fact-rarity" style={{'--rc':RARITY_COLOR[facts.rarity]||'var(--navy)'}}>{facts.rarity}</span>},
     facts.unitType&&{key:'unit',label:t('unitType'),value:localizedText(facts.unitType,locale)},
     facts.groups.length>0&&{key:'groups',label:t('buffs.specialUnits'),value:facts.groups.map(group=>localizedText(group,locale)).join(locale.code==='ja'?'・':locale.code==='ar'?'، ':', ')},
-    facts.redCrystalCost!=null&&{key:'cost',label:t('teamCost.needed'),value:<><img src="/icons/Red_Crystal.webp" alt="" width="14" height="14" className="fact-crystal"/>{formatLocaleNumber(facts.redCrystalCost,locale)}</>},
+    facts.redCrystalCost!=null&&{key:'cost',label:t('teamCost.needed'),value:<><img src="/icons/controls/red_crystal.webp" alt="" width="14" height="14" className="fact-crystal"/>{formatLocaleNumber(facts.redCrystalCost,locale)}</>},
   ].filter(Boolean)
   if(!items.length) return null
   return(
@@ -742,7 +742,7 @@ export function SkillCard({skill}){
           {secondaryName(displayName,skill.name_jp)&&<span className="sk-jp">{skill.name_jp}</span>}
         </div>
         <div className="sk-tags">
-          {skill.star6&&<span className="tag t-star">☆6</span>}
+          {skill.star6&&<span className="tag t-star" dir="ltr">☆6</span>}
           <span className="tag sk-type" style={{background:col+'22',border:`1px solid ${col}55`}}>
             {ROLE_SKILL_ICON[skill.type]&&<img className="sk-type-icon" src={ROLE_SKILL_ICON[skill.type]} alt="" aria-hidden="true" width="14" height="14" decoding="async"/>}
             {localizedText(skill.type,locale)}
@@ -1258,7 +1258,7 @@ export function SideSlots({side,label,party,skMask,onSlot,onRm,onSkChange,builde
         const m=party[i]
         const display=m?localizedCharacter(m,locale):null
         return m?(
-          <div key={i} data-builder-slot={`${side}-${i}`} data-builder-character={m.id} className="slot-filled" style={{borderLeftColor:CC[m.country]||'#999'}}>
+          <div key={i} data-builder-slot={`${side}-${i}`} data-builder-character={m.id} className="slot-filled" style={{borderInlineStartColor:CC[m.country]||'#999'}}>
             <span className="sn" style={{color:ac}}>{i+1}</span>
             <CharIcon c={m} size={36} round={true} eager/>
             <div className="slot-info"><span className="slot-en">{display.displayName}</span>{secondaryName(display.displayName,display.displaySecondaryName)&&<span className="slot-jp">{display.displaySecondaryName}</span>}</div>
@@ -1266,9 +1266,9 @@ export function SideSlots({side,label,party,skMask,onSlot,onRm,onSkChange,builde
             <button className="slot-rm" onClick={()=>onRm(m)} aria-label={t('remove')}>✕</button>
           </div>
         ):(
-          <button key={i} data-builder-slot={`${side}-${i}`} className="slot-empty" style={{borderColor:ac+'44'}} onClick={()=>onSlot(i)}>
-            <span style={{color:ac+'88',fontSize:'1.3rem'}}>+</span>
-            <span style={{color:ac+'77',fontSize:'.78rem'}}>{i+1} — {t('builder.clickAdd')}</span>
+          <button key={i} data-builder-slot={`${side}-${i}`} className="slot-empty" style={{borderColor:`color-mix(in srgb, ${ac} 35%, transparent)`}} onClick={()=>onSlot(i)}>
+            <span aria-hidden="true" style={{color:ac,fontSize:'1.3rem'}}>+</span>
+            <span style={{color:'var(--txt2)',fontSize:'.78rem'}}>{i+1} — {t('builder.clickAdd')}</span>
           </button>
         )
       })}
@@ -1384,7 +1384,7 @@ function TimelineRow({entry,order,rowId,open,onToggle}){
       <span className="te-what">
         <span className="te-skill-line">
           <span className="te-skill-name">{skillName||normalAttackLabel(locale)}</span>
-          {skill&&<span className="te-type-chip" style={{'--chip':col}}>{skill.star6&&'☆6 '}{localizedText(skill.type,locale)}</span>}
+          {skill&&<span className="te-type-chip" style={{'--chip':col}}>{skill.star6&&<><bdi dir="ltr">☆6</bdi> </>}{localizedText(skill.type,locale)}</span>}
           {kind==='role'&&<span className="te-role-chip">{t('sim.specialRoleAction')}</span>}
         </span>
         {summary&&(
@@ -1513,7 +1513,7 @@ export function BattleResult({battle,rerun}){
           <div className="br-hp-nums">
             <span style={{color:died?'var(--txt3)':col}}>{fmtK(state.curHp)}</span>
             <span style={{color:'var(--txt3)'}}> / {fmtK(state.hp)}</span>
-            <span style={{color:'var(--txt3)',marginLeft:'auto',fontSize:'.65rem'}}>{died?`☠ ${t('battle.ko')}`:`${formatLocaleNumber(pct,locale)}%`}</span>
+            <span style={{color:'var(--txt3)',marginInlineStart:'auto',fontSize:'.65rem'}}>{died?`☠ ${t('battle.ko')}`:`${formatLocaleNumber(pct,locale)}%`}</span>
           </div>
         </div>
       </div>
@@ -1591,7 +1591,7 @@ export function StratCol({label,entries,side}){
   const ac=side==='attack'?'var(--red)':'var(--blue)'
   return(
     <div className={`scol ${side==='attack'?'atk':'def'}`}>
-      <div className="scol-lbl" style={{color:ac,borderBottomColor:ac+'44'}}>{label}</div>
+      <div className="scol-lbl" style={{color:ac,borderBottomColor:`color-mix(in srgb, ${ac} 27%, transparent)`}}>{label}</div>
       {!entries.length?<p className="scol-none">{locale.code==='ja'?'なし':locale.code==='ar'?'لا يوجد':locale.code==='fr'?'Aucun':'None'}</p>:entries.map(({general:g,skills:gs})=>(
         <div key={g.id} className="scol-gen">
           <div className="scol-gen-hdr" style={{color:ac}}>
@@ -2162,7 +2162,7 @@ export function BuffSideTable({label,entries,side,enemyDebuffs={},references=[],
   }
   return(
     <div className={`scol ${side==='attack'?'atk':'def'}`} data-buff-side={side}>
-      <div className="scol-lbl" style={{color:ac,borderBottomColor:ac+'44'}}>{label}</div>
+      <div className="scol-lbl" style={{color:ac,borderBottomColor:`color-mix(in srgb, ${ac} 27%, transparent)`}}>{label}</div>
       <div className="buff-summary-note">{t('buffs.calculatedFromFormation')}</div>
       {!hasAny&&!hasEnemyDebuffs?<p className="scol-none">{t('noRelevantBuffs')}</p>:statRows.length>0&&(
         <div className="buff-grid-scroll">
@@ -2173,7 +2173,7 @@ export function BuffSideTable({label,entries,side,enemyDebuffs={},references=[],
                 <div className="scol-gen-hdr" style={{color:ac}}>
                   <CharIcon c={g} size={30} round={true}/>
                   <b>{names[gi]}</b>
-                  {g.unit_type&&<span className="scol-unit-badge" style={{background:ac+'22',color:ac,border:`1px solid ${ac}44`}}>{localizedText(g.unit_type,locale)}</span>}
+                  {g.unit_type&&<span className="scol-unit-badge" style={{background:`color-mix(in srgb, ${ac} 13%, transparent)`,color:ac,border:`1px solid color-mix(in srgb, ${ac} 27%, transparent)`}}>{localizedText(g.unit_type,locale)}</span>}
                 </div>
               </div>
             ))}
@@ -2307,7 +2307,7 @@ function TierTeamCard({team,def,ss=false,onLoadTeam}){
                 {roleType&&<span className={`mw-role-badge mw-role-badge-${roleType.toLowerCase()}`} data-role-badge={roleType} role="img" aria-label={roleLabel} title={roleLabel}>
                   <img src={ROLE_SKILL_ICON[roleType]} alt="" aria-hidden="true" loading="lazy" decoding="async" draggable="false"/>
                 </span>}
-                {star6&&<span className="mw-badge" data-cw6-badge="true">☆6</span>}
+                {star6&&<span className="mw-badge" data-cw6-badge="true" dir="ltr">☆6</span>}
               </div>}
               <span className="mw-mem-name">{localizedCharacter(c, locale).displayName}</span>
             </div>
@@ -2454,7 +2454,7 @@ export function TeamCostPage(){
       {/* Crystal total */}
       <section className="tc-summary" aria-live="polite">
         <div className="tc-summary-main">
-          <img src="/icons/Red_Crystal.webp" alt="" aria-hidden="true"/>
+          <img src="/icons/controls/red_crystal.webp" alt="" aria-hidden="true"/>
           <div>
           <span>{t('teamCost.needed')}</span>
             <strong>{formatLocaleNumber(total,locale)}</strong>
@@ -2526,7 +2526,7 @@ export function TeamCostPage(){
                     <span style={{fontSize:'.72rem',fontWeight:800,color:'#3d9970'}}>✓ {t('teamCost.maxed')}</span>
                   ):(
                     <div style={{display:'flex',alignItems:'center',gap:'3px'}}>
-                      <img src="/icons/Red_Crystal.webp" alt={t('redCrystalAlt')} style={{width:14,height:14,objectFit:'contain'}}/>
+                      <img src="/icons/controls/red_crystal.webp" alt={t('redCrystalAlt')} style={{width:14,height:14,objectFit:'contain'}}/>
                       <span style={{fontWeight:900,fontSize:'.88rem',color:rc}}>{remaining === null ? '' : formatLocaleNumber(remaining,locale)}</span>
                     </div>
                   )}
@@ -2573,7 +2573,7 @@ export function TeamCostPage(){
                 <th scope="row">{r}</th>
                  {SKILL_COSTS[r].map((value,index)=><td key={index}>{formatLocaleNumber(value,locale)}</td>)}
                 <td className="tc-cost-total">
-                  <img src="/icons/Red_Crystal.webp" alt="" aria-hidden="true"/>
+                  <img src="/icons/controls/red_crystal.webp" alt="" aria-hidden="true"/>
                   {formatLocaleNumber(COST[r],locale)}
                 </td>
               </tr>
@@ -2621,7 +2621,7 @@ export function TeamCostPage(){
                       </div>
                       <div style={{fontWeight:700,fontSize:'.68rem',color:'var(--txt)',textAlign:'center',lineHeight:1.2}}>{displayName}</div>
                       <div style={{padding:'1px 7px',borderRadius:'5px',background:rc,color:'white',fontSize:'.6rem',fontWeight:800}}>{rarity}</div>
-                      <div style={{fontSize:'.62rem',color:rc,fontWeight:700}}><img src="/icons/Red_Crystal.webp" alt={t('redCrystalAlt')} style={{width:14,height:14,objectFit:"contain",verticalAlign:"middle",marginInlineEnd:2}}/>{formatLocaleNumber(COST[rarity],locale)}</div>
+                      <div style={{fontSize:'.62rem',color:rc,fontWeight:700}}><img src="/icons/controls/red_crystal.webp" alt={t('redCrystalAlt')} style={{width:14,height:14,objectFit:"contain",verticalAlign:"middle",marginInlineEnd:2}}/>{formatLocaleNumber(COST[rarity],locale)}</div>
                     </button>
                   )
                 })}

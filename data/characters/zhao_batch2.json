@@ -373,7 +373,7 @@
             "duration": null
           },
           {
-            "condition": "Other ally [Zhao] [General]' HP < 90% and surviving",
+            "condition": "Other ally [Zhao] [General]'s HP < 90% and surviving",
             "target": "Other ally [Zhao]",
             "effect": "HP Recovery 30%",
             "duration": null
@@ -570,8 +570,8 @@
         "effects": [
           {
             "condition": "When repairing CW [Siege Weapon]",
-            "target": "Self",
-            "effect": "[Siege Weapon] repair Repair Speed Up 1.7%",
+            "target": "[Siege Weapon] repair",
+            "effect": "Repair Speed Up 1.7%",
             "duration": null
           }
         ]
@@ -583,8 +583,8 @@
         "effects": [
           {
             "condition": "When repairing CW [Siege Weapon]",
-            "target": "Self",
-            "effect": "[Siege Weapon] repair Coin Consumption Down 5.5%",
+            "target": "[Siege Weapon] repair",
+            "effect": "Currency Cost Down 5.5%",
             "duration": null
           }
         ]
@@ -618,7 +618,7 @@
             "duration": null
           },
           {
-            "condition": "Enemy with highest max HP",
+            "condition": "Enemy [General] with highest max HP",
             "target": "1 enemy [General]",
             "effect": "\"Paralysis\" Infliction 70%",
             "duration": "3 turns"
@@ -896,8 +896,8 @@
         "effects": [
           {
             "condition": "When repairing CW [Siege Weapon]",
-            "target": "Self",
-            "effect": "[Siege Weapon] repair Coin Consumption Down 3.2%",
+            "target": "[Siege Weapon] repair",
+            "effect": "Currency Cost Down 3.2%",
             "duration": null
           }
         ]

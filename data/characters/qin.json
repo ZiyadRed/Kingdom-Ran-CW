@@ -371,7 +371,7 @@
         "type": "Strategy",
         "effects": [
           {
-            "condition": "Enemy [General] with lowest DEF",
+            "condition": "Enemy [General] with highest DEF",
             "target": "1 enemy [General]",
             "effect": "DEF Down 50%",
             "duration": null

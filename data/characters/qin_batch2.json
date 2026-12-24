@@ -67,7 +67,7 @@
         "type": "Combat",
         "effects": [
           { "condition": "Enemy [General] with highest DEF", "target": "1 enemy [General]", "effect": "150% Damage", "duration": null },
-          { "condition": "When ally Soutan is alive", "target": "1 enemy [General] with lowest remaining HP", "effect": "100% Damage 2 times", "duration": null }
+          { "condition": "When ally Soutan is alive, enemy [General] with lowest remaining HP", "target": "1 enemy [General]", "effect": "2-Hit 100% Damage", "duration": null }
         ]
       },
       {
@@ -829,7 +829,7 @@
             "duration": null
           },
           {
-            "condition": "Other ally [Qin] [General]' HP < 90% and surviving",
+            "condition": "Other ally [Qin] [General]'s HP < 90% and surviving",
             "target": "Ally [Qin]",
             "effect": "HP Recovery 30%",
             "duration": null
